@@ -1,6 +1,6 @@
 {
-  "last_synced_at": "2026-11-28T00:53:57.860812+00:00",
-  "total_count": 1032,
+  "last_synced_at": "2026-11-28T14:48:56.498350+00:00",
+  "total_count": 1033,
   "hackathons": [
     {
       "source": "Unstop",
@@ -17098,7 +17098,7 @@
       "mode": "Online",
       "venue_address": "Virtual (Unstop Platform)",
       "city": "Online",
-      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b0847571bb40_organisation_image-Ssr2NnP6I21587053532oOzg9TtQQ9.png",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b0a7ae5e64de_minimalist_atom_technology_logo_1.png",
       "start_date": null,
       "end_date": "2026-12-10T00:00:00+05:30",
       "deadline": "2026-12-10T00:00:00+05:30",
@@ -17421,7 +17421,7 @@
       "mode": "Online",
       "venue_address": "Virtual (Unstop Platform)",
       "city": "Online",
-      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b087c4317a69_organisation_image-Ssr2NnP6I21587053532oOzg9TtQQ9.png",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b0a7aeeaac03_minimalist_atom_technology_logo_1.png",
       "start_date": null,
       "end_date": "2026-12-14T00:00:00+05:30",
       "deadline": "2026-12-14T00:00:00+05:30",
@@ -17991,7 +17991,7 @@
       "mode": "Online",
       "venue_address": "Virtual (Unstop Platform)",
       "city": "Online",
-      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b097ae596102_organisation_image-hYwvGdOaFK540381361bBc6Pk9r9T.png",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b0aba7b3c59d_organisation_image-hYwvGdOaFK540381361bBc6Pk9r9T.png",
       "start_date": null,
       "end_date": "2026-12-20T23:59:00+05:30",
       "deadline": "2026-12-20T23:59:00+05:30",
@@ -18314,7 +18314,7 @@
       "mode": "Online",
       "venue_address": "Virtual (Unstop Platform)",
       "city": "Online",
-      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b093eb376a9a_organisation_image-nruGdvc0Uo391133710dZYZ30FMho.png",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b0ae4de647e6_organisation_image-nruGdvc0Uo391133710dZYZ30FMho.png",
       "start_date": null,
       "end_date": "2026-12-31T00:00:00+05:30",
       "deadline": "2026-12-31T00:00:00+05:30",
@@ -18641,6 +18641,25 @@
       "start_date": null,
       "end_date": "2027-01-09T21:00:00+05:30",
       "deadline": "2027-01-09T21:00:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/dsa-war-gla-university-glau-uttar-pradesh-1831784",
+      "title": "DSA WAR",
+      "organizer": "GLA University (GLAU), Uttar Pradesh",
+      "mode": "Online",
+      "venue_address": "Virtual (Unstop Platform)",
+      "city": "Online",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b0a50809d7e5_dsa_war_primary_logo.png",
+      "start_date": null,
+      "end_date": "2027-01-10T00:00:00+05:30",
+      "deadline": "2027-01-10T00:00:00+05:30",
       "prize_pool": "₹1,50,000",
       "tags": [
         "College Fest",
