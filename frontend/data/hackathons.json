@@ -1,6 +1,6 @@
 {
-  "last_synced_at": "2026-11-28T14:48:56.498350+00:00",
-  "total_count": 1033,
+  "last_synced_at": "2026-11-28T23:09:59.369084+00:00",
+  "total_count": 1034,
   "hackathons": [
     {
       "source": "Unstop",
@@ -19018,6 +19018,25 @@
       "venue_address": "Virtual (Unstop Platform)",
       "city": "Online",
       "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6ac1e928a417d_organisation_image-MzLeFlNSjY1429117067oIBMaf5KsO.png",
+      "start_date": null,
+      "end_date": "2027-01-31T00:00:00+05:30",
+      "deadline": "2027-01-31T00:00:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/nullorigin-beyond-the-earth-ctf-cyberhx-international-space-cybersecurity-challenge-2027-cyber-hx-1832268",
+      "title": "NullOrigin: Beyond the Earth CTF | CyberHX International Space Cybersecurity Challenge 2027",
+      "organizer": "Cyber HX",
+      "mode": "Online",
+      "venue_address": "Virtual (Unstop Platform)",
+      "city": "Online",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b0afcb45d309_organisation_image-vHqMMWvcS01306461118GdmVaZwICa.png",
       "start_date": null,
       "end_date": "2027-01-31T00:00:00+05:30",
       "deadline": "2027-01-31T00:00:00+05:30",
