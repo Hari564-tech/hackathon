@@ -1,6 +1,6 @@
 {
-  "last_synced_at": "2026-11-28T23:09:59.369084+00:00",
-  "total_count": 1034,
+  "last_synced_at": "2026-11-29T04:49:53.917034+00:00",
+  "total_count": 1035,
   "hackathons": [
     {
       "source": "Unstop",
@@ -16675,7 +16675,7 @@
     {
       "source": "Unstop",
       "source_url": "https://unstop.com/hackathons/hackathons/novatrix-2026-altairx-tech-1829639",
-      "title": "Novatrix 2026",
+      "title": "NOVATRIX 2026 | Open Innovation Hackathon",
       "organizer": "AltairX Tech",
       "mode": "Online",
       "venue_address": "Virtual (Unstop Platform)",
@@ -18565,6 +18565,25 @@
       "start_date": null,
       "end_date": "2027-01-07T10:00:00+05:30",
       "deadline": "2027-01-07T10:00:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/buildwithbold-india-2026-national-hackathon-buildx-1832178",
+      "title": "BuildWithBold India 2026 - National Hackathon",
+      "organizer": "BuildX",
+      "mode": "Online",
+      "venue_address": "Virtual (Unstop Platform)",
+      "city": "Online",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6af6316c7c2c7_buildx-logo-concept-1.png",
+      "start_date": null,
+      "end_date": "2027-01-07T10:00:42+05:30",
+      "deadline": "2027-01-07T10:00:42+05:30",
       "prize_pool": "₹1,50,000",
       "tags": [
         "College Fest",
