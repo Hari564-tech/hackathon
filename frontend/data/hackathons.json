@@ -1,6 +1,6 @@
 {
-  "last_synced_at": "2026-11-29T14:49:26.748415+00:00",
-  "total_count": 1035,
+  "last_synced_at": "2026-11-29T23:33:49.323071+00:00",
+  "total_count": 1037,
   "hackathons": [
     {
       "source": "Unstop",
@@ -17168,25 +17168,6 @@
     },
     {
       "source": "Unstop",
-      "source_url": "https://unstop.com/hackathons/hackathons/infriqa-design-build-operate-challenge-infriqa-1829467",
-      "title": "Infriqa Design. Build. Operate. Challenge",
-      "organizer": "Infriqa",
-      "mode": "Online",
-      "venue_address": "Virtual (Unstop Platform)",
-      "city": "Online",
-      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b09775dd66f6_organisation_image-ZOX4WInmms1742705312JOFwHEhEBn.png",
-      "start_date": null,
-      "end_date": "2026-12-11T21:28:00+05:30",
-      "deadline": "2026-12-11T21:28:00+05:30",
-      "prize_pool": "₹1,50,000",
-      "tags": [
-        "College Fest",
-        "Coding",
-        "Engineering"
-      ]
-    },
-    {
-      "source": "Unstop",
       "source_url": "https://unstop.com/hackathons/hackathons/adaptics-open-innovation-hackathon-makers-need-more-mnm-1823604",
       "title": "Adaptics - Open Innovation Hackathon",
       "organizer": "Makers Need More (MnM)",
@@ -17567,6 +17548,25 @@
     },
     {
       "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/fourth-wall27-vellore-institute-of-technology-vit-chennai-1823779",
+      "title": "Unscripted '26",
+      "organizer": "Vellore Institute of Technology (VIT), Chennai",
+      "mode": "Offline",
+      "venue_address": "Vellore Institute of Technology (VIT), Chennai, India",
+      "city": "India",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b0c64fe173ce_neon_miami_sunset_unscripted.jpg",
+      "start_date": null,
+      "end_date": "2026-12-15T23:10:55+05:30",
+      "deadline": "2026-12-15T23:10:55+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
       "source_url": "https://unstop.com/hackathons/hackathons/defy27-vellore-institute-of-technology-vit-chennai-1806122",
       "title": "Defy'27",
       "organizer": "Vellore Institute of Technology (VIT), Chennai",
@@ -17805,6 +17805,25 @@
       "start_date": null,
       "end_date": "2026-12-19T20:00:00+05:30",
       "deadline": "2026-12-19T20:00:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/infriqa-design-build-operate-challenge-infriqa-1829467",
+      "title": "Infriqa Design. Build. Operate. Challenge",
+      "organizer": "Infriqa",
+      "mode": "Online",
+      "venue_address": "Virtual (Unstop Platform)",
+      "city": "Online",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b0c6727d04b5_organisation_image-ZOX4WInmms1742705312JOFwHEhEBn.png",
+      "start_date": null,
+      "end_date": "2026-12-20T00:00:00+05:30",
+      "deadline": "2026-12-20T00:00:00+05:30",
       "prize_pool": "₹1,50,000",
       "tags": [
         "College Fest",
@@ -18441,6 +18460,25 @@
     },
     {
       "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/noc-zero-learn-build-fix-iitm-1834785",
+      "title": "NOC Zero: Learn. Build. Fix.",
+      "organizer": "IITM ",
+      "mode": "Offline",
+      "venue_address": "IITM , India",
+      "city": "India",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b0c5966867b6_screenshot_from_2026-11-29_22-26-31.png",
+      "start_date": null,
+      "end_date": "2027-01-04T18:01:00+05:30",
+      "deadline": "2027-01-04T18:01:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
       "source_url": "https://unstop.com/hackathons/hackathons/cpp-competitive-programming-potpourri-shaastra-2027-iit-madras-1782995",
       "title": "CPP - Competitive Programming Potpourri",
       "organizer": "Indian Institute of Technology (IIT), Madras",
@@ -18561,7 +18599,7 @@
       "mode": "Online",
       "venue_address": "Virtual (Unstop Platform)",
       "city": "Online",
-      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b09e2fd512b5_organisation_image-JcGNqAEiOK129458445ftoZRgjThz.png",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b0c6ac097970_organisation_image-JcGNqAEiOK129458445ftoZRgjThz.png",
       "start_date": null,
       "end_date": "2027-01-07T10:00:00+05:30",
       "deadline": "2027-01-07T10:00:00+05:30",
