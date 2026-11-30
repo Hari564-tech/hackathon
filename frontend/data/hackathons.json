@@ -1,6 +1,6 @@
 {
-  "last_synced_at": "2026-11-30T05:25:25.926183+00:00",
-  "total_count": 1037,
+  "last_synced_at": "2026-11-30T17:55:37.813590+00:00",
+  "total_count": 1040,
   "hackathons": [
     {
       "source": "Unstop",
@@ -16541,6 +16541,25 @@
     },
     {
       "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/java-coding-assessment-01-12-2026-aditya-university-1836060",
+      "title": "Java Coding Assessment 01-12-2026",
+      "organizer": "Aditya University",
+      "mode": "Online",
+      "venue_address": "Virtual (Unstop Platform)",
+      "city": "Online",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b0d7f9d97d34_organisation_image-cFY1a2Gc7v18610759187oC7r4aiP8.png",
+      "start_date": null,
+      "end_date": "2026-12-01T16:20:00+05:30",
+      "deadline": "2026-12-01T16:20:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
       "source_url": "https://unstop.com/hackathons/hackathons/prasunex-innovathon-2026-prasunex-1772904",
       "title": "Prasunex Innovathon 2026",
       "organizer": "PRASUNEX",
@@ -17282,25 +17301,6 @@
     },
     {
       "source": "Unstop",
-      "source_url": "https://unstop.com/hackathons/hackathons/dry-run-dsa-challenge-ibs-hyderabad-1829921",
-      "title": "Dry Run: DSA Challenge",
-      "organizer": "ICFAI Business School (IBS), Hyderabad",
-      "mode": "Online",
-      "venue_address": "Virtual (Unstop Platform)",
-      "city": "Online",
-      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b0887ec652b9_",
-      "start_date": null,
-      "end_date": "2026-12-12T22:00:00+05:30",
-      "deadline": "2026-12-12T22:00:00+05:30",
-      "prize_pool": "₹1,50,000",
-      "tags": [
-        "College Fest",
-        "Coding",
-        "Engineering"
-      ]
-    },
-    {
-      "source": "Unstop",
       "source_url": "https://unstop.com/hackathons/hackathons/promptwars-x-nexora-promptwars-x-nexora-nexora-navyug-1817824",
       "title": "PromptWars x NEXORA ",
       "organizer": "NEXORA Navyug",
@@ -17387,6 +17387,25 @@
       "start_date": null,
       "end_date": "2026-12-13T23:00:00+05:30",
       "deadline": "2026-12-13T23:00:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/dry-run-dsa-challenge-ibs-hyderabad-1829921",
+      "title": "Dry Run: DSA Challenge",
+      "organizer": "ICFAI Business School (IBS), Hyderabad",
+      "mode": "Online",
+      "venue_address": "Virtual (Unstop Platform)",
+      "city": "Online",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b0db1b49c465_",
+      "start_date": null,
+      "end_date": "2026-12-13T23:59:00+05:30",
+      "deadline": "2026-12-13T23:59:00+05:30",
       "prize_pool": "₹1,50,000",
       "tags": [
         "College Fest",
@@ -18213,6 +18232,25 @@
     },
     {
       "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/ghanex-end-of-year-buildathon-2026-ghanextech-1836017",
+      "title": "Ghanex End-Of-Year Buildathon 2026",
+      "organizer": "Ghanextech",
+      "mode": "Online",
+      "venue_address": "Virtual (Unstop Platform)",
+      "city": "Online",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b0d40f15096c_organisation_image-MpjUB9qRto134521824P7fdB4e6os.png",
+      "start_date": null,
+      "end_date": "2026-12-28T15:01:00+05:30",
+      "deadline": "2026-12-28T15:01:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
       "source_url": "https://unstop.com/hackathons/hackathons/buildfest-2026-learnix-labs-1814814",
       "title": "BUILDFEST 2026 – National Student Hackathon",
       "organizer": "Learnix Labs",
@@ -18223,6 +18261,25 @@
       "start_date": null,
       "end_date": "2026-12-28T21:00:00+05:30",
       "deadline": "2026-12-28T21:00:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/kairos-2027-kairos-2027-sathyabama-institute-of-science-and-technology-chennai-tamil-nadu-1832179",
+      "title": "Kairos 2027",
+      "organizer": "Sathyabama Institute of Science and Technology, Chennai, Tamil Nadu",
+      "mode": "Offline",
+      "venue_address": "Sathyabama Institute of Science and Technology, Chennai, Tamil Nadu, India",
+      "city": "India",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b0d400a8ff46_screenshot_2026-11-28_173048.png",
+      "start_date": null,
+      "end_date": "2026-12-28T23:00:00+05:30",
+      "deadline": "2026-12-28T23:00:00+05:30",
       "prize_pool": "₹1,50,000",
       "tags": [
         "College Fest",
