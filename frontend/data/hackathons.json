@@ -1,6 +1,6 @@
 {
-  "last_synced_at": "2026-11-30T17:55:37.813590+00:00",
-  "total_count": 1040,
+  "last_synced_at": "2026-12-01T08:15:15.990229+00:00",
+  "total_count": 1044,
   "hackathons": [
     {
       "source": "Unstop",
@@ -17415,6 +17415,25 @@
     },
     {
       "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/dataxscape-20-panimalar-engineering-college-pec-chennai-1834806",
+      "title": "DATAXSCAPE 2.0",
+      "organizer": "Panimalar Engineering College (PEC), Chennai",
+      "mode": "Offline",
+      "venue_address": "Panimalar Engineering College (PEC), Chennai, India",
+      "city": "India",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b0c60f3b2985_untitled_design.png",
+      "start_date": null,
+      "end_date": "2026-12-13T23:59:00+05:30",
+      "deadline": "2026-12-13T23:59:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
       "source_url": "https://unstop.com/hackathons/hackathons/ai-agent-development-enhancement-hackathon-proton-solutions-1829674",
       "title": "AI Agent Development & Enhancement Hackathon",
       "organizer": "Proton Solutions",
@@ -17710,6 +17729,25 @@
       "start_date": null,
       "end_date": "2026-12-18T00:00:00+05:30",
       "deadline": "2026-12-18T00:00:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/smart-mobility-innovation-challenge-2026-army-institute-of-technology-pune-1836830",
+      "title": "Smart Mobility Innovation Challenge 2026",
+      "organizer": "Army Institute of technology, Pune",
+      "mode": "Offline",
+      "venue_address": "Army Institute of technology, Pune, India",
+      "city": "India",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b0d9ae9ae80c_images.jpeg",
+      "start_date": null,
+      "end_date": "2026-12-18T21:24:00+05:30",
+      "deadline": "2026-12-18T21:24:00+05:30",
       "prize_pool": "₹1,50,000",
       "tags": [
         "College Fest",
@@ -18238,7 +18276,7 @@
       "mode": "Online",
       "venue_address": "Virtual (Unstop Platform)",
       "city": "Online",
-      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b0d40f15096c_organisation_image-MpjUB9qRto134521824P7fdB4e6os.png",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b0e5fef599dd_section_2.png",
       "start_date": null,
       "end_date": "2026-12-28T15:01:00+05:30",
       "deadline": "2026-12-28T15:01:00+05:30",
@@ -18391,6 +18429,25 @@
       "venue_address": "Virtual (Unstop Platform)",
       "city": "Online",
       "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b0ae4de647e6_organisation_image-nruGdvc0Uo391133710dZYZ30FMho.png",
+      "start_date": null,
+      "end_date": "2026-12-31T00:00:00+05:30",
+      "deadline": "2026-12-31T00:00:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/404-not-foundhackathon-edition-404-afterhours-1828118",
+      "title": "404 Not Found:Hackathon edition ",
+      "organizer": "404 Afterhours",
+      "mode": "Offline",
+      "venue_address": "404 Afterhours, India",
+      "city": "India",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b06dba045f20_gemini_generated_image_s4hoihs4hoihs4ho_1.png",
       "start_date": null,
       "end_date": "2026-12-31T00:00:00+05:30",
       "deadline": "2026-12-31T00:00:00+05:30",
@@ -18679,6 +18736,25 @@
       "start_date": null,
       "end_date": "2027-01-07T10:00:42+05:30",
       "deadline": "2027-01-07T10:00:42+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/build-setu-2026-national-prototype-ai-hackathon-gyan-setu-1837448",
+      "title": "Build Setu 2026: National Prototype & Ai Hackathon",
+      "organizer": "Gyan Setu",
+      "mode": "Online",
+      "venue_address": "Virtual (Unstop Platform)",
+      "city": "Online",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b0e10faeebc4_36531.jpg",
+      "start_date": null,
+      "end_date": "2027-01-08T10:30:00+05:30",
+      "deadline": "2027-01-08T10:30:00+05:30",
       "prize_pool": "₹1,50,000",
       "tags": [
         "College Fest",
