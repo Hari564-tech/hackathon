@@ -1,6 +1,6 @@
 {
-  "last_synced_at": "2026-12-02T09:51:31.268504+00:00",
-  "total_count": 1056,
+  "last_synced_at": "2026-12-03T14:13:51.101222+00:00",
+  "total_count": 1067,
   "hackathons": [
     {
       "source": "Unstop",
@@ -17035,6 +17035,25 @@
     },
     {
       "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/webverse-vishwakarma-institute-of-technology-pune-1837898",
+      "title": "Webverse 2026",
+      "organizer": "Vishwakarma Institute Of Technology, Pune",
+      "mode": "Offline",
+      "venue_address": "Vishwakarma Institute Of Technology, Pune, India",
+      "city": "India",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b0e6aacdfa1e_sesa_logo.jpg",
+      "start_date": null,
+      "end_date": "2026-12-09T18:00:00+05:30",
+      "deadline": "2026-12-09T18:00:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
       "source_url": "https://unstop.com/hackathons/hackathons/ai-kaushal-hackathon-2026-indian-institute-of-information-technology-iiit-lucknow-1817798",
       "title": "AI Kaushal Hackathon 2026",
       "organizer": "Indian Institute of Information Technology (IIIT), Lucknow",
@@ -17738,25 +17757,6 @@
     },
     {
       "source": "Unstop",
-      "source_url": "https://unstop.com/hackathons/hackathons/webverse-vishwakarma-institute-of-technology-pune-1837898",
-      "title": "Webverse 2026",
-      "organizer": "Vishwakarma Institute Of Technology, Pune",
-      "mode": "Offline",
-      "venue_address": "Vishwakarma Institute Of Technology, Pune, India",
-      "city": "India",
-      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b0e6aacdfa1e_sesa_logo.jpg",
-      "start_date": null,
-      "end_date": "2026-12-16T13:45:00+05:30",
-      "deadline": "2026-12-16T13:45:00+05:30",
-      "prize_pool": "₹1,50,000",
-      "tags": [
-        "College Fest",
-        "Coding",
-        "Engineering"
-      ]
-    },
-    {
-      "source": "Unstop",
       "source_url": "https://unstop.com/hackathons/hackathons/codeelitepune-hack-with-pune-hackwithpune-1794522",
       "title": "CodeElitePune - Hack With Pune",
       "organizer": "HackWithPune",
@@ -17900,6 +17900,25 @@
       "start_date": null,
       "end_date": "2026-12-19T17:15:00+05:30",
       "deadline": "2026-12-19T17:15:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/protocol-03-code-variant-1836910",
+      "title": "Protocol-03 National Level Hackathon",
+      "organizer": "Code Variant",
+      "mode": "Online",
+      "venue_address": "Virtual (Unstop Platform)",
+      "city": "Online",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b0f1f4be015f_codevariant.png",
+      "start_date": null,
+      "end_date": "2026-12-19T18:01:00+05:30",
+      "deadline": "2026-12-19T18:01:00+05:30",
       "prize_pool": "₹1,50,000",
       "tags": [
         "College Fest",
@@ -18166,6 +18185,25 @@
       "start_date": null,
       "end_date": "2026-12-22T23:59:40+05:30",
       "deadline": "2026-12-22T23:59:40+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/ofed-agent-engineering-hackathon-2026-data-evals-optimisation-build-and-measure-ai-agents-ofpeople-foundation-1840412",
+      "title": "OfEd Agent Engineering Hackathon 2026: Data, Evals & Optimisation – Build and Measure AI Agents",
+      "organizer": "Ofpeople Foundation",
+      "mode": "Online",
+      "venue_address": "Virtual (Unstop Platform)",
+      "city": "Online",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b1028d44d88e_organisation_image-jAYD8NfLdU1436358579jnb2YZNStd.png",
+      "start_date": null,
+      "end_date": "2026-12-23T18:37:00+05:30",
+      "deadline": "2026-12-23T18:37:00+05:30",
       "prize_pool": "₹1,50,000",
       "tags": [
         "College Fest",
@@ -18593,6 +18631,25 @@
     },
     {
       "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/operation-blackout-doomsday-protocol-ctf-operation-blackout-doomsday-protocol-ctf-exoquest-1841367",
+      "title": "Operation Blackout: Doomsday Protocol CTF",
+      "organizer": "ExoQuest",
+      "mode": "Online",
+      "venue_address": "Virtual (Unstop Platform)",
+      "city": "Online",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b10f448a1ff4_logo_bg.png",
+      "start_date": null,
+      "end_date": "2027-01-02T23:59:00+05:30",
+      "deadline": "2027-01-02T23:59:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
       "source_url": "https://unstop.com/hackathons/hackathons/bharat-academix-global-innovatex-2027-bharat-academix-1826250",
       "title": "Bharat Academix Global Innovatex 2027",
       "organizer": "Bharat Academix",
@@ -18622,6 +18679,25 @@
       "start_date": null,
       "end_date": "2027-01-03T23:59:00+05:30",
       "deadline": "2027-01-03T23:59:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/hackthefuture-hackathon-buildx-1839918",
+      "title": "HackTheFuture Hackathon",
+      "organizer": "BuildX",
+      "mode": "Online",
+      "venue_address": "Virtual (Unstop Platform)",
+      "city": "Online",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6af6316c7c2c7_buildx-logo-concept-1.png",
+      "start_date": null,
+      "end_date": "2027-01-04T10:01:20+05:30",
+      "deadline": "2027-01-04T10:01:20+05:30",
       "prize_pool": "₹1,50,000",
       "tags": [
         "College Fest",
@@ -19258,6 +19334,25 @@
     },
     {
       "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/algoutsav-2027-nit-rourkela-1798284",
+      "title": "AlgoUtsav 2027",
+      "organizer": "National Institute of Technology (NIT), Rourkela",
+      "mode": "Offline",
+      "venue_address": "National Institute of Technology (NIT), Rourkela, India",
+      "city": "India",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b0fc2f48b814_whatsapp_image_2026-12-02_at_12_30_22_pm.jpeg",
+      "start_date": null,
+      "end_date": "2027-01-24T16:00:00+05:30",
+      "deadline": "2027-01-24T16:00:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
       "source_url": "https://unstop.com/hackathons/hackathons/quasar-50-36-hour-international-hackathon-vasantdada-patil-pratishthans-college-of-engineering-and-visual-art-1772406",
       "title": "Quasar 5.0: 36-Hour International Hackathon",
       "organizer": "Vasantdada Patil Pratishthan's College of Engineering and Visual Arts, Mumbai, Maharashtra",
@@ -19268,6 +19363,25 @@
       "start_date": null,
       "end_date": "2027-01-24T23:59:00+05:30",
       "deadline": "2027-01-24T23:59:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/hacknexus27-kpr-institution-of-engineering-and-technology-1825823",
+      "title": "HackNexus’27",
+      "organizer": "KPR Institution of Engineering and Technology",
+      "mode": "Offline",
+      "venue_address": "KPR Institution of Engineering and Technology, India",
+      "city": "India",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b10690aa215b_organisation_image-v5fSrkVjjg47349830WblMiSpdw8.png",
+      "start_date": null,
+      "end_date": "2027-01-27T00:00:00+05:30",
+      "deadline": "2027-01-27T00:00:00+05:30",
       "prize_pool": "₹1,50,000",
       "tags": [
         "College Fest",
@@ -19429,6 +19543,25 @@
     },
     {
       "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/gemini-ai-hackathon-2026-anna-university-au-chennai-1841214",
+      "title": "Gemini AI Hackathon 2026",
+      "organizer": "Anna University (AU), Chennai",
+      "mode": "Online",
+      "venue_address": "Virtual (Unstop Platform)",
+      "city": "Online",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b10f259480b8_University.jpeg",
+      "start_date": null,
+      "end_date": "2027-01-31T07:49:00+05:30",
+      "deadline": "2027-01-31T07:49:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
       "source_url": "https://unstop.com/hackathons/hackathons/incursion-2027-24-hour-national-level-hackathon-dr-dy-patil-institute-of-technology-1806016",
       "title": "Incursion 2027 24-Hour National Level Hackathon",
       "organizer": "Dr. DY Patil Institute of Technology",
@@ -19458,6 +19591,25 @@
       "start_date": null,
       "end_date": "2027-01-31T15:00:00+05:30",
       "deadline": "2027-01-31T15:00:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/winter-of-code-social-2026-code-social-1841253",
+      "title": "Winter of Code Social 2026",
+      "organizer": "Code Social",
+      "mode": "Online",
+      "venue_address": "Virtual (Unstop Platform)",
+      "city": "Online",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b10e2e85419e_cs-logo.png",
+      "start_date": null,
+      "end_date": "2027-02-01T00:00:00+05:30",
+      "deadline": "2027-02-01T00:00:00+05:30",
       "prize_pool": "₹1,50,000",
       "tags": [
         "College Fest",
@@ -19790,6 +19942,44 @@
     },
     {
       "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/hackground-india-20-techhybr-1839990",
+      "title": "HackGround INDIA 2.0",
+      "organizer": "TechHybr",
+      "mode": "Offline",
+      "venue_address": "TechHybr, India",
+      "city": "India",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b102ba697387_organisation_image-EGKvtOGgdt1772723842QCLIeH985m.png",
+      "start_date": null,
+      "end_date": "2027-02-13T18:00:00+05:30",
+      "deadline": "2027-02-13T18:00:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/bot-folio-indian-institute-of-management-iim-kozhikode-kochi-campus-1837310",
+      "title": "BOTFOLIO: The Game Theory X Finance Competition",
+      "organizer": "Indian Institute of Management (IIM), Kozhikode - Kochi Campus",
+      "mode": "Offline",
+      "venue_address": "Indian Institute of Management (IIM), Kozhikode - Kochi Campus, India",
+      "city": "India",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b116890c1863_IIMK.png",
+      "start_date": null,
+      "end_date": "2027-02-14T23:59:00+05:30",
+      "deadline": "2027-02-14T23:59:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
       "source_url": "https://unstop.com/hackathons/hackathons/india-got-spot-10-swastik-community-1771992",
       "title": "INDIA GOT SPOT 1.0",
       "organizer": "Swastik Community",
@@ -19810,6 +20000,25 @@
     {
       "source": "Unstop",
       "source_url": "https://unstop.com/hackathons/hackathons/incpetrix-30-faculty-of-engineering-and-technology-jain-deemed-to-be-university-1794479",
+      "title": "Inceptrix 3.0",
+      "organizer": "Faculty of Engineering and Technology, Jain Deemed to be University",
+      "mode": "Offline",
+      "venue_address": "Faculty of Engineering and Technology, Jain Deemed to be University, India",
+      "city": "India",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6af2edb262e0d_inceptrix_3_0_posters_4.png",
+      "start_date": null,
+      "end_date": "2027-02-20T20:00:00+05:30",
+      "deadline": "2027-02-20T20:00:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/inceptrix-30-faculty-of-engineering-and-technology-jain-deemed-to-be-university-1794479",
       "title": "Inceptrix 3.0",
       "organizer": "Faculty of Engineering and Technology, Jain Deemed to be University",
       "mode": "Offline",
