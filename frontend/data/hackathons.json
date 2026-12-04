@@ -1,6 +1,6 @@
 {
-  "last_synced_at": "2026-12-03T14:13:51.101222+00:00",
-  "total_count": 1067,
+  "last_synced_at": "2026-12-04T09:25:24.262914+00:00",
+  "total_count": 1072,
   "hackathons": [
     {
       "source": "Unstop",
@@ -17757,6 +17757,25 @@
     },
     {
       "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/grab-the-tech-hackathon-2026-27-grab-the-tech-1842145",
+      "title": "GRAB THE TECH X The Code Vibes Hackathon 2026–27",
+      "organizer": "GRAB THE TECH",
+      "mode": "Offline",
+      "venue_address": "GRAB THE TECH, India",
+      "city": "India",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b119b0ae9b98_organisation_image-ZK6rzAeHZh723339984p5XugzlMPW.png",
+      "start_date": null,
+      "end_date": "2026-12-15T23:59:00+05:30",
+      "deadline": "2026-12-15T23:59:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
       "source_url": "https://unstop.com/hackathons/hackathons/codeelitepune-hack-with-pune-hackwithpune-1794522",
       "title": "CodeElitePune - Hack With Pune",
       "organizer": "HackWithPune",
@@ -17881,6 +17900,25 @@
       "start_date": null,
       "end_date": "2026-12-19T14:00:00+05:30",
       "deadline": "2026-12-19T14:00:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/the-frontier-frontend-arena-1842146",
+      "title": "The Frontier",
+      "organizer": "Frontend Arena",
+      "mode": "Online",
+      "venue_address": "Virtual (Unstop Platform)",
+      "city": "Online",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b116f22d9670_fa_logo.png",
+      "start_date": null,
+      "end_date": "2026-12-19T17:00:00+05:30",
+      "deadline": "2026-12-19T17:00:00+05:30",
       "prize_pool": "₹1,50,000",
       "tags": [
         "College Fest",
@@ -18318,6 +18356,25 @@
       "start_date": null,
       "end_date": "2026-12-25T23:59:00+05:30",
       "deadline": "2026-12-25T23:59:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/echoverse-2026-echo-engineers-1841591",
+      "title": "EchoVerse 2026",
+      "organizer": "ECHO ENGINEERS",
+      "mode": "Offline",
+      "venue_address": "ECHO ENGINEERS, India",
+      "city": "India",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b1121e7bab32_1000174377.png",
+      "start_date": null,
+      "end_date": "2026-12-26T09:01:00+05:30",
+      "deadline": "2026-12-26T09:01:00+05:30",
       "prize_pool": "₹1,50,000",
       "tags": [
         "College Fest",
@@ -19591,6 +19648,44 @@
       "start_date": null,
       "end_date": "2027-01-31T15:00:00+05:30",
       "deadline": "2027-01-31T15:00:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/interloop-ai-hackathon-interloop-consulting-1842005",
+      "title": "Interloop AI Hackathon ",
+      "organizer": "Interloop Consulting",
+      "mode": "Offline",
+      "venue_address": "Interloop Consulting, India",
+      "city": "India",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b12846ced469_organisation_image-tovRBYnM4A743835547EVjtlg6Mek.png",
+      "start_date": null,
+      "end_date": "2027-01-31T17:43:00+05:30",
+      "deadline": "2027-01-31T17:43:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/dataforge-e-summit-27-e-summit27-iit-roorkee-indian-institute-of-technology-roorkee-1832285",
+      "title": "DATAFORGE || E-Summit'27",
+      "organizer": "Indian Institute of Technology Roorkee",
+      "mode": "Offline",
+      "venue_address": "Indian Institute of Technology Roorkee, India",
+      "city": "India",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b1043d91f35e_6968db2e0f41b_iitr_new_logo_color.webp",
+      "start_date": null,
+      "end_date": "2027-01-31T23:59:00+05:30",
+      "deadline": "2027-01-31T23:59:00+05:30",
       "prize_pool": "₹1,50,000",
       "tags": [
         "College Fest",
