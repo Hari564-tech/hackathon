@@ -1,6 +1,6 @@
 {
-  "last_synced_at": "2026-12-04T09:25:24.262914+00:00",
-  "total_count": 1072,
+  "last_synced_at": "2026-12-04T20:08:32.692055+00:00",
+  "total_count": 1074,
   "hackathons": [
     {
       "source": "Unstop",
@@ -17757,25 +17757,6 @@
     },
     {
       "source": "Unstop",
-      "source_url": "https://unstop.com/hackathons/hackathons/grab-the-tech-hackathon-2026-27-grab-the-tech-1842145",
-      "title": "GRAB THE TECH X The Code Vibes Hackathon 2026–27",
-      "organizer": "GRAB THE TECH",
-      "mode": "Offline",
-      "venue_address": "GRAB THE TECH, India",
-      "city": "India",
-      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b119b0ae9b98_organisation_image-ZK6rzAeHZh723339984p5XugzlMPW.png",
-      "start_date": null,
-      "end_date": "2026-12-15T23:59:00+05:30",
-      "deadline": "2026-12-15T23:59:00+05:30",
-      "prize_pool": "₹1,50,000",
-      "tags": [
-        "College Fest",
-        "Coding",
-        "Engineering"
-      ]
-    },
-    {
-      "source": "Unstop",
       "source_url": "https://unstop.com/hackathons/hackathons/codeelitepune-hack-with-pune-hackwithpune-1794522",
       "title": "CodeElitePune - Hack With Pune",
       "organizer": "HackWithPune",
@@ -19182,6 +19163,25 @@
     },
     {
       "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/dunesday-igdtuw-delhi-1843390",
+      "title": "Dunesday",
+      "organizer": "Indira Gandhi Delhi Technical University for Women (IGDTUW), Delhi",
+      "mode": "Offline",
+      "venue_address": "Indira Gandhi Delhi Technical University for Women (IGDTUW), Delhi, India",
+      "city": "India",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b12e4c65a837_screenshot_2026-12-04_at_9_35_04_pm.png",
+      "start_date": null,
+      "end_date": "2027-01-11T17:00:00+05:30",
+      "deadline": "2027-01-11T17:00:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
       "source_url": "https://unstop.com/hackathons/hackathons/hack-uttar-pradesh-2026-riwa-creatives-1817499",
       "title": "Hack Uttar Pradesh 2026",
       "organizer": "Riwa Creatives",
@@ -19211,6 +19211,25 @@
       "start_date": null,
       "end_date": "2027-01-12T08:39:00+05:30",
       "deadline": "2027-01-12T08:39:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/grab-the-tech-hackathon-2026-27-grab-the-tech-1842145",
+      "title": "GRAB THE TECH X The Code Vibes Hackathon 2026–27",
+      "organizer": "GRAB THE TECH",
+      "mode": "Offline",
+      "venue_address": "GRAB THE TECH, India",
+      "city": "India",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b12873d5d5ba_organisation_image-ZK6rzAeHZh723339984p5XugzlMPW.png",
+      "start_date": null,
+      "end_date": "2027-01-13T21:01:00+05:30",
+      "deadline": "2027-01-13T21:01:00+05:30",
       "prize_pool": "₹1,50,000",
       "tags": [
         "College Fest",
@@ -20043,7 +20062,7 @@
       "mode": "Offline",
       "venue_address": "TechHybr, India",
       "city": "India",
-      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b102ba697387_organisation_image-EGKvtOGgdt1772723842QCLIeH985m.png",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b12d7d2181cf_organisation_image-EGKvtOGgdt1772723842QCLIeH985m.png",
       "start_date": null,
       "end_date": "2027-02-13T18:00:00+05:30",
       "deadline": "2027-02-13T18:00:00+05:30",
@@ -20123,6 +20142,25 @@
       "start_date": null,
       "end_date": "2027-02-20T20:00:00+05:30",
       "deadline": "2027-02-20T20:00:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/techfiesta27-pune-institute-of-computer-technology-pict-pune-1842625",
+      "title": "TechFiesta'27",
+      "organizer": "Pune Institute Of Computer Technology (PICT)  Pune",
+      "mode": "Online",
+      "venue_address": "Virtual (Unstop Platform)",
+      "city": "Online",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b11bc3a42966_screenshot_2026-12-04_002938.png",
+      "start_date": null,
+      "end_date": "2027-02-21T00:54:00+05:30",
+      "deadline": "2027-02-21T00:54:00+05:30",
       "prize_pool": "₹1,50,000",
       "tags": [
         "College Fest",
