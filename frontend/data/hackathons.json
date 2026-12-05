@@ -1,6 +1,6 @@
 {
-  "last_synced_at": "2026-12-05T05:27:06.526086+00:00",
-  "total_count": 1078,
+  "last_synced_at": "2026-12-05T14:57:43.389877+00:00",
+  "total_count": 1079,
   "hackathons": [
     {
       "source": "Unstop",
@@ -17852,6 +17852,25 @@
     },
     {
       "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/build-hired-sprint-workelate-1844651",
+      "title": "Build & Hired Sprint",
+      "organizer": "Workelate",
+      "mode": "Offline",
+      "venue_address": "Workelate, India",
+      "city": "India",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b13af66af99d_screenshot_2026-12-05_at_11_59_46_am.png",
+      "start_date": null,
+      "end_date": "2026-12-19T00:00:00+05:30",
+      "deadline": "2026-12-19T00:00:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
       "source_url": "https://unstop.com/hackathons/hackathons/srujan-2026-15-lakh-mega-hackathon-in-association-with-lt-bk-birla-college-1768041",
       "title": "Srujan 2026 - 1.5 Lakh Mega Hackathon In association with L&T Edutech - Online Round is Free, No Rs 1200 Charged in it",
       "organizer": "Bk birla College",
@@ -19049,25 +19068,6 @@
     },
     {
       "source": "Unstop",
-      "source_url": "https://unstop.com/hackathons/hackathons/kalpa-2026-deep-tech-hackathon-kairos-creative-1829531",
-      "title": "Kalpa 2026: Deep Tech Hackathon",
-      "organizer": "Kairos Creative",
-      "mode": "Online",
-      "venue_address": "Virtual (Unstop Platform)",
-      "city": "Online",
-      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b130afd8ad2a_2-image-ec77f58f.png",
-      "start_date": null,
-      "end_date": "2027-01-07T23:59:00+05:30",
-      "deadline": "2027-01-07T23:59:00+05:30",
-      "prize_pool": "₹1,50,000",
-      "tags": [
-        "College Fest",
-        "Coding",
-        "Engineering"
-      ]
-    },
-    {
-      "source": "Unstop",
       "source_url": "https://unstop.com/hackathons/hackathons/build-setu-2026-national-prototype-ai-hackathon-gyan-setu-1837448",
       "title": "Build Setu 2026: National Prototype & Ai Hackathon",
       "organizer": "Gyan Setu",
@@ -19302,7 +19302,7 @@
       "mode": "Offline",
       "venue_address": "GRAB THE TECH, India",
       "city": "India",
-      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b12873d5d5ba_organisation_image-ZK6rzAeHZh723339984p5XugzlMPW.png",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b13feb743dee_organisation_image-ZK6rzAeHZh723339984p5XugzlMPW.png",
       "start_date": null,
       "end_date": "2027-01-13T21:01:00+05:30",
       "deadline": "2027-01-13T21:01:00+05:30",
@@ -19496,6 +19496,25 @@
       "start_date": null,
       "end_date": "2027-01-24T16:00:00+05:30",
       "deadline": "2027-01-24T16:00:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/kalpa-2026-deep-tech-hackathon-kairos-creative-1829531",
+      "title": "Kalpa 2026: Deep Tech Hackathon",
+      "organizer": "Kairos Creative",
+      "mode": "Online",
+      "venue_address": "Virtual (Unstop Platform)",
+      "city": "Online",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b13c254701a3_1-kalpa-logo-rounded-99221274.png",
+      "start_date": null,
+      "end_date": "2027-01-24T23:38:00+05:30",
+      "deadline": "2027-01-24T23:38:00+05:30",
       "prize_pool": "₹1,50,000",
       "tags": [
         "College Fest",
@@ -19772,7 +19791,7 @@
     {
       "source": "Unstop",
       "source_url": "https://unstop.com/hackathons/hackathons/dataforge-e-summit-27-e-summit27-iit-roorkee-indian-institute-of-technology-roorkee-1832285",
-      "title": "DATAFORGE || E-Summit'27",
+      "title": "DataForge || E-Summit'27",
       "organizer": "Indian Institute of Technology Roorkee",
       "mode": "Offline",
       "venue_address": "Indian Institute of Technology Roorkee, India",
@@ -20152,12 +20171,12 @@
     {
       "source": "Unstop",
       "source_url": "https://unstop.com/hackathons/hackathons/bot-folio-indian-institute-of-management-iim-kozhikode-kochi-campus-1837310",
-      "title": "BOTFOLIO: The Game Theory X Finance Competition",
+      "title": "BOTFOLIO: The Finance X Game Theory Competition",
       "organizer": "Indian Institute of Management (IIM), Kozhikode - Kochi Campus",
       "mode": "Offline",
       "venue_address": "Indian Institute of Management (IIM), Kozhikode - Kochi Campus, India",
       "city": "India",
-      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b116890c1863_IIMK.png",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b13e06a7fa89_IIMK.png",
       "start_date": null,
       "end_date": "2027-02-14T23:59:00+05:30",
       "deadline": "2027-02-14T23:59:00+05:30",
