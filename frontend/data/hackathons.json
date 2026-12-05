@@ -1,6 +1,6 @@
 {
-  "last_synced_at": "2026-12-04T20:08:32.692055+00:00",
-  "total_count": 1074,
+  "last_synced_at": "2026-12-05T05:27:06.526086+00:00",
+  "total_count": 1078,
   "hackathons": [
     {
       "source": "Unstop",
@@ -17358,6 +17358,25 @@
     },
     {
       "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/cosmothon-cosmino-1843777",
+      "title": "Cosmothon",
+      "organizer": "Cosmino",
+      "mode": "Online",
+      "venue_address": "Virtual (Unstop Platform)",
+      "city": "Online",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b12b6662ab79_logo-01.png",
+      "start_date": null,
+      "end_date": "2026-12-12T23:59:00+05:30",
+      "deadline": "2026-12-12T23:59:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
       "source_url": "https://unstop.com/hackathons/hackathons/codewarriors-india-2026-national-hackathon-buildx-1817737",
       "title": "CodeWarriors India 2026 - National Hackathon",
       "organizer": "BuildX",
@@ -17985,6 +18004,25 @@
     },
     {
       "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/collzap-college-fest26-hackathon-collzap-college-fest26-collzap-1821495",
+      "title": "Collzap College Fest'26 (Hackathon)",
+      "organizer": "Collzap",
+      "mode": "Online",
+      "venue_address": "Virtual (Unstop Platform)",
+      "city": "Online",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b1395b216067_organisation_image-EIGrcYrpcH1855177502aDhZUpRlZX.png",
+      "start_date": null,
+      "end_date": "2026-12-20T00:01:00+05:30",
+      "deadline": "2026-12-20T00:01:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
       "source_url": "https://unstop.com/hackathons/hackathons/hackday-20-decodep-community-1773120",
       "title": "Hackday 2.0",
       "organizer": "Decodep Community",
@@ -18337,6 +18375,25 @@
       "start_date": null,
       "end_date": "2026-12-25T23:59:00+05:30",
       "deadline": "2026-12-25T23:59:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/scetathon-20-sarvajanik-college-of-engineering-and-technology-scet-surat-1843198",
+      "title": "Scetathon 2.0",
+      "organizer": "Sarvajanik College of Engineering and Technology (SCET), Surat",
+      "mode": "Offline",
+      "venue_address": "Sarvajanik College of Engineering and Technology (SCET), Surat, India",
+      "city": "India",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b0f8522e8c41_logo.png",
+      "start_date": null,
+      "end_date": "2026-12-26T00:00:17+05:30",
+      "deadline": "2026-12-26T00:00:17+05:30",
       "prize_pool": "₹1,50,000",
       "tags": [
         "College Fest",
@@ -18983,6 +19040,25 @@
       "start_date": null,
       "end_date": "2027-01-07T10:00:42+05:30",
       "deadline": "2027-01-07T10:00:42+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/kalpa-2026-deep-tech-hackathon-kairos-creative-1829531",
+      "title": "Kalpa 2026: Deep Tech Hackathon",
+      "organizer": "Kairos Creative",
+      "mode": "Online",
+      "venue_address": "Virtual (Unstop Platform)",
+      "city": "Online",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b130afd8ad2a_2-image-ec77f58f.png",
+      "start_date": null,
+      "end_date": "2027-01-07T23:59:00+05:30",
+      "deadline": "2027-01-07T23:59:00+05:30",
       "prize_pool": "₹1,50,000",
       "tags": [
         "College Fest",
