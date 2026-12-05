@@ -1,6 +1,6 @@
 {
-  "last_synced_at": "2026-12-05T14:57:43.389877+00:00",
-  "total_count": 1079,
+  "last_synced_at": "2026-12-05T23:39:18.676808+00:00",
+  "total_count": 1083,
   "hackathons": [
     {
       "source": "Unstop",
@@ -17833,6 +17833,25 @@
     },
     {
       "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/codesummit-30-national-level-coding-competition-dy-patil-ramrao-adik-institute-of-technology-rait-navi-mumbai-1844897",
+      "title": "Codesummit 3.0 – National Level Coding Competition",
+      "organizer": "D.Y. Patil Ramrao Adik Institute of Technology (RAIT), Navi Mumbai",
+      "mode": "Offline",
+      "venue_address": "D.Y. Patil Ramrao Adik Institute of Technology (RAIT), Navi Mumbai, India",
+      "city": "India",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b1405de617ff_untitled_design_9.png",
+      "start_date": null,
+      "end_date": "2026-12-18T20:30:00+05:30",
+      "deadline": "2026-12-18T20:30:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
       "source_url": "https://unstop.com/hackathons/hackathons/truefoundry-forge-a-thon-techfest-iit-bombay-2026-27-techfest-iit-bombay-1819296",
       "title": "TrueFoundry Forge-a-thon | Techfest, IIT Bombay 2026-27",
       "organizer": "Indian Institute of Technology (IIT), Bombay",
@@ -18223,6 +18242,25 @@
       "start_date": null,
       "end_date": "2026-12-20T23:59:00+05:30",
       "deadline": "2026-12-20T23:59:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/realms-20-national-xr-hackathon-kj-somaiya-college-of-science-commerce-mumbai-maharashtra-1844916",
+      "title": "Realms 2.0 – National XR Hackathon",
+      "organizer": "KJ Somaiya College Of Science & Commerce, Mumbai, Maharashtra",
+      "mode": "Offline",
+      "venue_address": "KJ Somaiya College Of Science & Commerce, Mumbai, Maharashtra, India",
+      "city": "India",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b142e9d8c945_somaiya_logo.jpg",
+      "start_date": null,
+      "end_date": "2026-12-21T00:00:00+05:30",
+      "deadline": "2026-12-21T00:00:00+05:30",
       "prize_pool": "₹1,50,000",
       "tags": [
         "College Fest",
@@ -19543,6 +19581,25 @@
     },
     {
       "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/codeofduty-hackathon-wecodecoders-1845013",
+      "title": "CodeOfDuty Hackathon",
+      "organizer": "WeCodeCoders",
+      "mode": "Online",
+      "venue_address": "Virtual (Unstop Platform)",
+      "city": "Online",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b142d473d4c6_organisation_image-rdEtvQYYD71680906289sZyR2sXLs8.png",
+      "start_date": null,
+      "end_date": "2027-01-26T04:30:28+05:30",
+      "deadline": "2027-01-26T04:30:28+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
       "source_url": "https://unstop.com/hackathons/hackathons/hacknexus27-kpr-institution-of-engineering-and-technology-1825823",
       "title": "HackNexus’27",
       "organizer": "KPR Institution of Engineering and Technology",
@@ -19816,6 +19873,25 @@
       "venue_address": "Virtual (Unstop Platform)",
       "city": "Online",
       "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b10e2e85419e_cs-logo.png",
+      "start_date": null,
+      "end_date": "2027-02-01T00:00:00+05:30",
+      "deadline": "2027-02-01T00:00:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/beyond-limits-2027-beunwrapd-1844080",
+      "title": "Beyond Limits 2027",
+      "organizer": "Beunwrapd",
+      "mode": "Online",
+      "venue_address": "Virtual (Unstop Platform)",
+      "city": "Online",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b145c259e7b8_organisation_image-eAdMsqkHu71513233157XEJLEYFxnC.png",
       "start_date": null,
       "end_date": "2027-02-01T00:00:00+05:30",
       "deadline": "2027-02-01T00:00:00+05:30",
