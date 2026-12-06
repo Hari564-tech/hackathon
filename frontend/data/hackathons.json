@@ -1,6 +1,6 @@
 {
-  "last_synced_at": "2026-12-06T14:56:25.268361+00:00",
-  "total_count": 1086,
+  "last_synced_at": "2026-12-06T23:46:39.918404+00:00",
+  "total_count": 1087,
   "hackathons": [
     {
       "source": "Unstop",
@@ -16978,6 +16978,25 @@
     },
     {
       "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/vytron26-hackathon-droidecks-1786652",
+      "title": "VYTRON'26 Hackathon",
+      "organizer": "Droidecks",
+      "mode": "Online",
+      "venue_address": "Virtual (Unstop Platform)",
+      "city": "Online",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6aeb80e76959e_logo.png",
+      "start_date": null,
+      "end_date": "2026-12-08T00:00:05+05:30",
+      "deadline": "2026-12-08T00:00:05+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
       "source_url": "https://unstop.com/hackathons/hackathons/protothon-2k26-hindustan-institute-of-technology-and-science-hits-chennai-1814983",
       "title": "Protothon 2K26",
       "organizer": "Hindustan Institute of Technology and Science (HITS), Chennai",
@@ -17558,25 +17577,6 @@
       "start_date": null,
       "end_date": "2026-12-14T23:00:00+05:30",
       "deadline": "2026-12-14T23:00:00+05:30",
-      "prize_pool": "₹1,50,000",
-      "tags": [
-        "College Fest",
-        "Coding",
-        "Engineering"
-      ]
-    },
-    {
-      "source": "Unstop",
-      "source_url": "https://unstop.com/hackathons/hackathons/vytron26-hackathon-droidecks-1786652",
-      "title": "VYTRON'26 Hackathon",
-      "organizer": "Droidecks",
-      "mode": "Online",
-      "venue_address": "Virtual (Unstop Platform)",
-      "city": "Online",
-      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6aeb80e76959e_logo.png",
-      "start_date": null,
-      "end_date": "2026-12-14T23:59:05+05:30",
-      "deadline": "2026-12-14T23:59:05+05:30",
       "prize_pool": "₹1,50,000",
       "tags": [
         "College Fest",
@@ -19265,6 +19265,25 @@
       "venue_address": "Virtual (Unstop Platform)",
       "city": "Online",
       "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b0a50809d7e5_dsa_war_primary_logo.png",
+      "start_date": null,
+      "end_date": "2027-01-10T00:00:00+05:30",
+      "deadline": "2027-01-10T00:00:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/project-zero-2027-international-36-hour-online-hackathon-from-zero-to-startup-code-a-nova-1846518",
+      "title": "PROJECT ZERO 2027 | International 36-Hour Online Hackathon – From Zero to Startup",
+      "organizer": "Code-A-Nova",
+      "mode": "Online",
+      "venue_address": "Virtual (Unstop Platform)",
+      "city": "Online",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b157cddeb599_general_corporate_department.png",
       "start_date": null,
       "end_date": "2027-01-10T00:00:00+05:30",
       "deadline": "2027-01-10T00:00:00+05:30",
