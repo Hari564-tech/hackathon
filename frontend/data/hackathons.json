@@ -1,6 +1,6 @@
 {
-  "last_synced_at": "2026-12-05T23:39:18.676808+00:00",
-  "total_count": 1083,
+  "last_synced_at": "2026-12-06T05:02:57.447354+00:00",
+  "total_count": 1084,
   "hackathons": [
     {
       "source": "Unstop",
@@ -17558,6 +17558,25 @@
       "start_date": null,
       "end_date": "2026-12-14T23:00:00+05:30",
       "deadline": "2026-12-14T23:00:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/vytron26-hackathon-droidecks-1786652",
+      "title": "VYTRON'26 Hackathon",
+      "organizer": "Droidecks",
+      "mode": "Online",
+      "venue_address": "Virtual (Unstop Platform)",
+      "city": "Online",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6aeb80e76959e_logo.png",
+      "start_date": null,
+      "end_date": "2026-12-14T23:59:05+05:30",
+      "deadline": "2026-12-14T23:59:05+05:30",
       "prize_pool": "₹1,50,000",
       "tags": [
         "College Fest",
