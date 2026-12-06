@@ -1,6 +1,6 @@
 {
-  "last_synced_at": "2026-12-06T05:02:57.447354+00:00",
-  "total_count": 1084,
+  "last_synced_at": "2026-12-06T14:56:25.268361+00:00",
+  "total_count": 1086,
   "hackathons": [
     {
       "source": "Unstop",
@@ -17852,25 +17852,6 @@
     },
     {
       "source": "Unstop",
-      "source_url": "https://unstop.com/hackathons/hackathons/codesummit-30-national-level-coding-competition-dy-patil-ramrao-adik-institute-of-technology-rait-navi-mumbai-1844897",
-      "title": "Codesummit 3.0 – National Level Coding Competition",
-      "organizer": "D.Y. Patil Ramrao Adik Institute of Technology (RAIT), Navi Mumbai",
-      "mode": "Offline",
-      "venue_address": "D.Y. Patil Ramrao Adik Institute of Technology (RAIT), Navi Mumbai, India",
-      "city": "India",
-      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b1405de617ff_untitled_design_9.png",
-      "start_date": null,
-      "end_date": "2026-12-18T20:30:00+05:30",
-      "deadline": "2026-12-18T20:30:00+05:30",
-      "prize_pool": "₹1,50,000",
-      "tags": [
-        "College Fest",
-        "Coding",
-        "Engineering"
-      ]
-    },
-    {
-      "source": "Unstop",
       "source_url": "https://unstop.com/hackathons/hackathons/truefoundry-forge-a-thon-techfest-iit-bombay-2026-27-techfest-iit-bombay-1819296",
       "title": "TrueFoundry Forge-a-thon | Techfest, IIT Bombay 2026-27",
       "organizer": "Indian Institute of Technology (IIT), Bombay",
@@ -18802,6 +18783,25 @@
     },
     {
       "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/codesummit-30-national-level-coding-competition-dy-patil-ramrao-adik-institute-of-technology-rait-navi-mumbai-1844897",
+      "title": "Codesummit 3.0 – National Level Coding Competition",
+      "organizer": "D.Y. Patil Ramrao Adik Institute of Technology (RAIT), Navi Mumbai",
+      "mode": "Offline",
+      "venue_address": "D.Y. Patil Ramrao Adik Institute of Technology (RAIT), Navi Mumbai, India",
+      "city": "India",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b1405de617ff_untitled_design_9.png",
+      "start_date": null,
+      "end_date": "2027-01-02T13:00:00+05:30",
+      "deadline": "2027-01-02T13:00:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
       "source_url": "https://unstop.com/hackathons/hackathons/operation-blackout-doomsday-protocol-ctf-operation-blackout-doomsday-protocol-ctf-exoquest-1841367",
       "title": "Operation Blackout: Doomsday Protocol CTF",
       "organizer": "ExoQuest",
@@ -19011,6 +19011,25 @@
     },
     {
       "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/codeofduty-hackathon-wecodecoders-1845013",
+      "title": "CodeOfDuty Hackathon",
+      "organizer": "WeCodeCoders",
+      "mode": "Online",
+      "venue_address": "Virtual (Unstop Platform)",
+      "city": "Online",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b142d473d4c6_organisation_image-rdEtvQYYD71680906289sZyR2sXLs8.png",
+      "start_date": null,
+      "end_date": "2027-01-06T10:00:45+05:30",
+      "deadline": "2027-01-06T10:00:45+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
       "source_url": "https://unstop.com/hackathons/hackathons/neurohack-2027-iit-madras-1781449",
       "title": "NeuroHack",
       "organizer": "Indian Institute of Technology (IIT), Madras",
@@ -19078,6 +19097,25 @@
       "start_date": null,
       "end_date": "2027-01-06T18:01:00+05:30",
       "deadline": "2027-01-06T18:01:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/versehack-10-open-innovation-hackathon-buildverse-community-1845342",
+      "title": "VERSEHACK 1.0 -Open Innovation Hackathon",
+      "organizer": "BuildVerse Community",
+      "mode": "Online",
+      "venue_address": "Virtual (Unstop Platform)",
+      "city": "Online",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b148e76a7d30_whatsapp_image_2026-12-06_at_2_43_40_am.jpeg",
+      "start_date": null,
+      "end_date": "2027-01-06T23:59:00+05:30",
+      "deadline": "2027-01-06T23:59:00+05:30",
       "prize_pool": "₹1,50,000",
       "tags": [
         "College Fest",
@@ -19467,6 +19505,25 @@
     },
     {
       "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/webathon-30-mh-saboo-siddik-college-of-engineering-1842576",
+      "title": "WEBATHON 3.0",
+      "organizer": "M.H. Saboo Siddik College Of Engineering",
+      "mode": "Offline",
+      "venue_address": "M.H. Saboo Siddik College Of Engineering, India",
+      "city": "India",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b11b6afdd40d_webathon3_0_logo.jpeg",
+      "start_date": null,
+      "end_date": "2027-01-21T18:00:00+05:30",
+      "deadline": "2027-01-21T18:00:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
       "source_url": "https://unstop.com/hackathons/hackathons/technova-2027-burhani-college-mumbai-1786992",
       "title": "Technova 2027",
       "organizer": "Burhani College, Mumbai",
@@ -19591,25 +19648,6 @@
       "start_date": null,
       "end_date": "2027-01-24T23:59:00+05:30",
       "deadline": "2027-01-24T23:59:00+05:30",
-      "prize_pool": "₹1,50,000",
-      "tags": [
-        "College Fest",
-        "Coding",
-        "Engineering"
-      ]
-    },
-    {
-      "source": "Unstop",
-      "source_url": "https://unstop.com/hackathons/hackathons/codeofduty-hackathon-wecodecoders-1845013",
-      "title": "CodeOfDuty Hackathon",
-      "organizer": "WeCodeCoders",
-      "mode": "Online",
-      "venue_address": "Virtual (Unstop Platform)",
-      "city": "Online",
-      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b142d473d4c6_organisation_image-rdEtvQYYD71680906289sZyR2sXLs8.png",
-      "start_date": null,
-      "end_date": "2027-01-26T04:30:28+05:30",
-      "deadline": "2027-01-26T04:30:28+05:30",
       "prize_pool": "₹1,50,000",
       "tags": [
         "College Fest",
