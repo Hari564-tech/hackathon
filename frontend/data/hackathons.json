@@ -1,6 +1,6 @@
 {
-  "last_synced_at": "2026-12-07T17:59:20.914103+00:00",
-  "total_count": 1099,
+  "last_synced_at": "2026-12-08T05:59:59.406381+00:00",
+  "total_count": 1104,
   "hackathons": [
     {
       "source": "Unstop",
@@ -17111,6 +17111,25 @@
     },
     {
       "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/promptwar-hack2skill-lovely-professional-university-lpu-punjab-1848639",
+      "title": "Promptwar hack2skill",
+      "organizer": "Lovely Professional University (LPU), Punjab",
+      "mode": "Online",
+      "venue_address": "Virtual (Unstop Platform)",
+      "city": "Online",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b16e8758b403_img_9563.jpeg",
+      "start_date": null,
+      "end_date": "2026-12-09T22:00:00+05:30",
+      "deadline": "2026-12-09T22:00:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
       "source_url": "https://unstop.com/hackathons/hackathons/codeencoders-india-2026-national-hackathon-wecodecoders-1823739",
       "title": "CodeEncoders India 2026 — National Hackathon",
       "organizer": "WeCodeCoders",
@@ -17536,6 +17555,25 @@
       "venue_address": "Panimalar Engineering College (PEC), Chennai, India",
       "city": "India",
       "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b0c60f3b2985_untitled_design.png",
+      "start_date": null,
+      "end_date": "2026-12-13T23:59:00+05:30",
+      "deadline": "2026-12-13T23:59:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/dcc-hackathon-2026-cyberstrike-root-probe-jai-hind-college-mumbai-maharashtra-1840666",
+      "title": "DCC Hackathon 2026 – CyberStrike | ROOT PROBE",
+      "organizer": "Jai Hind College, Mumbai, Maharashtra",
+      "mode": "Offline",
+      "venue_address": "Jai Hind College, Mumbai, Maharashtra, India",
+      "city": "India",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b1048b850ef0_dcclogo-1.jpg",
       "start_date": null,
       "end_date": "2026-12-13T23:59:00+05:30",
       "deadline": "2026-12-13T23:59:00+05:30",
@@ -19524,6 +19562,44 @@
     },
     {
       "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/technika-27-birla-institute-of-technology-bit-mesra-patna-campus-1848793",
+      "title": "TECHNIKA ’27",
+      "organizer": "Birla Institute of Technology (BIT), Mesra, Patna Campus",
+      "mode": "Offline",
+      "venue_address": "Birla Institute of Technology (BIT), Mesra, Patna Campus, India",
+      "city": "India",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b1787461123b_90ee8caa-0312-49f1-91a8-7674a51cf92b.jpg",
+      "start_date": null,
+      "end_date": "2027-01-15T09:01:00+05:30",
+      "deadline": "2027-01-15T09:01:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/orbitx-premier-hackathon-by-cosmos-the-science-club-manipal-university-mu-jaipur-1801235",
+      "title": "OrbitX - Premier Hackathon by Cosmos: The Science Club",
+      "organizer": "Manipal University (MU), Jaipur",
+      "mode": "Offline",
+      "venue_address": "Manipal University (MU), Jaipur, India",
+      "city": "India",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6af01c9a4c9f5_cosmoslogo.png",
+      "start_date": null,
+      "end_date": "2027-01-15T18:00:00+05:30",
+      "deadline": "2027-01-15T18:00:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
       "source_url": "https://unstop.com/hackathons/hackathons/codebuild-20-cobuild-1772164",
       "title": "CodeBuild 2.0",
       "organizer": "Cobuild",
@@ -20446,6 +20522,25 @@
       "start_date": null,
       "end_date": "2027-02-07T23:59:00+05:30",
       "deadline": "2027-02-07T23:59:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/code-kombat-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology-iiit-bhubane-1848744",
+      "title": "Code Kombat",
+      "organizer": "International Institute of Information Technology (IIIT), Bhubaneswar",
+      "mode": "Online",
+      "venue_address": "Virtual (Unstop Platform)",
+      "city": "Online",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6a7c962bc8992_20260729_010736.png",
+      "start_date": null,
+      "end_date": "2027-02-08T00:00:00+05:30",
+      "deadline": "2027-02-08T00:00:00+05:30",
       "prize_pool": "₹1,50,000",
       "tags": [
         "College Fest",
