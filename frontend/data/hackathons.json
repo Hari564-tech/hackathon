@@ -1,6 +1,6 @@
 {
-  "last_synced_at": "2026-12-08T17:56:35.726639+00:00",
-  "total_count": 1109,
+  "last_synced_at": "2026-12-09T03:09:14.066862+00:00",
+  "total_count": 1114,
   "hackathons": [
     {
       "source": "Unstop",
@@ -17516,7 +17516,7 @@
       "mode": "Offline",
       "venue_address": "BMSCE IEEE Student Branch, India",
       "city": "India",
-      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b18303301a90_organisation_image-DFcXbUhiEa816715791dszlWB7ddj.png",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b185078bee1c_organisation_image-DFcXbUhiEa816715791dszlWB7ddj.png",
       "start_date": null,
       "end_date": "2026-12-13T16:00:00+05:30",
       "deadline": "2026-12-13T16:00:00+05:30",
@@ -18137,6 +18137,25 @@
     },
     {
       "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/hackwise-the-hackathon-event-iris27-iris-2027-iim-indores-flagship-fest-iim-indore-1844967",
+      "title": "Hackwise: The Hackathon Event | IRIS'27",
+      "organizer": "Indian Institute of Management (IIM), Indore",
+      "mode": "Offline",
+      "venue_address": "Indian Institute of Management (IIM), Indore, India",
+      "city": "India",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b140cfb48624_whatsapp_image_2026-11-24_at_06_04_20.jpeg",
+      "start_date": null,
+      "end_date": "2026-12-19T23:59:00+05:30",
+      "deadline": "2026-12-19T23:59:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
       "source_url": "https://unstop.com/hackathons/hackathons/infriqa-design-build-operate-challenge-infriqa-1829467",
       "title": "Infriqa Design. Build. Operate. Challenge",
       "organizer": "Infriqa",
@@ -18422,6 +18441,25 @@
     },
     {
       "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/hackcrypt-20-beyond-the-red-line-thakur-ramnarayan-college-of-arts-and-commerce-1850696",
+      "title": "HackCrypt 2.0: Beyond the Red Line",
+      "organizer": "Thakur Ramnarayan College of Arts and Commerce",
+      "mode": "Offline",
+      "venue_address": "Thakur Ramnarayan College of Arts and Commerce, India",
+      "city": "India",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b18407c57744_uploadedmanual-6b099262ae541_img-20261111-wa0010.webp",
+      "start_date": null,
+      "end_date": "2026-12-22T00:00:00+05:30",
+      "deadline": "2026-12-22T00:00:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
       "source_url": "https://unstop.com/hackathons/hackathons/crp-seed-hackathon-2026-seed-global-education-services-private-limited-1798287",
       "title": "Seed Hackathon 2026",
       "organizer": "SEED Global Education Services Private Limited",
@@ -18460,6 +18498,25 @@
     },
     {
       "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/hackathoncodechallenges-axis-institute-of-technology-and-management-1850693",
+      "title": "Hackathon/Codechallenges",
+      "organizer": "Axis Institute of Technology and Management",
+      "mode": "Online",
+      "venue_address": "Virtual (Unstop Platform)",
+      "city": "Online",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b1857462de45_organisation_image-fLai4bNIkI1981412419uZbtmI4KZj.png",
+      "start_date": null,
+      "end_date": "2026-12-23T23:12:00+05:30",
+      "deadline": "2026-12-23T23:12:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
       "source_url": "https://unstop.com/hackathons/hackathons/buildathon-ai-hackathon-dr-mgr-institute-of-education-and-research-institute-1815227",
       "title": "Buildathon: AI Hackathon",
       "organizer": "Dr MGR Institute of Education and Research Institute",
@@ -18489,6 +18546,25 @@
       "start_date": null,
       "end_date": "2026-12-24T17:01:00+05:30",
       "deadline": "2026-12-24T17:01:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/bypass-ctf-army-institute-of-technology-ait-pune-1850647",
+      "title": "Bypass CTF",
+      "organizer": "Army Institute of Technology (AIT), Pune",
+      "mode": "Offline",
+      "venue_address": "Army Institute of Technology (AIT), Pune, India",
+      "city": "India",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b1839b434816_2.png",
+      "start_date": null,
+      "end_date": "2026-12-25T00:00:00+05:30",
+      "deadline": "2026-12-25T00:00:00+05:30",
       "prize_pool": "₹1,50,000",
       "tags": [
         "College Fest",
@@ -19287,6 +19363,25 @@
       "start_date": null,
       "end_date": "2027-01-06T23:59:00+05:30",
       "deadline": "2027-01-06T23:59:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/30-day-ai-agent-challenge-build-a-working-ai-agent-get-it-verified-ofed-professionals-ofpeople-foundation-1850452",
+      "title": "30-Day AI Agent Challenge – Build a Working AI Agent, Get It Verified | OfEd Professionals",
+      "organizer": "Ofpeople Foundation",
+      "mode": "Online",
+      "venue_address": "Virtual (Unstop Platform)",
+      "city": "Online",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b1849a4f3ba9_organisation_image-jAYD8NfLdU1436358579jnb2YZNStd.png",
+      "start_date": null,
+      "end_date": "2027-01-07T00:00:00+05:30",
+      "deadline": "2027-01-07T00:00:00+05:30",
       "prize_pool": "₹1,50,000",
       "tags": [
         "College Fest",
