@@ -1,6 +1,6 @@
 {
-  "last_synced_at": "2026-12-09T19:46:39.996287+00:00",
-  "total_count": 1122,
+  "last_synced_at": "2026-12-10T12:17:43.171719+00:00",
+  "total_count": 1128,
   "hackathons": [
     {
       "source": "Unstop",
@@ -18403,6 +18403,25 @@
     },
     {
       "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/hack-sangram-kernel-10-department-of-information-technology-jadavpur-university-1823424",
+      "title": "Hack Sangram",
+      "organizer": "Department of Information Technology, Jadavpur University",
+      "mode": "Offline",
+      "venue_address": "Department of Information Technology, Jadavpur University, India",
+      "city": "India",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b1a3442bf06a_1000597177.jpg",
+      "start_date": null,
+      "end_date": "2026-12-20T20:00:00+05:30",
+      "deadline": "2026-12-20T20:00:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
       "source_url": "https://unstop.com/hackathons/hackathons/ai-vibeathon-2026-24-hour-ai-hackathon-dotrepo-1789431",
       "title": "AI Vibeathon 2026: 24-Hour AI Hackathon",
       "organizer": "DotRepo",
@@ -18650,6 +18669,25 @@
     },
     {
       "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/idc-think-wave-2026-zeal-college-of-engineering-and-research-pune-1852026",
+      "title": "IDC-THINK-WAVE 2026",
+      "organizer": "Zeal College of Engineering and Research, Pune.",
+      "mode": "Offline",
+      "venue_address": "Zeal College of Engineering and Research, Pune., India",
+      "city": "India",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b1935917ded6_screenshot_2026-12-09_161846.png",
+      "start_date": null,
+      "end_date": "2026-12-25T17:00:00+05:30",
+      "deadline": "2026-12-25T17:00:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
       "source_url": "https://unstop.com/hackathons/hackathons/codequest-national-tech-hackathon-2026-dotrepo-1771441",
       "title": "CodeQuest: National Tech Hackathon 2026",
       "organizer": "DotRepo",
@@ -18831,6 +18869,25 @@
       "start_date": null,
       "end_date": "2026-12-26T23:59:00+05:30",
       "deadline": "2026-12-26T23:59:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/ai-agent-hackathon-2026-cosmicraft-labs-1852831",
+      "title": "AI AGENT HACKATHON 2026",
+      "organizer": "Cosmicraft Labs",
+      "mode": "Online",
+      "venue_address": "Virtual (Unstop Platform)",
+      "city": "Online",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b1a76de585cd_organisation_image-KiawUdbnFu451921545x3iN1lTUHL.png",
+      "start_date": null,
+      "end_date": "2026-12-27T20:00:00+05:30",
+      "deadline": "2026-12-27T20:00:00+05:30",
       "prize_pool": "₹1,50,000",
       "tags": [
         "College Fest",
@@ -20360,6 +20417,25 @@
     },
     {
       "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/aarambh-the-hr-hackathon-mishuk-labs-1853268",
+      "title": "AARAMBH -The HR Hackathon",
+      "organizer": "Mishuk Labs",
+      "mode": "Online",
+      "venue_address": "Virtual (Unstop Platform)",
+      "city": "Online",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b1a267988dfa_organisation_image-Rfn56xLyeo3955371505JWj0DPYiJ.png",
+      "start_date": null,
+      "end_date": "2027-01-31T00:00:00+05:30",
+      "deadline": "2027-01-31T00:00:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
       "source_url": "https://unstop.com/hackathons/hackathons/ai-codestorm-2026-proton-solutions-1826401",
       "title": "AI CodeStorm 2026 ",
       "organizer": "Proton Solutions",
@@ -21054,6 +21130,44 @@
       "start_date": null,
       "end_date": "2027-02-23T20:30:00+05:30",
       "deadline": "2027-02-23T20:30:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/mlcodefest-hackathon-prometeo-70-indian-institute-of-technology-iit-jodhpur-1852166",
+      "title": "MLCodefest Hackathon",
+      "organizer": "Indian Institute of Technology (IIT), Jodhpur",
+      "mode": "Offline",
+      "venue_address": "Indian Institute of Technology (IIT), Jodhpur, India",
+      "city": "India",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b1a126d920f3_logo.png",
+      "start_date": null,
+      "end_date": "2027-02-26T13:00:00+05:30",
+      "deadline": "2027-02-26T13:00:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/ideathon-prometeo-70-indian-institute-of-technology-iit-jodhpur-1853844",
+      "title": "Ideathon",
+      "organizer": "Indian Institute of Technology (IIT), Jodhpur",
+      "mode": "Offline",
+      "venue_address": "Indian Institute of Technology (IIT), Jodhpur, India",
+      "city": "India",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b1a5d8aa06ef_logo.png",
+      "start_date": null,
+      "end_date": "2027-02-27T11:59:00+05:30",
+      "deadline": "2027-02-27T11:59:00+05:30",
       "prize_pool": "₹1,50,000",
       "tags": [
         "College Fest",
