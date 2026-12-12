@@ -1,6 +1,6 @@
 {
-  "last_synced_at": "2026-12-12T04:53:02.076924+00:00",
-  "total_count": 1140,
+  "last_synced_at": "2026-12-12T21:21:43.511856+00:00",
+  "total_count": 1144,
   "hackathons": [
     {
       "source": "Unstop",
@@ -14622,25 +14622,6 @@
     },
     {
       "source": "Unstop",
-      "source_url": "https://unstop.com/hackathons/hackathons/singularity-keshav-mahavidyalaya-kmv-university-of-delhi-du-delhi-1786997",
-      "title": "Singularity",
-      "organizer": "Keshav Mahavidyalaya (KMV), University of Delhi (DU), Delhi",
-      "mode": "Offline",
-      "venue_address": "Keshav Mahavidyalaya (KMV), University of Delhi (DU), Delhi, India",
-      "city": "India",
-      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6aeb599d7c1bd_logo_blitz.jpg",
-      "start_date": null,
-      "end_date": "2026-11-17T17:30:00+05:30",
-      "deadline": "2026-11-17T17:30:00+05:30",
-      "prize_pool": "₹1,50,000",
-      "tags": [
-        "College Fest",
-        "Coding",
-        "Engineering"
-      ]
-    },
-    {
-      "source": "Unstop",
       "source_url": "https://unstop.com/hackathons/hackathons/firstcommit-26-national-online-hackathon-by-campuscode-campus-code-1772846",
       "title": "FirstCommit '26 — National Online Hackathon by CampusCode",
       "organizer": "Campus Code",
@@ -18707,25 +18688,6 @@
     },
     {
       "source": "Unstop",
-      "source_url": "https://unstop.com/hackathons/hackathons/ebhigna-2k27-bug2gold-pragati-university-1856112",
-      "title": "EBHIGNA 2K27 Bug2Gold",
-      "organizer": "Pragati university",
-      "mode": "Online",
-      "venue_address": "Virtual (Unstop Platform)",
-      "city": "Online",
-      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b1b95d52bec1_whatsapp_image_2026-12-03_at_3_32_36_pm_1.jpeg",
-      "start_date": null,
-      "end_date": "2026-12-25T00:00:00+05:30",
-      "deadline": "2026-12-25T00:00:00+05:30",
-      "prize_pool": "₹1,50,000",
-      "tags": [
-        "College Fest",
-        "Coding",
-        "Engineering"
-      ]
-    },
-    {
-      "source": "Unstop",
       "source_url": "https://unstop.com/hackathons/hackathons/codequest-national-tech-hackathon-2026-dotrepo-1771441",
       "title": "CodeQuest: National Tech Hackathon 2026",
       "organizer": "DotRepo",
@@ -18954,6 +18916,25 @@
     },
     {
       "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/baloon-national-hackathon-20-baloon-1859127",
+      "title": "Baloon National Hackathon 2.0",
+      "organizer": "Baloon",
+      "mode": "Online",
+      "venue_address": "Virtual (Unstop Platform)",
+      "city": "Online",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b1db15caa0b1_organisation_image-9P5sRajGxp802504454a0ccs5PsPD.png",
+      "start_date": null,
+      "end_date": "2026-12-28T00:00:00+05:30",
+      "deadline": "2026-12-28T00:00:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
       "source_url": "https://unstop.com/hackathons/hackathons/tryhackingme-hackathon-buildx-1826567",
       "title": "TryHackingMe Hackathon",
       "organizer": "BuildX",
@@ -19106,6 +19087,25 @@
     },
     {
       "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/first-orbit-build-using-kepler-ai-charge-labs-1856637",
+      "title": "First Orbit — Build using Kepler",
+      "organizer": "AI Charge labs",
+      "mode": "Online",
+      "venue_address": "Virtual (Unstop Platform)",
+      "city": "Online",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b1cdf26c5a96_organisation_image-MtDkcCDJAE2110644456X9p200Vk0x.png",
+      "start_date": null,
+      "end_date": "2026-12-29T23:59:00+05:30",
+      "deadline": "2026-12-29T23:59:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
       "source_url": "https://unstop.com/hackathons/hackathons/bioforge-2026-interdisciplinary-healthcare-innovation-hackathon-dayananda-sagar-college-of-engineering-dsce-b-1819682",
       "title": "BIOFORGE 2026 – Interdisciplinary Healthcare Innovation Hackathon",
       "organizer": "Dayananda Sagar College of Engineering (DSCE), Bengaluru",
@@ -19154,6 +19154,25 @@
       "start_date": null,
       "end_date": "2026-12-31T00:00:00+05:30",
       "deadline": "2026-12-31T00:00:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/abhinava-2k26-vishnu-institute-of-technology-vit-kovvada-andhra-pradesh-1832324",
+      "title": "ABHINAVA - 2K26",
+      "organizer": "Vishnu Institute of Technology (VIT), Kovvada, Andhra Pradesh",
+      "mode": "Offline",
+      "venue_address": "Vishnu Institute of Technology (VIT), Kovvada, Andhra Pradesh, India",
+      "city": "India",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b150019e74a6_whatsapp_image_2026-12-06_at_10_35_43_am.jpeg",
+      "start_date": null,
+      "end_date": "2026-12-31T09:00:00+05:30",
+      "deadline": "2026-12-31T09:00:00+05:30",
       "prize_pool": "₹1,50,000",
       "tags": [
         "College Fest",
@@ -19220,25 +19239,6 @@
     },
     {
       "source": "Unstop",
-      "source_url": "https://unstop.com/hackathons/hackathons/hacknitr-80-nit-rourkela-1856976",
-      "title": "HackNITR 8.0",
-      "organizer": "National Institute of Technology (NIT), Rourkela",
-      "mode": "Offline",
-      "venue_address": "National Institute of Technology (NIT), Rourkela, India",
-      "city": "India",
-      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b1c08ed7df83_0f725f044d181882232a700e990ad565b6625bf0e5b7318ba42034ca7f4507a4.png",
-      "start_date": null,
-      "end_date": "2027-01-01T00:00:00+05:30",
-      "deadline": "2027-01-01T00:00:00+05:30",
-      "prize_pool": "₹1,50,000",
-      "tags": [
-        "College Fest",
-        "Coding",
-        "Engineering"
-      ]
-    },
-    {
-      "source": "Unstop",
       "source_url": "https://unstop.com/hackathons/hackathons/openverse-26-campus-code-1821473",
       "title": "OpenVerse '26",
       "organizer": "Campus Code",
@@ -19259,7 +19259,7 @@
     {
       "source": "Unstop",
       "source_url": "https://unstop.com/hackathons/hackathons/codespark-india-2027-national-level-hackathon-kakaraparti-bhavanarayana-kbn-college-kothapet-vijayawada-1854332",
-      "title": "CodeSpark India 2027 – National-Level Hackathon ",
+      "title": "CodeSpark India 2027 – National-Level Hackathon  + 3 LAPTOPS  & 3 Lakhs Cash Awards",
       "organizer": "Kakaraparti Bhavanarayana (KBN) College, Kothapet, Vijayawada",
       "mode": "Offline",
       "venue_address": "Kakaraparti Bhavanarayana (KBN) College, Kothapet, Vijayawada, India",
@@ -19752,6 +19752,25 @@
     },
     {
       "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/ebhigna-2k27-bug2gold-pragati-university-1856112",
+      "title": "EBHIGNA 2K27 Bug2Gold",
+      "organizer": "Pragati university",
+      "mode": "Online",
+      "venue_address": "Virtual (Unstop Platform)",
+      "city": "Online",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b1b95d52bec1_whatsapp_image_2026-12-03_at_3_32_36_pm_1.jpeg",
+      "start_date": null,
+      "end_date": "2027-01-08T21:31:00+05:30",
+      "deadline": "2027-01-08T21:31:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
       "source_url": "https://unstop.com/hackathons/hackathons/codathon-1-global-coding-contest-iit-bombay-1811016",
       "title": "Codathon | #1 Global Coding Contest",
       "organizer": "Indian Institute of Technology (IIT), Bombay",
@@ -20018,6 +20037,25 @@
     },
     {
       "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/singularity-keshav-mahavidyalaya-kmv-university-of-delhi-du-delhi-1786997",
+      "title": "Singularity",
+      "organizer": "Keshav Mahavidyalaya (KMV), University of Delhi (DU), Delhi",
+      "mode": "Offline",
+      "venue_address": "Keshav Mahavidyalaya (KMV), University of Delhi (DU), Delhi, India",
+      "city": "India",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6aeb599d7c1bd_logo_blitz.jpg",
+      "start_date": null,
+      "end_date": "2027-01-13T17:30:00+05:30",
+      "deadline": "2027-01-13T17:30:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
       "source_url": "https://unstop.com/hackathons/hackathons/grab-the-tech-hackathon-2026-27-grab-the-tech-1842145",
       "title": "GRAB THE TECH X The Code Vibes Hackathon 2026–27",
       "organizer": "GRAB THE TECH",
@@ -20028,6 +20066,25 @@
       "start_date": null,
       "end_date": "2027-01-13T21:01:00+05:30",
       "deadline": "2027-01-13T21:01:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/hacknitr-80-nit-rourkela-1856976",
+      "title": "HackNITR 8.0",
+      "organizer": "National Institute of Technology (NIT), Rourkela",
+      "mode": "Offline",
+      "venue_address": "National Institute of Technology (NIT), Rourkela, India",
+      "city": "India",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b1c08ed7df83_0f725f044d181882232a700e990ad565b6625bf0e5b7318ba42034ca7f4507a4.png",
+      "start_date": null,
+      "end_date": "2027-01-14T00:00:00+05:30",
+      "deadline": "2027-01-14T00:00:00+05:30",
       "prize_pool": "₹1,50,000",
       "tags": [
         "College Fest",
@@ -20322,6 +20379,25 @@
     },
     {
       "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/encode-2027-code-to-innovate-udgam27-iit-guwahati-1858368",
+      "title": "EnCode 2027: Code To Innovate",
+      "organizer": "Indian Institute of Technology (IIT), Guwahati",
+      "mode": "Offline",
+      "venue_address": "Indian Institute of Technology (IIT), Guwahati, India",
+      "city": "India",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b1d1dd2992cf_logo.png",
+      "start_date": null,
+      "end_date": "2027-01-23T23:59:00+05:30",
+      "deadline": "2027-01-23T23:59:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
       "source_url": "https://unstop.com/hackathons/hackathons/algoutsav-2027-nit-rourkela-1798284",
       "title": "AlgoUtsav 2027",
       "organizer": "National Institute of Technology (NIT), Rourkela",
@@ -20513,7 +20589,7 @@
     {
       "source": "Unstop",
       "source_url": "https://unstop.com/hackathons/hackathons/sherlockd-a-detective-themed-capture-the-flag-challenge-rv-college-of-engineering-rvce-bangalore-1847407",
-      "title": "Sherlock'D : A Detective-Themed Capture the Flag Challenge ",
+      "title": "Sherlock'D : A Detective-Themed CTF Challenge",
       "organizer": "R.V. College of Engineering (RVCE), Bangalore",
       "mode": "Online",
       "venue_address": "Virtual (Unstop Platform)",
