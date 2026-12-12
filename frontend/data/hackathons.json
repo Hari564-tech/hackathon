@@ -1,6 +1,6 @@
 {
-  "last_synced_at": "2026-12-11T08:46:59.675066+00:00",
-  "total_count": 1134,
+  "last_synced_at": "2026-12-12T04:53:02.076924+00:00",
+  "total_count": 1140,
   "hackathons": [
     {
       "source": "Unstop",
@@ -18555,25 +18555,6 @@
     },
     {
       "source": "Unstop",
-      "source_url": "https://unstop.com/hackathons/hackathons/neural-nexus-aiml-hackathon-elevate-30-elevate-30-vijaybhoomi-university-1853619",
-      "title": "Neural Nexus AI/ML Hackathon | Elevate 3.0",
-      "organizer": "Vijaybhoomi University",
-      "mode": "Offline",
-      "venue_address": "Vijaybhoomi University, India",
-      "city": "India",
-      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b1a46c0eefe1_elevate_logo.png",
-      "start_date": null,
-      "end_date": "2026-12-22T23:59:00+05:30",
-      "deadline": "2026-12-22T23:59:00+05:30",
-      "prize_pool": "₹1,50,000",
-      "tags": [
-        "College Fest",
-        "Coding",
-        "Engineering"
-      ]
-    },
-    {
-      "source": "Unstop",
       "source_url": "https://unstop.com/hackathons/hackathons/crp-seed-hackathon-2026-seed-global-education-services-private-limited-1798287",
       "title": "Seed Hackathon 2026",
       "organizer": "SEED Global Education Services Private Limited",
@@ -18714,6 +18695,25 @@
       "venue_address": "Army Institute of Technology (AIT), Pune, India",
       "city": "India",
       "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b1839b434816_2.png",
+      "start_date": null,
+      "end_date": "2026-12-25T00:00:00+05:30",
+      "deadline": "2026-12-25T00:00:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/ebhigna-2k27-bug2gold-pragati-university-1856112",
+      "title": "EBHIGNA 2K27 Bug2Gold",
+      "organizer": "Pragati university",
+      "mode": "Online",
+      "venue_address": "Virtual (Unstop Platform)",
+      "city": "Online",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b1b95d52bec1_whatsapp_image_2026-12-03_at_3_32_36_pm_1.jpeg",
       "start_date": null,
       "end_date": "2026-12-25T00:00:00+05:30",
       "deadline": "2026-12-25T00:00:00+05:30",
@@ -19220,6 +19220,25 @@
     },
     {
       "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/hacknitr-80-nit-rourkela-1856976",
+      "title": "HackNITR 8.0",
+      "organizer": "National Institute of Technology (NIT), Rourkela",
+      "mode": "Offline",
+      "venue_address": "National Institute of Technology (NIT), Rourkela, India",
+      "city": "India",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b1c08ed7df83_0f725f044d181882232a700e990ad565b6625bf0e5b7318ba42034ca7f4507a4.png",
+      "start_date": null,
+      "end_date": "2027-01-01T00:00:00+05:30",
+      "deadline": "2027-01-01T00:00:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
       "source_url": "https://unstop.com/hackathons/hackathons/openverse-26-campus-code-1821473",
       "title": "OpenVerse '26",
       "organizer": "Campus Code",
@@ -19230,6 +19249,25 @@
       "start_date": null,
       "end_date": "2027-01-01T23:59:00+05:30",
       "deadline": "2027-01-01T23:59:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/codespark-india-2027-national-level-hackathon-kakaraparti-bhavanarayana-kbn-college-kothapet-vijayawada-1854332",
+      "title": "CodeSpark India 2027 – National-Level Hackathon ",
+      "organizer": "Kakaraparti Bhavanarayana (KBN) College, Kothapet, Vijayawada",
+      "mode": "Offline",
+      "venue_address": "Kakaraparti Bhavanarayana (KBN) College, Kothapet, Vijayawada, India",
+      "city": "India",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b1a965d6d822_kbnlogo.jpg",
+      "start_date": null,
+      "end_date": "2027-01-02T00:00:00+05:30",
+      "deadline": "2027-01-02T00:00:00+05:30",
       "prize_pool": "₹1,50,000",
       "tags": [
         "College Fest",
@@ -19866,6 +19904,44 @@
     },
     {
       "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/neural-nexus-aiml-hackathon-elevate-30-elevate-30-vijaybhoomi-university-1853619",
+      "title": "Neural Nexus AI/ML Hackathon | Elevate 3.0",
+      "organizer": "Vijaybhoomi University",
+      "mode": "Offline",
+      "venue_address": "Vijaybhoomi University, India",
+      "city": "India",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b1a46c0eefe1_elevate_logo.png",
+      "start_date": null,
+      "end_date": "2027-01-10T17:00:00+05:30",
+      "deadline": "2027-01-10T17:00:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/spice-01-spice-01-pepper-build-1856934",
+      "title": "SPICE 01",
+      "organizer": "Pepper Build",
+      "mode": "Online",
+      "venue_address": "Virtual (Unstop Platform)",
+      "city": "Online",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b1c48a23e9ed_organisation_image-GZLwq3FmBf108238190FNeyJef9bT.png",
+      "start_date": null,
+      "end_date": "2027-01-10T20:00:00+05:30",
+      "deadline": "2027-01-10T20:00:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
       "source_url": "https://unstop.com/hackathons/hackathons/lighthouse-hackathon-chandigarh-university-cu-ajitgarh-punjab-1809486",
       "title": "LightHouse - Hackathon",
       "organizer": "Chandigarh University (CU), Ajitgarh, Punjab",
@@ -20427,6 +20503,25 @@
       "start_date": null,
       "end_date": "2027-01-30T17:00:00+05:30",
       "deadline": "2027-01-30T17:00:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/sherlockd-a-detective-themed-capture-the-flag-challenge-rv-college-of-engineering-rvce-bangalore-1847407",
+      "title": "Sherlock'D : A Detective-Themed Capture the Flag Challenge ",
+      "organizer": "R.V. College of Engineering (RVCE), Bangalore",
+      "mode": "Online",
+      "venue_address": "Virtual (Unstop Platform)",
+      "city": "Online",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b17d86bc4bf8_rv.jpg",
+      "start_date": null,
+      "end_date": "2027-01-30T23:59:00+05:30",
+      "deadline": "2027-01-30T23:59:00+05:30",
       "prize_pool": "₹1,50,000",
       "tags": [
         "College Fest",
@@ -21016,6 +21111,25 @@
       "start_date": null,
       "end_date": "2027-02-10T00:00:00+05:30",
       "deadline": "2027-02-10T00:00:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/we4tech-65-webiz-2027-sp-mandalis-prin-l-n-welingkar-institute-of-management-development-research-mumbai-wesc-1849632",
+      "title": "We4Tech 6.5",
+      "organizer": "S.P. Mandali's, Prin. L. N. Welingkar Institute of Management Development & Research, Mumbai (WeSchool)",
+      "mode": "Offline",
+      "venue_address": "S.P. Mandali's, Prin. L. N. Welingkar Institute of Management Development & Research, Mumbai (WeSchool), India",
+      "city": "India",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b1a682d0a2b8_copy_of_logos_20261208_110812_0000.png",
+      "start_date": null,
+      "end_date": "2027-02-12T18:00:00+05:30",
+      "deadline": "2027-02-12T18:00:00+05:30",
       "prize_pool": "₹1,50,000",
       "tags": [
         "College Fest",
