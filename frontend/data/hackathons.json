@@ -1,6 +1,6 @@
 {
-  "last_synced_at": "2026-12-12T21:21:43.511856+00:00",
-  "total_count": 1144,
+  "last_synced_at": "2026-12-13T10:59:05.217327+00:00",
+  "total_count": 1147,
   "hackathons": [
     {
       "source": "Unstop",
@@ -19334,6 +19334,25 @@
     },
     {
       "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/asia-hackathon-2027-devharbour-1859609",
+      "title": "ASIA Hackathon ",
+      "organizer": "DevHarbour",
+      "mode": "Online",
+      "venue_address": "Virtual (Unstop Platform)",
+      "city": "Online",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b1da53ec1225_161022.png",
+      "start_date": null,
+      "end_date": "2027-01-03T00:00:00+05:30",
+      "deadline": "2027-01-03T00:00:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
       "source_url": "https://unstop.com/hackathons/hackathons/bharat-academix-global-innovatex-2027-bharat-academix-1826250",
       "title": "Bharat Academix Global Innovatex 2027",
       "organizer": "Bharat Academix",
@@ -20256,6 +20275,25 @@
       "start_date": null,
       "end_date": "2027-01-19T10:00:41+05:30",
       "deadline": "2027-01-19T10:00:41+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/moss-inference-hackathon-bengaluru-edition-build-sub-200ms-ai-agents-moss-inference-hackathon-blr-hidevs-1856898",
+      "title": "Moss Inference Hackathon (Bengaluru Edition): Build Sub-200ms AI Agents.",
+      "organizer": "HiDevs",
+      "mode": "Online",
+      "venue_address": "Virtual (Unstop Platform)",
+      "city": "Online",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b1d763725cd0_organisation_image-ssJawtQqda1460709846wCxzLxGBOV.png",
+      "start_date": null,
+      "end_date": "2027-01-19T17:28:00+05:30",
+      "deadline": "2027-01-19T17:28:00+05:30",
       "prize_pool": "₹1,50,000",
       "tags": [
         "College Fest",
@@ -21491,6 +21529,25 @@
       "start_date": null,
       "end_date": "2027-02-27T17:30:00+05:30",
       "deadline": "2027-02-27T17:30:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/hack-on-line-hack-on-line-1859718",
+      "title": "Hack On-Line",
+      "organizer": "Hack On-Line",
+      "mode": "Online",
+      "venue_address": "Virtual (Unstop Platform)",
+      "city": "Online",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b1db54febe4a_whatsapp_image_2026-12-06_at_2_47_31_am.jpeg",
+      "start_date": null,
+      "end_date": "2027-02-28T11:00:00+05:30",
+      "deadline": "2027-02-28T11:00:00+05:30",
       "prize_pool": "₹1,50,000",
       "tags": [
         "College Fest",
