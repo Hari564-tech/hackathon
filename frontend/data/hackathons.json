@@ -1,6 +1,6 @@
 {
-  "last_synced_at": "2026-12-13T10:59:05.217327+00:00",
-  "total_count": 1147,
+  "last_synced_at": "2026-12-14T02:59:46.068287+00:00",
+  "total_count": 1149,
   "hackathons": [
     {
       "source": "Unstop",
@@ -19779,8 +19779,8 @@
       "city": "Online",
       "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b1b95d52bec1_whatsapp_image_2026-12-03_at_3_32_36_pm_1.jpeg",
       "start_date": null,
-      "end_date": "2027-01-08T21:31:00+05:30",
-      "deadline": "2027-01-08T21:31:00+05:30",
+      "end_date": "2027-01-08T21:32:00+05:30",
+      "deadline": "2027-01-08T21:32:00+05:30",
       "prize_pool": "₹1,50,000",
       "tags": [
         "College Fest",
@@ -20290,7 +20290,7 @@
       "mode": "Online",
       "venue_address": "Virtual (Unstop Platform)",
       "city": "Online",
-      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b1d763725cd0_organisation_image-ssJawtQqda1460709846wCxzLxGBOV.png",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b1e82fa2d0de_organisation_image-ssJawtQqda1460709846wCxzLxGBOV.png",
       "start_date": null,
       "end_date": "2027-01-19T17:28:00+05:30",
       "deadline": "2027-01-19T17:28:00+05:30",
@@ -20854,6 +20854,25 @@
     },
     {
       "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/acm-codenite-2027-madhav-institute-of-technology-and-science-mits-gwalior-1859645",
+      "title": "ACM CodeNite 2027",
+      "organizer": "Madhav Institute of Technology and Science (MITS), Gwalior",
+      "mode": "Offline",
+      "venue_address": "Madhav Institute of Technology and Science (MITS), Gwalior, India",
+      "city": "India",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b1d9e34ab641_acm_logo.jpeg",
+      "start_date": null,
+      "end_date": "2027-02-03T00:00:00+05:30",
+      "deadline": "2027-02-03T00:00:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
       "source_url": "https://unstop.com/hackathons/hackathons/tech-eximius-30-tech-circle-1829321",
       "title": "Tech Eximius 3.0",
       "organizer": "Tech Circle",
@@ -21130,6 +21149,25 @@
       "start_date": null,
       "end_date": "2027-02-06T16:00:53+05:30",
       "deadline": "2027-02-06T16:00:53+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/hacktron-2026-shree-venkateshwara-hi-tech-engineering-college-1860794",
+      "title": "Hacktron 2026  ",
+      "organizer": "Shree Venkateshwara Hi-Tech Engineering College",
+      "mode": "Online",
+      "venue_address": "Virtual (Unstop Platform)",
+      "city": "Online",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b1ed75b39ba3_1926.png",
+      "start_date": null,
+      "end_date": "2027-02-06T18:36:00+05:30",
+      "deadline": "2027-02-06T18:36:00+05:30",
       "prize_pool": "₹1,50,000",
       "tags": [
         "College Fest",
