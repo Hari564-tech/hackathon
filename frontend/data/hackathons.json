@@ -1,6 +1,6 @@
 {
-  "last_synced_at": "2026-12-14T02:59:46.068287+00:00",
-  "total_count": 1149,
+  "last_synced_at": "2026-12-15T00:00:43.310866+00:00",
+  "total_count": 1157,
   "hackathons": [
     {
       "source": "Unstop",
@@ -18479,6 +18479,25 @@
     },
     {
       "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/script-wars-2026-opencode-indian-institute-of-information-technology-iiit-allahabad-1862855",
+      "title": "Script Wars 2026",
+      "organizer": "Indian Institute of Information Technology (IIIT), Allahabad",
+      "mode": "Online",
+      "venue_address": "Virtual (Unstop Platform)",
+      "city": "Online",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b20042f1bc28_IIIT_allahabad_logo.png",
+      "start_date": null,
+      "end_date": "2026-12-20T23:59:00+05:30",
+      "deadline": "2026-12-20T23:59:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
       "source_url": "https://unstop.com/hackathons/hackathons/smart-mobility-innovation-challenge-2026-army-institute-of-technology-pune-1836830",
       "title": "Smart Mobility Innovation Challenge 2026",
       "organizer": "Army Institute of technology, Pune",
@@ -18603,6 +18622,25 @@
       "start_date": null,
       "end_date": "2026-12-24T00:00:00+05:30",
       "deadline": "2026-12-24T00:00:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/robotrix-ieee-hackathon-nitk-surathkal-1861419",
+      "title": "Robotrix - IEEE Hackathon ",
+      "organizer": "National Institute of Technology Karnataka (NITK), Surathkal",
+      "mode": "Online",
+      "venue_address": "Virtual (Unstop Platform)",
+      "city": "Online",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b1fc32e0c21c_NIT-SURATHKAL-LOGO.png",
+      "start_date": null,
+      "end_date": "2026-12-24T07:00:00+05:30",
+      "deadline": "2026-12-24T07:00:00+05:30",
       "prize_pool": "₹1,50,000",
       "tags": [
         "College Fest",
@@ -19078,6 +19116,25 @@
       "start_date": null,
       "end_date": "2026-12-29T16:30:00+05:30",
       "deadline": "2026-12-29T16:30:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/ai-agent-innovation-challenge-2026-hp-tech-board-1860307",
+      "title": "AI Agent Innovation Challenge 2026",
+      "organizer": "Hp Tech Board",
+      "mode": "Online",
+      "venue_address": "Virtual (Unstop Platform)",
+      "city": "Online",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b1ff26fdf099_1000003741.png",
+      "start_date": null,
+      "end_date": "2026-12-29T19:58:00+05:30",
+      "deadline": "2026-12-29T19:58:00+05:30",
       "prize_pool": "₹1,50,000",
       "tags": [
         "College Fest",
@@ -19790,6 +19847,25 @@
     },
     {
       "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/code-guerra-2026-opencode-indian-institute-of-information-technology-iiit-allahabad-1863695",
+      "title": "Code Guerra 2026",
+      "organizer": "Indian Institute of Information Technology (IIIT), Allahabad",
+      "mode": "Online",
+      "venue_address": "Virtual (Unstop Platform)",
+      "city": "Online",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b20389076c88_IIIT_allahabad_logo.png",
+      "start_date": null,
+      "end_date": "2027-01-08T23:00:00+05:30",
+      "deadline": "2027-01-08T23:00:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
       "source_url": "https://unstop.com/hackathons/hackathons/codathon-1-global-coding-contest-iit-bombay-1811016",
       "title": "Codathon | #1 Global Coding Contest",
       "organizer": "Indian Institute of Technology (IIT), Bombay",
@@ -20303,6 +20379,25 @@
     },
     {
       "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/maharashtra-student-innovation-hackathon-2027-acharya-shrimannarayan-polytechnic-pipri-meghe-wardha-1862838",
+      "title": "Maharashtra Student Innovation Hackathon 2027 ",
+      "organizer": "Acharya Shrimannarayan Polytechnic, Pipri meghe ,Wardha",
+      "mode": "Offline",
+      "venue_address": "Acharya Shrimannarayan Polytechnic, Pipri meghe ,Wardha, India",
+      "city": "India",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b1fd48be3405_asp_logo.jpg",
+      "start_date": null,
+      "end_date": "2027-01-20T00:00:00+05:30",
+      "deadline": "2027-01-20T00:00:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
       "source_url": "https://unstop.com/hackathons/hackathons/hack-2027-saveetha-university-1823379",
       "title": "Hack 2027",
       "organizer": "Saveetha University",
@@ -20446,6 +20541,25 @@
       "start_date": null,
       "end_date": "2027-01-24T16:00:00+05:30",
       "deadline": "2027-01-24T16:00:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/hack-devengers-30-devengers-1857389",
+      "title": "Hack Devengers 3.0",
+      "organizer": "Devengers",
+      "mode": "Online",
+      "venue_address": "Virtual (Unstop Platform)",
+      "city": "Online",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b202900a76e9_organisation_image-yppaWKWIic47592869J577F1Hk08.png",
+      "start_date": null,
+      "end_date": "2027-01-24T22:00:00+05:30",
+      "deadline": "2027-01-24T22:00:00+05:30",
       "prize_pool": "₹1,50,000",
       "tags": [
         "College Fest",
@@ -21291,6 +21405,25 @@
     },
     {
       "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/hacknova-national-level-innovation-and-technology-hackathon-bharat-academix-1863062",
+      "title": "Hacknova - National Level Innovation and Technology Hackathon",
+      "organizer": "Bharat Academix",
+      "mode": "Online",
+      "venue_address": "Virtual (Unstop Platform)",
+      "city": "Online",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b1ff684e1deb_bharatacademixlogo.png",
+      "start_date": null,
+      "end_date": "2027-02-12T21:00:00+05:30",
+      "deadline": "2027-02-12T21:00:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
       "source_url": "https://unstop.com/hackathons/hackathons/bitathon-2027-goa-institute-of-management-gim-goa-1842626",
       "title": "Bitathon 2027",
       "organizer": "Goa Institute of Management (GIM), Goa",
@@ -21795,6 +21928,25 @@
       "start_date": null,
       "end_date": "2027-03-13T00:00:00+05:30",
       "deadline": "2027-03-13T00:00:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/-swastik-community-1863433",
+      "title": "𝐔𝐋𝐓𝐈𝐌𝐀𝐓𝐄 𝐗:-𝐈𝐃𝐄𝐀𝐓𝐇𝐎𝐍 [𝐃𝐄𝐋𝐇𝐈 𝐄𝐃𝐈𝐓𝐈𝐎𝐍]",
+      "organizer": "Swastik Community",
+      "mode": "Offline",
+      "venue_address": "Swastik Community, India",
+      "city": "India",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b2018c2972c4_swastik_1_optimized_50.png",
+      "start_date": null,
+      "end_date": "2027-05-15T17:00:00+05:30",
+      "deadline": "2027-05-15T17:00:00+05:30",
       "prize_pool": "₹1,50,000",
       "tags": [
         "College Fest",
