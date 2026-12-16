@@ -1,6 +1,6 @@
 {
-  "last_synced_at": "2026-12-16T16:31:26.083905+00:00",
-  "total_count": 1191,
+  "last_synced_at": "2026-12-16T23:39:56.387838+00:00",
+  "total_count": 1195,
   "hackathons": [
     {
       "source": "Unstop",
@@ -18346,6 +18346,25 @@
     },
     {
       "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/superkreatives-buildathon-superkreatives-1867890",
+      "title": "SuperKreatives Buildathon",
+      "organizer": "superkreatives",
+      "mode": "Online",
+      "venue_address": "Virtual (Unstop Platform)",
+      "city": "Online",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b225f590bc53_superkreativesslogo.png",
+      "start_date": null,
+      "end_date": "2026-12-20T10:00:00+05:30",
+      "deadline": "2026-12-20T10:00:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
       "source_url": "https://unstop.com/hackathons/hackathons/hack-the-hardware-st-vincent-pallotti-college-of-engineering-and-technology-svpcet-nagpur-1820851",
       "title": "Hack The Hardware",
       "organizer": "St. Vincent Pallotti College of Engineering and Technology (SVPCET), Nagpur",
@@ -18962,8 +18981,8 @@
       "city": "Online",
       "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b228241570fe_organisation_image-Vv77tVmSmG262670038auPR9IvJHr.png",
       "start_date": null,
-      "end_date": "2026-12-26T12:00:00+05:30",
-      "deadline": "2026-12-26T12:00:00+05:30",
+      "end_date": "2026-12-26T12:00:32+05:30",
+      "deadline": "2026-12-26T12:00:32+05:30",
       "prize_pool": "₹1,50,000",
       "tags": [
         "College Fest",
@@ -19962,7 +19981,7 @@
     {
       "source": "Unstop",
       "source_url": "https://unstop.com/hackathons/hackathons/shaastra-fedex-hackathon-2027-iit-madras-1866058",
-      "title": "Shaastra FedEx Hackathon 2027",
+      "title": "IITM FedEx SMART Center Hackathon",
       "organizer": "Indian Institute of Technology (IIT), Madras",
       "mode": "Offline",
       "venue_address": "Indian Institute of Technology (IIT), Madras, India",
@@ -20712,6 +20731,25 @@
       "start_date": null,
       "end_date": "2027-01-15T18:00:00+05:30",
       "deadline": "2027-01-15T18:00:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/competitive-programming-technika-birla-institute-of-technology-bit-mesra-patna-campus-1868499",
+      "title": "Competitive Programming",
+      "organizer": "Birla Institute of Technology (BIT), Mesra, Patna Campus",
+      "mode": "Offline",
+      "venue_address": "Birla Institute of Technology (BIT), Mesra, Patna Campus, India",
+      "city": "India",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b22cf57f2265_90ee8caa-0312-49f1-91a8-7674a51cf92b.jpg",
+      "start_date": null,
+      "end_date": "2027-01-15T20:00:00+05:30",
+      "deadline": "2027-01-15T20:00:00+05:30",
       "prize_pool": "₹1,50,000",
       "tags": [
         "College Fest",
@@ -21709,6 +21747,25 @@
     },
     {
       "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/craft-n-code-iit-m-bs-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology-ii-1868505",
+      "title": "Craft N Code IIT-M BS",
+      "organizer": "International Institute of Information Technology (IIIT), Bhubaneswar",
+      "mode": "Online",
+      "venue_address": "Virtual (Unstop Platform)",
+      "city": "Online",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6a7c962bc8992_20260729_010736.png",
+      "start_date": null,
+      "end_date": "2027-02-06T16:00:05+05:30",
+      "deadline": "2027-02-06T16:00:05+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
       "source_url": "https://unstop.com/hackathons/hackathons/craft-n-code-punjab-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology-iiit-1831394",
       "title": "Craft N Code (Punjab)",
       "organizer": "International Institute of Information Technology (IIIT), Bhubaneswar",
@@ -21852,6 +21909,25 @@
       "start_date": null,
       "end_date": "2027-02-07T13:00:00+05:30",
       "deadline": "2027-02-07T13:00:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/quantfest-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology-iiit-bhubanesw-1868952",
+      "title": "QuantFest",
+      "organizer": "International Institute of Information Technology (IIIT), Bhubaneswar",
+      "mode": "Online",
+      "venue_address": "Virtual (Unstop Platform)",
+      "city": "Online",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6a7c962bc8992_20260729_010736.png",
+      "start_date": null,
+      "end_date": "2027-02-07T16:00:43+05:30",
+      "deadline": "2027-02-07T16:00:43+05:30",
       "prize_pool": "₹1,50,000",
       "tags": [
         "College Fest",
