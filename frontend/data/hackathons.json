@@ -1,6 +1,6 @@
 {
-  "last_synced_at": "2026-12-16T01:46:34.900821+00:00",
-  "total_count": 1177,
+  "last_synced_at": "2026-12-16T16:31:26.083905+00:00",
+  "total_count": 1191,
   "hackathons": [
     {
       "source": "Unstop",
@@ -18536,6 +18536,25 @@
     },
     {
       "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/cosmothon-junior-cosmino-1867646",
+      "title": "Cosmothon Junior",
+      "organizer": "Cosmino",
+      "mode": "Online",
+      "venue_address": "Virtual (Unstop Platform)",
+      "city": "Online",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b2247cfc5cc1_logo-01.png",
+      "start_date": null,
+      "end_date": "2026-12-20T23:59:00+05:30",
+      "deadline": "2026-12-20T23:59:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
       "source_url": "https://unstop.com/hackathons/hackathons/smart-mobility-innovation-challenge-2026-army-institute-of-technology-pune-1836830",
       "title": "Smart Mobility Innovation Challenge 2026",
       "organizer": "Army Institute of technology, Pune",
@@ -18935,6 +18954,25 @@
     },
     {
       "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/coding-in-christmas-unstop-igniters-club-srm-ap-1868053",
+      "title": "Coding in Christmas",
+      "organizer": "Unstop Igniters Club SRM AP",
+      "mode": "Online",
+      "venue_address": "Virtual (Unstop Platform)",
+      "city": "Online",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b228241570fe_organisation_image-Vv77tVmSmG262670038auPR9IvJHr.png",
+      "start_date": null,
+      "end_date": "2026-12-26T12:00:00+05:30",
+      "deadline": "2026-12-26T12:00:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
       "source_url": "https://unstop.com/hackathons/hackathons/mantrastra-techsrijan-27-madan-mohan-malaviya-university-of-technology-1810554",
       "title": "Mantrastra",
       "organizer": "Madan Mohan Malaviya University of Technology",
@@ -19021,6 +19059,82 @@
       "start_date": null,
       "end_date": "2026-12-27T20:00:00+05:30",
       "deadline": "2026-12-27T20:00:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/ai-agent-sprint-hackathon-product-space-1867476",
+      "title": "Ai Agent Sprint Hackathon",
+      "organizer": "Product Space",
+      "mode": "Online",
+      "venue_address": "Virtual (Unstop Platform)",
+      "city": "Online",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b222faecb093_500.jpg",
+      "start_date": null,
+      "end_date": "2026-12-27T23:59:00+05:30",
+      "deadline": "2026-12-27T23:59:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/agentic-ai-hackathon-product-space-1867330",
+      "title": "Agentic AI Hackathon ",
+      "organizer": "Product Space",
+      "mode": "Online",
+      "venue_address": "Virtual (Unstop Platform)",
+      "city": "Online",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b2220913c181_p_11.png",
+      "start_date": null,
+      "end_date": "2026-12-27T23:59:00+05:30",
+      "deadline": "2026-12-27T23:59:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/ai-product-buildathon-product-space-1867352",
+      "title": "AI Product Buildathon",
+      "organizer": "Product Space",
+      "mode": "Online",
+      "venue_address": "Virtual (Unstop Platform)",
+      "city": "Online",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6aee7a825c478_ai-product-buildathon-under-1mb.jpg",
+      "start_date": null,
+      "end_date": "2026-12-27T23:59:12+05:30",
+      "deadline": "2026-12-27T23:59:12+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/agentic-product-hackathon-product-space-1867451",
+      "title": "Agentic Product Hackathon",
+      "organizer": "Product Space",
+      "mode": "Online",
+      "venue_address": "Virtual (Unstop Platform)",
+      "city": "Online",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b222b806e8b2_agentic-product-hackathon-500kb.jpg",
+      "start_date": null,
+      "end_date": "2026-12-27T23:59:55+05:30",
+      "deadline": "2026-12-27T23:59:55+05:30",
       "prize_pool": "₹1,50,000",
       "tags": [
         "College Fest",
@@ -19239,6 +19353,25 @@
     },
     {
       "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/mackathons-primus-2026-rs70000-prize-pool-hackathon-pravin-patil-college-of-engineering-and-technology-mira-b-1867112",
+      "title": "Mackathons Primus 2026 | ₹70,000 Prize Pool Hackathon",
+      "organizer": "Pravin Patil College of engineering and Technology Mira Bhayandar",
+      "mode": "Online",
+      "venue_address": "Virtual (Unstop Platform)",
+      "city": "Online",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b220f5ebaa8b_m_logo.png",
+      "start_date": null,
+      "end_date": "2026-12-30T00:00:00+05:30",
+      "deadline": "2026-12-30T00:00:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
       "source_url": "https://unstop.com/hackathons/hackathons/bioforge-2026-interdisciplinary-healthcare-innovation-hackathon-dayananda-sagar-college-of-engineering-dsce-b-1819682",
       "title": "BIOFORGE 2026 – Interdisciplinary Healthcare Innovation Hackathon",
       "organizer": "Dayananda Sagar College of Engineering (DSCE), Bengaluru",
@@ -19249,6 +19382,25 @@
       "start_date": null,
       "end_date": "2026-12-30T09:00:00+05:30",
       "deadline": "2026-12-30T09:00:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/the-codesolstice-netaji-subhas-university-of-technology-nsut-delhi-1866438",
+      "title": "The CodeSolstice ",
+      "organizer": "Netaji Subhas University of Technology (NSUT), Delhi",
+      "mode": "Online",
+      "venue_address": "Virtual (Unstop Platform)",
+      "city": "Online",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b21baeacb1c4_tds_logo_light.jpeg",
+      "start_date": null,
+      "end_date": "2026-12-30T23:59:00+05:30",
+      "deadline": "2026-12-30T23:59:00+05:30",
       "prize_pool": "₹1,50,000",
       "tags": [
         "College Fest",
@@ -19543,6 +19695,25 @@
     },
     {
       "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/caddathon-cadd-centre-sriperumbudur-1866812",
+      "title": "CADDATHON",
+      "organizer": "Cadd Centre Sriperumbudur",
+      "mode": "Offline",
+      "venue_address": "Cadd Centre Sriperumbudur, India",
+      "city": "India",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b2213a0027a5_organisation_image-suULneZCWq1398006719dlucI0SdlL.png",
+      "start_date": null,
+      "end_date": "2027-01-03T00:00:00+05:30",
+      "deadline": "2027-01-03T00:00:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
       "source_url": "https://unstop.com/hackathons/hackathons/pulse-quest-elan-nvision-2027-iit-hyderabad-1845929",
       "title": "Pulse Quest",
       "organizer": "Indian Institute of Technology (IIT), Hyderabad",
@@ -19781,6 +19952,25 @@
       "start_date": null,
       "end_date": "2027-01-05T23:53:34+05:30",
       "deadline": "2027-01-05T23:53:34+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/shaastra-fedex-hackathon-2027-iit-madras-1866058",
+      "title": "Shaastra FedEx Hackathon 2027",
+      "organizer": "Indian Institute of Technology (IIT), Madras",
+      "mode": "Offline",
+      "venue_address": "Indian Institute of Technology (IIT), Madras, India",
+      "city": "India",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b2220619b075_images.png",
+      "start_date": null,
+      "end_date": "2027-01-06T00:01:00+05:30",
+      "deadline": "2027-01-06T00:01:00+05:30",
       "prize_pool": "₹1,50,000",
       "tags": [
         "College Fest",
@@ -20987,6 +21177,25 @@
     },
     {
       "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/cloudathon-cloudathon-thiran-2027-sri-eshwar-college-of-engineering-sece-1858130",
+      "title": "Cloudathon ",
+      "organizer": "Sri Eshwar College of Engineering (SECE)",
+      "mode": "Offline",
+      "venue_address": "Sri Eshwar College of Engineering (SECE), India",
+      "city": "India",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b2287bd16381_images__10_.png",
+      "start_date": null,
+      "end_date": "2027-01-28T16:30:00+05:30",
+      "deadline": "2027-01-28T16:30:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
       "source_url": "https://unstop.com/hackathons/hackathons/tech-expo-2027-parul-university-pu-vadodara-1771511",
       "title": "Tech Expo 2027",
       "organizer": "Parul University (PU), Vadodara",
@@ -21728,6 +21937,25 @@
     },
     {
       "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/vishwanova-20-national-level-project-hackathon-mit-world-peace-university-pune-maharashtra-1858769",
+      "title": "National Level Project Hackathon ",
+      "organizer": "MIT World Peace University, Pune, Maharashtra",
+      "mode": "Offline",
+      "venue_address": "MIT World Peace University, Pune, Maharashtra, India",
+      "city": "India",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b12bd11a4ede_logo.png",
+      "start_date": null,
+      "end_date": "2027-02-11T14:33:04+05:30",
+      "deadline": "2027-02-11T14:33:04+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
       "source_url": "https://unstop.com/hackathons/hackathons/we4tech-65-webiz-2027-sp-mandalis-prin-l-n-welingkar-institute-of-management-development-research-mumbai-wesc-1849632",
       "title": "We4Tech 6.5",
       "organizer": "S.P. Mandali's, Prin. L. N. Welingkar Institute of Management Development & Research, Mumbai (WeSchool)",
@@ -22051,6 +22279,25 @@
     },
     {
       "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/hack-krmu-60-kr-mangalam-university-1867659",
+      "title": "HACK KRMU 6.0",
+      "organizer": "K.R. Mangalam University",
+      "mode": "Offline",
+      "venue_address": "K.R. Mangalam University, India",
+      "city": "India",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b223f6631a65_screenshot_2026-12-16_at_1_05_49_pm.png",
+      "start_date": null,
+      "end_date": "2027-02-27T18:00:00+05:30",
+      "deadline": "2027-02-27T18:00:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
       "source_url": "https://unstop.com/hackathons/hackathons/hack-on-line-hack-on-line-1859718",
       "title": "Hack On-Line",
       "organizer": "Hack On-Line",
@@ -22279,6 +22526,25 @@
     },
     {
       "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/loop-20-national-level-hackathon-bharati-vidyapeeth-college-of-engineering-bvcoe-navi-mumbai-1856859",
+      "title": "LOOP 2.0 - National Level Hackathon",
+      "organizer": "Bharati Vidyapeeth College of Engineering (BVCOE), Navi Mumbai",
+      "mode": "Offline",
+      "venue_address": "Bharati Vidyapeeth College of Engineering (BVCOE), Navi Mumbai, India",
+      "city": "India",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b1f5ada0eea0_looplogof.png",
+      "start_date": null,
+      "end_date": "2027-03-12T16:00:00+05:30",
+      "deadline": "2027-03-12T16:00:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
       "source_url": "https://unstop.com/hackathons/hackathons/protocol-zero-boot-hack-ctf-centre-for-cybersecurity-trust-and-reliability-iit-madras-cystar-1798676",
       "title": "Protocol Zero: Boot | Hack | CTF",
       "organizer": "Centre for Cybersecurity, Trust and Reliability, IIT Madras (CyStar)",
@@ -22298,16 +22564,16 @@
     },
     {
       "source": "Unstop",
-      "source_url": "https://unstop.com/hackathons/hackathons/loop-20-national-level-hackathon-bharati-vidyapeeth-college-of-engineering-bvcoe-navi-mumbai-1856859",
-      "title": "LOOP 2.0 - National Level Hackathon",
-      "organizer": "Bharati Vidyapeeth College of Engineering (BVCOE), Navi Mumbai",
+      "source_url": "https://unstop.com/hackathons/hackathons/open-terminal-season-1-eleccio-1867333",
+      "title": "Open Terminal Season 1",
+      "organizer": "eleccio",
       "mode": "Offline",
-      "venue_address": "Bharati Vidyapeeth College of Engineering (BVCOE), Navi Mumbai, India",
+      "venue_address": "eleccio, India",
       "city": "India",
-      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b1f5ada0eea0_looplogof.png",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b22b8a5d4f1f_organisation_image-GVt2qh5DCs6456828833ZVKXkYjLQ.png",
       "start_date": null,
-      "end_date": "2027-03-13T16:00:00+05:30",
-      "deadline": "2027-03-13T16:00:00+05:30",
+      "end_date": "2027-03-31T11:05:00+05:30",
+      "deadline": "2027-03-31T11:05:00+05:30",
       "prize_pool": "₹1,50,000",
       "tags": [
         "College Fest",
