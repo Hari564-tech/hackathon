@@ -1,6 +1,6 @@
 {
-  "last_synced_at": "2026-12-17T12:09:17.784635+00:00",
-  "total_count": 1201,
+  "last_synced_at": "2026-12-17T21:39:30.877616+00:00",
+  "total_count": 1208,
   "hackathons": [
     {
       "source": "Unstop",
@@ -19296,6 +19296,25 @@
     },
     {
       "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/buildoff-2026-autonomous-garbage-collecting-robot-challenge-centre-of-excellence-on-biologically-inspired-rob-1869836",
+      "title": "BuildOff 2026: Autonomous Garbage-Collecting Robot Challenge ",
+      "organizer": "Centre of Excellence on Biologically inspired Robots and Drones (CoE-BIRD), IIT Delhi",
+      "mode": "Online",
+      "venue_address": "Virtual (Unstop Platform)",
+      "city": "Online",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b23873cd9346_buildoff-logo.png",
+      "start_date": null,
+      "end_date": "2026-12-29T00:00:00+05:30",
+      "deadline": "2026-12-29T00:00:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
       "source_url": "https://unstop.com/hackathons/hackathons/codepulse-48-national-hackathon-wecodecoders-1827866",
       "title": "CodePulse 48 - National Hackathon",
       "organizer": "WeCodeCoders",
@@ -19904,6 +19923,25 @@
     },
     {
       "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/ekam-ai-build-sprint-chatbot-accuracy-challenge-ekamapps-1870094",
+      "title": "Ekam AI Build Sprint: Chatbot Accuracy Challenge",
+      "organizer": "EkamApps",
+      "mode": "Online",
+      "venue_address": "Virtual (Unstop Platform)",
+      "city": "Online",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b23e54fd82e7_80fd7509-3012-4a32-901d-5475724c0cf9.png",
+      "start_date": null,
+      "end_date": "2027-01-04T19:00:00+05:30",
+      "deadline": "2027-01-04T19:00:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
       "source_url": "https://unstop.com/hackathons/hackathons/cpp-competitive-programming-potpourri-shaastra-2027-iit-madras-1782995",
       "title": "CPP - Competitive Programming Potpourri",
       "organizer": "Indian Institute of Technology (IIT), Madras",
@@ -20028,25 +20066,6 @@
       "start_date": null,
       "end_date": "2027-01-06T10:00:45+05:30",
       "deadline": "2027-01-06T10:00:45+05:30",
-      "prize_pool": "₹1,50,000",
-      "tags": [
-        "College Fest",
-        "Coding",
-        "Engineering"
-      ]
-    },
-    {
-      "source": "Unstop",
-      "source_url": "https://unstop.com/hackathons/hackathons/buildbreak-e-summit-27-e-summit27-iit-roorkee-indian-institute-of-technology-roorkee-1866770",
-      "title": "BUILD&BREAK || E-Summit '27",
-      "organizer": "Indian Institute of Technology Roorkee",
-      "mode": "Offline",
-      "venue_address": "Indian Institute of Technology Roorkee, India",
-      "city": "India",
-      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b218aecb42be_6968db2e0f41b_iitr_new_logo_color.webp",
-      "start_date": null,
-      "end_date": "2027-01-06T12:01:00+05:30",
-      "deadline": "2027-01-06T12:01:00+05:30",
       "prize_pool": "₹1,50,000",
       "tags": [
         "College Fest",
@@ -20930,6 +20949,25 @@
     },
     {
       "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/ai-agentathon-thiran-2027-sri-eshwar-college-of-engineering-sece-1855669",
+      "title": "AI-Agentathon",
+      "organizer": "Sri Eshwar College of Engineering (SECE)",
+      "mode": "Offline",
+      "venue_address": "Sri Eshwar College of Engineering (SECE), India",
+      "city": "India",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b23e76b8216b_images__10_.png",
+      "start_date": null,
+      "end_date": "2027-01-18T23:59:00+05:30",
+      "deadline": "2027-01-18T23:59:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
       "source_url": "https://unstop.com/hackathons/hackathons/chaiandcode-hackathon-hackwithpune-1849847",
       "title": "ChaiAndCode Hackathon",
       "organizer": "HackWithPune",
@@ -21329,6 +21367,25 @@
     },
     {
       "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/hackbeyondborders-hackathon-wecodecoders-1868247",
+      "title": "HackBeyondBorders Hackathon",
+      "organizer": "WeCodeCoders",
+      "mode": "Online",
+      "venue_address": "Virtual (Unstop Platform)",
+      "city": "Online",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b243f50995cc_organisation_image-rdEtvQYYD71680906289sZyR2sXLs8.png",
+      "start_date": null,
+      "end_date": "2027-01-28T09:38:28+05:30",
+      "deadline": "2027-01-28T09:38:28+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
       "source_url": "https://unstop.com/hackathons/hackathons/cloudathon-cloudathon-thiran-2027-sri-eshwar-college-of-engineering-sece-1858130",
       "title": "Cloudathon ",
       "organizer": "Sri Eshwar College of Engineering (SECE)",
@@ -21434,6 +21491,25 @@
       "start_date": null,
       "end_date": "2027-01-30T17:00:00+05:30",
       "deadline": "2027-01-30T17:00:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/nirmaan-27-mukesh-patel-school-of-technology-management-and-engineering-nmims-mumbai-1844726",
+      "title": "Nirmaan '27",
+      "organizer": "Mukesh Patel School of Technology Management and Engineering (NMIMS), Mumbai",
+      "mode": "Offline",
+      "venue_address": "Mukesh Patel School of Technology Management and Engineering (NMIMS), Mumbai, India",
+      "city": "India",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b1c13c549636_logo.png",
+      "start_date": null,
+      "end_date": "2027-01-30T18:00:00+05:30",
+      "deadline": "2027-01-30T18:00:00+05:30",
       "prize_pool": "₹1,50,000",
       "tags": [
         "College Fest",
@@ -21567,6 +21643,25 @@
       "start_date": null,
       "end_date": "2027-01-31T09:00:04+05:30",
       "deadline": "2027-01-31T09:00:04+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/buildbreak-e-summit-27-e-summit27-iit-roorkee-indian-institute-of-technology-roorkee-1866770",
+      "title": "BUILD&BREAK || E-Summit '27",
+      "organizer": "Indian Institute of Technology Roorkee",
+      "mode": "Offline",
+      "venue_address": "Indian Institute of Technology Roorkee, India",
+      "city": "India",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b218aecb42be_6968db2e0f41b_iitr_new_logo_color.webp",
+      "start_date": null,
+      "end_date": "2027-01-31T13:00:00+05:30",
+      "deadline": "2027-01-31T13:00:00+05:30",
       "prize_pool": "₹1,50,000",
       "tags": [
         "College Fest",
@@ -22051,6 +22146,25 @@
     },
     {
       "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/hackastra10-ellusion-the-technical-society-1870235",
+      "title": "HACKASTRA1.0",
+      "organizer": "ELLUSION THE TECHNICAL SOCIETY",
+      "mode": "Offline",
+      "venue_address": "ELLUSION THE TECHNICAL SOCIETY, India",
+      "city": "India",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b23b8dea4e95_whatsapp_image_2026-12-16_at_17_44_49.jpeg",
+      "start_date": null,
+      "end_date": "2027-02-07T16:15:00+05:30",
+      "deadline": "2027-02-07T16:15:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
       "source_url": "https://unstop.com/hackathons/hackathons/code-kombat-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology-iiit-bhubane-1848744",
       "title": "Code Kombat",
       "organizer": "International Institute of Information Technology (IIIT), Bhubaneswar",
@@ -22251,6 +22365,25 @@
       "start_date": null,
       "end_date": "2027-02-15T20:00:00+05:30",
       "deadline": "2027-02-15T20:00:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/project-zero-2027-international-36-hour-online-hackathon-code-a-nova-1870719",
+      "title": "Project Zero 2027 | International 36-Hour Online Hackathon",
+      "organizer": "Code-A-Nova",
+      "mode": "Online",
+      "venue_address": "Virtual (Unstop Platform)",
+      "city": "Online",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b23f4c6ee9e3_general_corporate_department.png",
+      "start_date": null,
+      "end_date": "2027-02-15T20:15:00+05:30",
+      "deadline": "2027-02-15T20:15:00+05:30",
       "prize_pool": "₹1,50,000",
       "tags": [
         "College Fest",
