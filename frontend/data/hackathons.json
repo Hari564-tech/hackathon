@@ -1,6 +1,6 @@
 {
-  "last_synced_at": "2026-12-17T04:01:42.350373+00:00",
-  "total_count": 1195,
+  "last_synced_at": "2026-12-17T12:09:17.784635+00:00",
+  "total_count": 1201,
   "hackathons": [
     {
       "source": "Unstop",
@@ -18308,6 +18308,25 @@
     },
     {
       "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/shipfast-acm-student-chapter-xim-university-1861107",
+      "title": "ShipFast",
+      "organizer": "ACM Student Chapter, XIM University",
+      "mode": "Online",
+      "venue_address": "Virtual (Unstop Platform)",
+      "city": "Online",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b23af3f048da_organisation_image-3PYTrUefaZ1476617950xsegaL8eMb.png",
+      "start_date": null,
+      "end_date": "2026-12-20T08:00:00+05:30",
+      "deadline": "2026-12-20T08:00:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
       "source_url": "https://unstop.com/hackathons/hackathons/hackday-20-decodep-community-1773120",
       "title": "Hackday 2.0",
       "organizer": "Decodep Community",
@@ -20018,6 +20037,25 @@
     },
     {
       "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/buildbreak-e-summit-27-e-summit27-iit-roorkee-indian-institute-of-technology-roorkee-1866770",
+      "title": "BUILD&BREAK || E-Summit '27",
+      "organizer": "Indian Institute of Technology Roorkee",
+      "mode": "Offline",
+      "venue_address": "Indian Institute of Technology Roorkee, India",
+      "city": "India",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b218aecb42be_6968db2e0f41b_iitr_new_logo_color.webp",
+      "start_date": null,
+      "end_date": "2027-01-06T12:01:00+05:30",
+      "deadline": "2027-01-06T12:01:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
       "source_url": "https://unstop.com/hackathons/hackathons/neurohack-2027-iit-madras-1781449",
       "title": "NeuroHack",
       "organizer": "Indian Institute of Technology (IIT), Madras",
@@ -20455,6 +20493,25 @@
     },
     {
       "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/innovators-hub-hackathon-2k27-code-crate-1868991",
+      "title": "Innovators Hub Hackathon 2K27",
+      "organizer": "Code Crate",
+      "mode": "Offline",
+      "venue_address": "Code Crate, India",
+      "city": "India",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b235f8d37558_organisation_image-ihQPynT4SF1581164128kMossWGrRj.png",
+      "start_date": null,
+      "end_date": "2027-01-10T00:31:00+05:30",
+      "deadline": "2027-01-10T00:31:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
       "source_url": "https://unstop.com/hackathons/hackathons/skyvex26-technocrats-institute-of-technology-1839159",
       "title": "SKYVEX'26",
       "organizer": "Technocrats Institute of Technology",
@@ -20626,6 +20683,25 @@
     },
     {
       "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/hackfortomorrow-hackathon-justcode-1869009",
+      "title": "HackForTomorrow Hackathon",
+      "organizer": "JustCode",
+      "mode": "Online",
+      "venue_address": "Virtual (Unstop Platform)",
+      "city": "Online",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b187c6d162ab_justcode_unstop_logo_724x724.png",
+      "start_date": null,
+      "end_date": "2027-01-12T12:02:28+05:30",
+      "deadline": "2027-01-12T12:02:28+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
       "source_url": "https://unstop.com/hackathons/hackathons/singularity-keshav-mahavidyalaya-kmv-university-of-delhi-du-delhi-1786997",
       "title": "Singularity",
       "organizer": "Keshav Mahavidyalaya (KMV), University of Delhi (DU), Delhi",
@@ -20746,7 +20822,7 @@
       "mode": "Offline",
       "venue_address": "Birla Institute of Technology (BIT), Mesra, Patna Campus, India",
       "city": "India",
-      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b22cf57f2265_90ee8caa-0312-49f1-91a8-7674a51cf92b.jpg",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b2391d3ae9fe_90ee8caa-0312-49f1-91a8-7674a51cf92b.jpg",
       "start_date": null,
       "end_date": "2027-01-15T20:00:00+05:30",
       "deadline": "2027-01-15T20:00:00+05:30",
@@ -21006,6 +21082,25 @@
     },
     {
       "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/hack-devengers-30-drvirendra-swarup-institute-of-computer-studies-1869532",
+      "title": "HACK DEVENGERS 3.0 ",
+      "organizer": "Dr.Virendra Swarup Institute of Computer Studies",
+      "mode": "Online",
+      "venue_address": "Virtual (Unstop Platform)",
+      "city": "Online",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b236bc52af79_1000314086.jpg",
+      "start_date": null,
+      "end_date": "2027-01-23T00:00:00+05:30",
+      "deadline": "2027-01-23T00:00:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
       "source_url": "https://unstop.com/hackathons/hackathons/central-india-hackathon-40-suryodaya-college-of-engineering-technology-nagpur-1788753",
       "title": "Central India Hackathon 4.0",
       "organizer": "Suryodaya College of Engineering & Technology, Nagpur",
@@ -21187,6 +21282,25 @@
       "start_date": null,
       "end_date": "2027-01-27T00:00:00+05:30",
       "deadline": "2027-01-27T00:00:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/buildwithprompts-hackathon-buildx-1870113",
+      "title": "BuildWithPrompts Hackathon",
+      "organizer": "BuildX",
+      "mode": "Online",
+      "venue_address": "Virtual (Unstop Platform)",
+      "city": "Online",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6af6316c7c2c7_buildx-logo-concept-1.png",
+      "start_date": null,
+      "end_date": "2027-01-27T10:21:30+05:30",
+      "deadline": "2027-01-27T10:21:30+05:30",
       "prize_pool": "₹1,50,000",
       "tags": [
         "College Fest",
