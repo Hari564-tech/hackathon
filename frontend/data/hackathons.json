@@ -1,6 +1,6 @@
 {
-  "last_synced_at": "2026-12-18T11:49:06.173314+00:00",
-  "total_count": 1211,
+  "last_synced_at": "2026-12-18T17:10:57.392001+00:00",
+  "total_count": 1214,
   "hackathons": [
     {
       "source": "Unstop",
@@ -19657,6 +19657,25 @@
     },
     {
       "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/inner-circle-hack-26-jaypee-institute-of-information-technology-jiit-noida-1871073",
+      "title": "Inner Circle Hack '26 ",
+      "organizer": "Jaypee Institute of Information Technology (JIIT), Noida",
+      "mode": "Online",
+      "venue_address": "Virtual (Unstop Platform)",
+      "city": "Online",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b254bd2bdd22_JIIT_LOGO.png",
+      "start_date": null,
+      "end_date": "2027-01-01T23:45:00+05:30",
+      "deadline": "2027-01-01T23:45:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
       "source_url": "https://unstop.com/hackathons/hackathons/openverse-26-campus-code-1821473",
       "title": "OpenVerse '26",
       "organizer": "Campus Code",
@@ -21234,6 +21253,25 @@
     },
     {
       "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/sharkhack-2027-impulse-1760483",
+      "title": "SharkHack 2027",
+      "organizer": "Impulse",
+      "mode": "Offline",
+      "venue_address": "Impulse, India",
+      "city": "India",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b0ee690e1b57_download.png",
+      "start_date": null,
+      "end_date": "2027-01-23T19:00:00+05:30",
+      "deadline": "2027-01-23T19:00:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
       "source_url": "https://unstop.com/hackathons/hackathons/incursion-10-one-reality-infinite-possibilities-innovation-diy-club-mits-du-gwalior-1851287",
       "title": "INCURSION 1.0 - One Reality. Infinite Possibilities.",
       "organizer": "INNOVATION & DIY CLUB (MITS - DU, Gwalior)",
@@ -22517,6 +22555,25 @@
       "start_date": null,
       "end_date": "2027-02-21T00:54:00+05:30",
       "deadline": "2027-02-21T00:54:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/dotslash-100-beyond-the-binary-svnit-surat-1872338",
+      "title": "DotSlash 10.0 – Beyond the Binary",
+      "organizer": "Sardar Vallabhbhai National Institute of Technology (SVNIT), Surat",
+      "mode": "Offline",
+      "venue_address": "Sardar Vallabhbhai National Institute of Technology (SVNIT), Surat, India",
+      "city": "India",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b2562a523fc0_dotslash10-logo.png",
+      "start_date": null,
+      "end_date": "2027-02-21T22:07:00+05:30",
+      "deadline": "2027-02-21T22:07:00+05:30",
       "prize_pool": "₹1,50,000",
       "tags": [
         "College Fest",
