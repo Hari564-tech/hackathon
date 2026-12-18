@@ -1,6 +1,6 @@
 {
-  "last_synced_at": "2026-12-18T03:24:48.361889+00:00",
-  "total_count": 1208,
+  "last_synced_at": "2026-12-18T11:49:06.173314+00:00",
+  "total_count": 1211,
   "hackathons": [
     {
       "source": "Unstop",
@@ -18650,6 +18650,25 @@
     },
     {
       "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/mca-coding-assessment-aditya-university-1872132",
+      "title": "MCA - Coding Assessment",
+      "organizer": "Aditya University",
+      "mode": "Online",
+      "venue_address": "Virtual (Unstop Platform)",
+      "city": "Online",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b25173fa7631_organisation_image-cFY1a2Gc7v18610759187oC7r4aiP8.png",
+      "start_date": null,
+      "end_date": "2026-12-22T13:00:00+05:30",
+      "deadline": "2026-12-22T13:00:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
       "source_url": "https://unstop.com/hackathons/hackathons/crp-seed-hackathon-2026-seed-global-education-services-private-limited-1798287",
       "title": "Seed Hackathon 2026",
       "organizer": "SEED Global Education Services Private Limited",
@@ -18736,6 +18755,25 @@
       "start_date": null,
       "end_date": "2026-12-24T07:00:00+05:30",
       "deadline": "2026-12-24T07:00:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/vibe-a-thon-2026-the-18-hour-ai-build-a-thon-sipna-college-of-engineering-and-technology-scet-amravati-1862660",
+      "title": "Vibe-A-Thon 2026 | The 18-Hour AI Build-a-Thon",
+      "organizer": "Sipna College of Engineering and Technology (SCET), Amravati",
+      "mode": "Offline",
+      "venue_address": "Sipna College of Engineering and Technology (SCET), Amravati, India",
+      "city": "India",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b04069547ea4_1000323680.jpg",
+      "start_date": null,
+      "end_date": "2026-12-24T09:30:01+05:30",
+      "deadline": "2026-12-24T09:30:01+05:30",
       "prize_pool": "₹1,50,000",
       "tags": [
         "College Fest",
@@ -21044,6 +21082,25 @@
     },
     {
       "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/codedreamer-hackathon-justcode-1872189",
+      "title": "CodeDreamer Hackathon",
+      "organizer": "JustCode",
+      "mode": "Online",
+      "venue_address": "Virtual (Unstop Platform)",
+      "city": "Online",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b187c6d162ab_justcode_unstop_logo_724x724.png",
+      "start_date": null,
+      "end_date": "2027-01-20T12:00:50+05:30",
+      "deadline": "2027-01-20T12:00:50+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
       "source_url": "https://unstop.com/hackathons/hackathons/codestorm-igdtuw-delhi-1854921",
       "title": "CodeStorm",
       "organizer": "Indira Gandhi Delhi Technical University for Women (IGDTUW), Delhi",
@@ -21373,7 +21430,7 @@
       "mode": "Online",
       "venue_address": "Virtual (Unstop Platform)",
       "city": "Online",
-      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b243f50995cc_organisation_image-rdEtvQYYD71680906289sZyR2sXLs8.png",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b24fd74a572a_organisation_image-rdEtvQYYD71680906289sZyR2sXLs8.png",
       "start_date": null,
       "end_date": "2027-01-28T09:38:28+05:30",
       "deadline": "2027-01-28T09:38:28+05:30",
