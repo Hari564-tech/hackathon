@@ -1,6 +1,6 @@
 {
-  "last_synced_at": "2026-12-18T17:10:57.392001+00:00",
-  "total_count": 1214,
+  "last_synced_at": "2026-12-18T21:27:49.887837+00:00",
+  "total_count": 1216,
   "hackathons": [
     {
       "source": "Unstop",
@@ -19828,6 +19828,25 @@
     },
     {
       "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/joystix-winter-game-jam-dtu-new-delhi-1870928",
+      "title": "JoyStix Winter Game Jam",
+      "organizer": "Delhi Technological University (DTU), New Delhi",
+      "mode": "Online",
+      "venue_address": "Virtual (Unstop Platform)",
+      "city": "Online",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b25849b9855d_with_bg_for_dark_theme.png",
+      "start_date": null,
+      "end_date": "2027-01-03T00:33:00+05:30",
+      "deadline": "2027-01-03T00:33:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
       "source_url": "https://unstop.com/hackathons/hackathons/pulse-quest-elan-nvision-2027-iit-hyderabad-1845929",
       "title": "Pulse Quest",
       "organizer": "Indian Institute of Technology (IIT), Hyderabad",
@@ -20674,6 +20693,25 @@
       "start_date": null,
       "end_date": "2027-01-10T22:26:00+05:30",
       "deadline": "2027-01-10T22:26:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/wefaro-ai-creator-challenge-2027-win-a-custom-website-brand-identity-wefaro-1870723",
+      "title": "WEFARO AI Creator Challenge 2027 — Win a Custom Website & Brand Identity",
+      "organizer": "WEFARO",
+      "mode": "Online",
+      "venue_address": "Virtual (Unstop Platform)",
+      "city": "Online",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b23f6b600888_folent_logo.jpg",
+      "start_date": null,
+      "end_date": "2027-01-10T23:59:00+05:30",
+      "deadline": "2027-01-10T23:59:00+05:30",
       "prize_pool": "₹1,50,000",
       "tags": [
         "College Fest",
