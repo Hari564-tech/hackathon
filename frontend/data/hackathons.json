@@ -1,5 +1,5 @@
 {
-  "last_synced_at": "2026-12-19T03:18:55.533155+00:00",
+  "last_synced_at": "2026-12-19T11:16:36.996723+00:00",
   "total_count": 1216,
   "hackathons": [
     {
@@ -19828,25 +19828,6 @@
     },
     {
       "source": "Unstop",
-      "source_url": "https://unstop.com/hackathons/hackathons/joystix-winter-game-jam-dtu-new-delhi-1870928",
-      "title": "JoyStix Winter Game Jam",
-      "organizer": "Delhi Technological University (DTU), New Delhi",
-      "mode": "Online",
-      "venue_address": "Virtual (Unstop Platform)",
-      "city": "Online",
-      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b25849b9855d_with_bg_for_dark_theme.png",
-      "start_date": null,
-      "end_date": "2027-01-03T00:33:00+05:30",
-      "deadline": "2027-01-03T00:33:00+05:30",
-      "prize_pool": "₹1,50,000",
-      "tags": [
-        "College Fest",
-        "Coding",
-        "Engineering"
-      ]
-    },
-    {
-      "source": "Unstop",
       "source_url": "https://unstop.com/hackathons/hackathons/pulse-quest-elan-nvision-2027-iit-hyderabad-1845929",
       "title": "Pulse Quest",
       "organizer": "Indian Institute of Technology (IIT), Hyderabad",
@@ -20085,6 +20066,25 @@
       "start_date": null,
       "end_date": "2027-01-05T18:01:00+05:30",
       "deadline": "2027-01-05T18:01:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/joystix-winter-game-jam-dtu-new-delhi-1870928",
+      "title": "JoyStix DTU Winter 2026 Game Jam",
+      "organizer": "Delhi Technological University (DTU), New Delhi",
+      "mode": "Online",
+      "venue_address": "Virtual (Unstop Platform)",
+      "city": "Online",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b25849b9855d_with_bg_for_dark_theme.png",
+      "start_date": null,
+      "end_date": "2027-01-05T18:30:00+05:30",
+      "deadline": "2027-01-05T18:30:00+05:30",
       "prize_pool": "₹1,50,000",
       "tags": [
         "College Fest",
@@ -20797,25 +20797,6 @@
     },
     {
       "source": "Unstop",
-      "source_url": "https://unstop.com/hackathons/hackathons/hackfortomorrow-hackathon-justcode-1869009",
-      "title": "HackForTomorrow Hackathon",
-      "organizer": "JustCode",
-      "mode": "Online",
-      "venue_address": "Virtual (Unstop Platform)",
-      "city": "Online",
-      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b187c6d162ab_justcode_unstop_logo_724x724.png",
-      "start_date": null,
-      "end_date": "2027-01-12T12:02:28+05:30",
-      "deadline": "2027-01-12T12:02:28+05:30",
-      "prize_pool": "₹1,50,000",
-      "tags": [
-        "College Fest",
-        "Coding",
-        "Engineering"
-      ]
-    },
-    {
-      "source": "Unstop",
       "source_url": "https://unstop.com/hackathons/hackathons/singularity-keshav-mahavidyalaya-kmv-university-of-delhi-du-delhi-1786997",
       "title": "Singularity",
       "organizer": "Keshav Mahavidyalaya (KMV), University of Delhi (DU), Delhi",
@@ -21244,6 +21225,25 @@
       "start_date": null,
       "end_date": "2027-01-23T00:00:00+05:30",
       "deadline": "2027-01-23T00:00:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/hackfortomorrow-hackathon-justcode-1869009",
+      "title": "HackForTomorrow Hackathon",
+      "organizer": "JustCode",
+      "mode": "Online",
+      "venue_address": "Virtual (Unstop Platform)",
+      "city": "Online",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b187c6d162ab_justcode_unstop_logo_724x724.png",
+      "start_date": null,
+      "end_date": "2027-01-23T12:02:28+05:30",
+      "deadline": "2027-01-23T12:02:28+05:30",
       "prize_pool": "₹1,50,000",
       "tags": [
         "College Fest",
