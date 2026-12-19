@@ -1,6 +1,6 @@
 {
-  "last_synced_at": "2026-12-19T16:19:27.000171+00:00",
-  "total_count": 1218,
+  "last_synced_at": "2026-12-19T20:45:26.187019+00:00",
+  "total_count": 1222,
   "hackathons": [
     {
       "source": "Unstop",
@@ -20550,6 +20550,25 @@
     },
     {
       "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/coderrr-hackathon-001-rs30000-cash-prize-pool-vishwakarma-institute-of-information-technology-viit-pune-mahar-1874821",
+      "title": "Coderrr Hackathon 001 — ₹30,000 Cash Prize Pool",
+      "organizer": "Vishwakarma Institute Of Information Technology (VIIT), Pune, Maharashtra",
+      "mode": "Online",
+      "venue_address": "Virtual (Unstop Platform)",
+      "city": "Online",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b26b5b5ac68a_codeerr_logo_1.png",
+      "start_date": null,
+      "end_date": "2027-01-09T22:33:00+05:30",
+      "deadline": "2027-01-09T22:33:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
       "source_url": "https://unstop.com/hackathons/hackathons/innov-ai-thon-elan-nvision-2027-iit-hyderabad-1861730",
       "title": "Innov-AI-thon",
       "organizer": "Indian Institute of Technology (IIT), Hyderabad",
@@ -21234,6 +21253,25 @@
     },
     {
       "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/hackthethrone-hackathon-hackwithpune-1874819",
+      "title": "HackTheThrone Hackathon",
+      "organizer": "HackWithPune",
+      "mode": "Online",
+      "venue_address": "Virtual (Unstop Platform)",
+      "city": "Online",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b26d9b7662c6_organisation_image-JcGNqAEiOK129458445ftoZRgjThz.png",
+      "start_date": null,
+      "end_date": "2027-01-22T16:14:07+05:30",
+      "deadline": "2027-01-22T16:14:07+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
       "source_url": "https://unstop.com/hackathons/hackathons/technova-2027-burhani-college-mumbai-1786992",
       "title": "Technova 2027",
       "organizer": "Burhani College, Mumbai",
@@ -21481,6 +21519,25 @@
     },
     {
       "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/hackchill-40-gdgc-adgips-1874966",
+      "title": "Hack&Chill 4.0",
+      "organizer": "GDGC ADGIPS",
+      "mode": "Offline",
+      "venue_address": "GDGC ADGIPS, India",
+      "city": "India",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b26d8e8bf429_golden_pixel_monitor_hack_chill_4_0.png",
+      "start_date": null,
+      "end_date": "2027-01-25T23:59:00+05:30",
+      "deadline": "2027-01-25T23:59:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
       "source_url": "https://unstop.com/hackathons/hackathons/hacknexus27-kpr-institution-of-engineering-and-technology-1825823",
       "title": "HackNexus’27",
       "organizer": "KPR Institution of Engineering and Technology",
@@ -21567,6 +21624,25 @@
       "start_date": null,
       "end_date": "2027-01-28T16:30:00+05:30",
       "deadline": "2027-01-28T16:30:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/hirext-dsa-dangal-24-hour-dsa-hackathon-2027-hirext-intelligence-private-limited-1874279",
+      "title": "HireXt DSA Dangal — 24-Hour DSA Hackathon 2027",
+      "organizer": "Hirext Intelligence Private Limited",
+      "mode": "Online",
+      "venue_address": "Virtual (Unstop Platform)",
+      "city": "Online",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b2666a5c691e_hirext-logo-unstop.png",
+      "start_date": null,
+      "end_date": "2027-01-28T23:59:00+05:30",
+      "deadline": "2027-01-28T23:59:00+05:30",
       "prize_pool": "₹1,50,000",
       "tags": [
         "College Fest",
