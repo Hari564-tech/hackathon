@@ -1,6 +1,6 @@
 {
-  "last_synced_at": "2026-12-19T11:16:36.996723+00:00",
-  "total_count": 1216,
+  "last_synced_at": "2026-12-19T16:19:27.000171+00:00",
+  "total_count": 1218,
   "hackathons": [
     {
       "source": "Unstop",
@@ -18726,6 +18726,25 @@
     },
     {
       "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/dsa-challenge-2026-sri-venkateswara-college-of-engineering-1874325",
+      "title": "DSA CHALLENGE 2026 ",
+      "organizer": "Sri Venkateswara College of Engineering",
+      "mode": "Online",
+      "venue_address": "Virtual (Unstop Platform)",
+      "city": "Online",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b267b1f555ea_",
+      "start_date": null,
+      "end_date": "2026-12-23T23:59:00+05:30",
+      "deadline": "2026-12-23T23:59:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
       "source_url": "https://unstop.com/hackathons/hackathons/build-with-nova-20-bridgeye-1854919",
       "title": "Build With Nova 2.0",
       "organizer": "Bridgeye",
@@ -20256,6 +20275,25 @@
       "start_date": null,
       "end_date": "2027-01-07T00:00:00+05:30",
       "deadline": "2027-01-07T00:00:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/hackmor-2027-manav-rachna-university-faridabad-1851375",
+      "title": "HACKMoR 2027",
+      "organizer": "Manav Rachna University (MRU), Faridabad",
+      "mode": "Offline",
+      "venue_address": "Manav Rachna University (MRU), Faridabad, India",
+      "city": "India",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b18e7d973cab_hackmor_neon_circuit_logo_1.png",
+      "start_date": null,
+      "end_date": "2027-01-07T00:00:16+05:30",
+      "deadline": "2027-01-07T00:00:16+05:30",
       "prize_pool": "₹1,50,000",
       "tags": [
         "College Fest",
