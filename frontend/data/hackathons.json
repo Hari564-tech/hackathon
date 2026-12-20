@@ -1,6 +1,6 @@
 {
-  "last_synced_at": "2026-12-20T02:59:36.302313+00:00",
-  "total_count": 1222,
+  "last_synced_at": "2026-12-20T11:26:35.293859+00:00",
+  "total_count": 1225,
   "hackathons": [
     {
       "source": "Unstop",
@@ -20550,25 +20550,6 @@
     },
     {
       "source": "Unstop",
-      "source_url": "https://unstop.com/hackathons/hackathons/coderrr-hackathon-001-rs30000-cash-prize-pool-vishwakarma-institute-of-information-technology-viit-pune-mahar-1874821",
-      "title": "Coderrr Hackathon 001 — ₹30,000 Cash Prize Pool",
-      "organizer": "Vishwakarma Institute Of Information Technology (VIIT), Pune, Maharashtra",
-      "mode": "Online",
-      "venue_address": "Virtual (Unstop Platform)",
-      "city": "Online",
-      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b26b5b5ac68a_codeerr_logo_1.png",
-      "start_date": null,
-      "end_date": "2027-01-09T22:33:00+05:30",
-      "deadline": "2027-01-09T22:33:00+05:30",
-      "prize_pool": "₹1,50,000",
-      "tags": [
-        "College Fest",
-        "Coding",
-        "Engineering"
-      ]
-    },
-    {
-      "source": "Unstop",
       "source_url": "https://unstop.com/hackathons/hackathons/innov-ai-thon-elan-nvision-2027-iit-hyderabad-1861730",
       "title": "Innov-AI-thon",
       "organizer": "Indian Institute of Technology (IIT), Hyderabad",
@@ -21111,6 +21092,25 @@
       "start_date": null,
       "end_date": "2027-01-19T10:00:41+05:30",
       "deadline": "2027-01-19T10:00:41+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/coderrr-hackathon-001-rs30000-cash-prize-pool-vishwakarma-institute-of-information-technology-viit-pune-mahar-1874821",
+      "title": "Coderrr Hackathon 001 — ₹30,000 Cash Prize Pool",
+      "organizer": "Vishwakarma Institute Of Information Technology (VIIT), Pune, Maharashtra",
+      "mode": "Online",
+      "venue_address": "Virtual (Unstop Platform)",
+      "city": "Online",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b26b5b5ac68a_codeerr_logo_1.png",
+      "start_date": null,
+      "end_date": "2027-01-19T10:43:00+05:30",
+      "deadline": "2027-01-19T10:43:00+05:30",
       "prize_pool": "₹1,50,000",
       "tags": [
         "College Fest",
@@ -22013,6 +22013,25 @@
     },
     {
       "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/hackwithus-india-2026-national-hackathon-wecodecoders-1874736",
+      "title": "HackWithUs India 2026 – National Hackathon",
+      "organizer": "WeCodeCoders",
+      "mode": "Online",
+      "venue_address": "Virtual (Unstop Platform)",
+      "city": "Online",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b2777f0b5fa8_organisation_image-rdEtvQYYD71680906289sZyR2sXLs8.png",
+      "start_date": null,
+      "end_date": "2027-02-01T10:02:13+05:30",
+      "deadline": "2027-02-01T10:02:13+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
       "source_url": "https://unstop.com/hackathons/hackathons/acm-codenite-2027-madhav-institute-of-technology-and-science-mits-gwalior-1859645",
       "title": "ACM CodeNite 2027",
       "organizer": "Madhav Institute of Technology and Science (MITS), Gwalior",
@@ -22640,6 +22659,25 @@
     },
     {
       "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/osint-sprint-enyugma-27-iiit-bhagalpur-enyugma-27-indian-institute-of-information-technology-iiit-bhagalpur-1874967",
+      "title": "OSINT Sprint | Enyugma '27-IIIT Bhagalpur",
+      "organizer": "Indian Institute of Information Technology (IIIT), Bhagalpur",
+      "mode": "Offline",
+      "venue_address": "Indian Institute of Information Technology (IIIT), Bhagalpur, India",
+      "city": "India",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b27990e70c82_Indian_Institute_of_Information_Technology,_Bhagalpur_logo.png",
+      "start_date": null,
+      "end_date": "2027-02-19T23:01:00+05:30",
+      "deadline": "2027-02-19T23:01:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
       "source_url": "https://unstop.com/hackathons/hackathons/incpetrix-30-faculty-of-engineering-and-technology-jain-deemed-to-be-university-1794479",
       "title": "Inceptrix 3.0",
       "organizer": "Faculty of Engineering and Technology, Jain Deemed to be University",
@@ -22707,6 +22745,25 @@
       "start_date": null,
       "end_date": "2027-02-21T00:54:00+05:30",
       "deadline": "2027-02-21T00:54:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/codestorm-enyugma-27-iiit-bhagalpur-enyugma-27-indian-institute-of-information-technology-iiit-bhagalpur-1874969",
+      "title": "Codestorm | Enyugma '27-IIIT Bhagalpur",
+      "organizer": "Indian Institute of Information Technology (IIIT), Bhagalpur",
+      "mode": "Offline",
+      "venue_address": "Indian Institute of Information Technology (IIIT), Bhagalpur, India",
+      "city": "India",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b27a4c86deda_Indian_Institute_of_Information_Technology,_Bhagalpur_logo.png",
+      "start_date": null,
+      "end_date": "2027-02-21T12:00:00+05:30",
+      "deadline": "2027-02-21T12:00:00+05:30",
       "prize_pool": "₹1,50,000",
       "tags": [
         "College Fest",
