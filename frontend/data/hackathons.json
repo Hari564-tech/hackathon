@@ -1,6 +1,6 @@
 {
-  "last_synced_at": "2026-12-20T11:26:35.293859+00:00",
-  "total_count": 1225,
+  "last_synced_at": "2026-12-20T16:35:10.507717+00:00",
+  "total_count": 1228,
   "hackathons": [
     {
       "source": "Unstop",
@@ -20892,6 +20892,25 @@
     },
     {
       "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/technova-2027-xavier-institute-of-engineering-1857150",
+      "title": "TechNova 2027",
+      "organizer": "Xavier Institute of Engineering",
+      "mode": "Offline",
+      "venue_address": "Xavier Institute of Engineering, India",
+      "city": "India",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b24d5bb6dbb6_unstop_mobile_1.png",
+      "start_date": null,
+      "end_date": "2027-01-14T00:00:30+05:30",
+      "deadline": "2027-01-14T00:00:30+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
       "source_url": "https://unstop.com/hackathons/hackathons/cgcu-agentforge-2027-building-the-future-of-enterprise-ai-autonomous-systems-cgc-university-mohali-1847292",
       "title": "CGCU AgentForge 2027 – Building the Future of Enterprise AI & Autonomous Systems",
       "organizer": "CGC University Mohali",
@@ -21355,6 +21374,25 @@
       "venue_address": "Technical Community Universe, India",
       "city": "India",
       "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6abcb2c47f9cb_tcu_square_under_1mb.jpg",
+      "start_date": null,
+      "end_date": "2027-01-23T18:00:00+05:30",
+      "deadline": "2027-01-23T18:00:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/bharat-ai-launchpad-2027-national-level-ai-hackathon-k-j-somaiya-college-of-engineering-kjsce-vidyavihar-1875729",
+      "title": "Bharat AI Launchpad 2027 - National-level AI hackathon",
+      "organizer": "K. J. Somaiya College of Engineering (KJSCE), Vidyavihar",
+      "mode": "Offline",
+      "venue_address": "K. J. Somaiya College of Engineering (KJSCE), Vidyavihar, India",
+      "city": "India",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b27a05677dca_bb-logo-big-blue.png",
       "start_date": null,
       "end_date": "2027-01-23T18:00:00+05:30",
       "deadline": "2027-01-23T18:00:00+05:30",
@@ -22669,6 +22707,25 @@
       "start_date": null,
       "end_date": "2027-02-19T23:01:00+05:30",
       "deadline": "2027-02-19T23:01:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/ml-open-enyugma-27-iiit-bhagalpur-enyugma-27-indian-institute-of-information-technology-iiit-bhagalpur-1874965",
+      "title": "ML Open | Enyugma '27-IIIT Bhagalpur",
+      "organizer": "Indian Institute of Information Technology (IIIT), Bhagalpur",
+      "mode": "Offline",
+      "venue_address": "Indian Institute of Information Technology (IIIT), Bhagalpur, India",
+      "city": "India",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b27ec6b2b928_Indian_Institute_of_Information_Technology,_Bhagalpur_logo.png",
+      "start_date": null,
+      "end_date": "2027-02-20T14:00:00+05:30",
+      "deadline": "2027-02-20T14:00:00+05:30",
       "prize_pool": "₹1,50,000",
       "tags": [
         "College Fest",
