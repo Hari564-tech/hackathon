@@ -1,6 +1,6 @@
 {
-  "last_synced_at": "2026-12-21T13:54:12.853798+00:00",
-  "total_count": 1238,
+  "last_synced_at": "2026-12-21T23:56:30.862784+00:00",
+  "total_count": 1242,
   "hackathons": [
     {
       "source": "Unstop",
@@ -19600,6 +19600,25 @@
     },
     {
       "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/innerve-11-army-institute-of-technology-ait-pune-1879265",
+      "title": "INNERVE 11",
+      "organizer": "Army Institute of Technology (AIT), Pune",
+      "mode": "Offline",
+      "venue_address": "Army Institute of Technology (AIT), Pune, India",
+      "city": "India",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b29312845811_innerve11_142_142.png",
+      "start_date": null,
+      "end_date": "2026-12-31T00:00:00+05:30",
+      "deadline": "2026-12-31T00:00:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
       "source_url": "https://unstop.com/hackathons/hackathons/abhinava-2k26-vishnu-institute-of-technology-vit-kovvada-andhra-pradesh-1832324",
       "title": "ABHINAVA - 2K26",
       "organizer": "Vishnu Institute of Technology (VIT), Kovvada, Andhra Pradesh",
@@ -19667,6 +19686,25 @@
       "start_date": null,
       "end_date": "2026-12-31T14:47:00+05:30",
       "deadline": "2026-12-31T14:47:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/brand-rebrand-2026-opencode-indian-institute-of-information-technology-iiit-allahabad-1878816",
+      "title": "Brand Rebrand 2026",
+      "organizer": "Indian Institute of Information Technology (IIIT), Allahabad",
+      "mode": "Online",
+      "venue_address": "Virtual (Unstop Platform)",
+      "city": "Online",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b2949b738755_IIIT_allahabad_logo.png",
+      "start_date": null,
+      "end_date": "2026-12-31T18:29:00+05:30",
+      "deadline": "2026-12-31T18:29:00+05:30",
       "prize_pool": "₹1,50,000",
       "tags": [
         "College Fest",
@@ -20180,6 +20218,25 @@
       "start_date": null,
       "end_date": "2027-01-06T00:01:00+05:30",
       "deadline": "2027-01-06T00:01:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/kode-kurio-anil-neerukonda-institute-of-technology-and-sciences-1880128",
+      "title": "kode kurio",
+      "organizer": "Anil Neerukonda Institute of Technology and Sciences",
+      "mode": "Online",
+      "venue_address": "Virtual (Unstop Platform)",
+      "city": "Online",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b2979145cdd2_poster.jpeg",
+      "start_date": null,
+      "end_date": "2027-01-06T00:40:00+05:30",
+      "deadline": "2027-01-06T00:40:00+05:30",
       "prize_pool": "₹1,50,000",
       "tags": [
         "College Fest",
@@ -21310,6 +21367,25 @@
     },
     {
       "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/opengrid-10-hackhire-1879273",
+      "title": "OpenGrid 1.0",
+      "organizer": "HackHire",
+      "mode": "Online",
+      "venue_address": "Virtual (Unstop Platform)",
+      "city": "Online",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b2931b86dda8_4abd6799-97da-4089-a21c-9081907c5869.webp",
+      "start_date": null,
+      "end_date": "2027-01-21T12:00:00+05:30",
+      "deadline": "2027-01-21T12:00:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
       "source_url": "https://unstop.com/hackathons/hackathons/webathon-30-mh-saboo-siddik-college-of-engineering-1842576",
       "title": "WEBATHON 3.0",
       "organizer": "M.H. Saboo Siddik College Of Engineering",
@@ -22190,7 +22266,7 @@
       "mode": "Online",
       "venue_address": "Virtual (Unstop Platform)",
       "city": "Online",
-      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b283e3762c78_organisation_image-rdEtvQYYD71680906289sZyR2sXLs8.png",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b2970a4aee5a_organisation_image-rdEtvQYYD71680906289sZyR2sXLs8.png",
       "start_date": null,
       "end_date": "2027-02-01T10:02:13+05:30",
       "deadline": "2027-02-01T10:02:13+05:30",
@@ -22969,7 +23045,7 @@
       "mode": "Offline",
       "venue_address": "Indian Institute of Information Technology (IIIT), Bhagalpur, India",
       "city": "India",
-      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b27a4c86deda_Indian_Institute_of_Information_Technology,_Bhagalpur_logo.png",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b29674e40210_Indian_Institute_of_Information_Technology,_Bhagalpur_logo.png",
       "start_date": null,
       "end_date": "2027-02-21T12:00:00+05:30",
       "deadline": "2027-02-21T12:00:00+05:30",
