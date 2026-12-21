@@ -1,6 +1,6 @@
 {
-  "last_synced_at": "2026-12-21T03:21:28.002584+00:00",
-  "total_count": 1228,
+  "last_synced_at": "2026-12-21T13:54:12.853798+00:00",
+  "total_count": 1238,
   "hackathons": [
     {
       "source": "Unstop",
@@ -18916,6 +18916,25 @@
     },
     {
       "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/yseccyber-beginner-ctf-20-challenges-one-night-yseccyber-institute-1874207",
+      "title": "YSecCyber Beginner CTF — 20 Challenges, One Night",
+      "organizer": "YSecCyber Institute",
+      "mode": "Online",
+      "venue_address": "Virtual (Unstop Platform)",
+      "city": "Online",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b26491db0192_yseccyber-logo-avatar.png",
+      "start_date": null,
+      "end_date": "2026-12-25T02:00:00+05:30",
+      "deadline": "2026-12-25T02:00:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
       "source_url": "https://unstop.com/hackathons/hackathons/codequest-national-tech-hackathon-2026-dotrepo-1771441",
       "title": "CodeQuest: National Tech Hackathon 2026",
       "organizer": "DotRepo",
@@ -19904,6 +19923,25 @@
     },
     {
       "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/data-analytics-hackathon-product-space-1878413",
+      "title": "Data Analytics Hackathon",
+      "organizer": "Product Space",
+      "mode": "Online",
+      "venue_address": "Virtual (Unstop Platform)",
+      "city": "Online",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b28ff449eff8_hackathon_dark_square_1080x1080_1x.png",
+      "start_date": null,
+      "end_date": "2027-01-03T23:59:00+05:30",
+      "deadline": "2027-01-03T23:59:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
       "source_url": "https://unstop.com/hackathons/hackathons/codeathon-27-innovate-build-transform-sri-eshwar-college-of-engineering-sece-1852523",
       "title": "CODEATHON '27 – Innovate. Build. Transform.",
       "organizer": "Sri Eshwar College of Engineering (SECE)",
@@ -20797,6 +20835,25 @@
     },
     {
       "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/doomverse-hackathon-2026-invoqe-1876152",
+      "title": "DOOMVERSE Hackathon 2026",
+      "organizer": "Invoqe",
+      "mode": "Online",
+      "venue_address": "Virtual (Unstop Platform)",
+      "city": "Online",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b2804c4839f1_doomverse_hackathon_2026_emblem-1mb.jpeg",
+      "start_date": null,
+      "end_date": "2027-01-11T21:00:00+05:30",
+      "deadline": "2027-01-11T21:00:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
       "source_url": "https://unstop.com/hackathons/hackathons/data-blitz-2026-opencode-indian-institute-of-information-technology-iiit-allahabad-1865172",
       "title": "Data Blitz 2026",
       "organizer": "Indian Institute of Information Technology (IIIT), Allahabad",
@@ -20921,6 +20978,25 @@
       "start_date": null,
       "end_date": "2027-01-15T00:00:00+05:30",
       "deadline": "2027-01-15T00:00:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/national-level-hackathon-2027-thakur-institute-of-management-studies-career-development-and-research-timscdr--1747444",
+      "title": "National Level Hackathon 2027",
+      "organizer": "Thakur Institute of Management Studies, Career Development and Research (TIMSCDR), Mumbai",
+      "mode": "Offline",
+      "venue_address": "Thakur Institute of Management Studies, Career Development and Research (TIMSCDR), Mumbai, India",
+      "city": "India",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6a969a2941f65_website-header-2023-2048x222.jpg",
+      "start_date": null,
+      "end_date": "2027-01-15T00:01:00+05:30",
+      "deadline": "2027-01-15T00:01:00+05:30",
       "prize_pool": "₹1,50,000",
       "tags": [
         "College Fest",
@@ -21443,6 +21519,25 @@
     },
     {
       "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/nirmaan-hackathon-gh-raisoni-college-of-engineering-and-management-pune-1874095",
+      "title": "NIRMAAN Hackathon",
+      "organizer": "G.H. Raisoni College of Engineering and Management, Pune",
+      "mode": "Offline",
+      "venue_address": "G.H. Raisoni College of Engineering and Management, Pune, India",
+      "city": "India",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b1c38027bd4f_capture.png",
+      "start_date": null,
+      "end_date": "2027-01-23T21:00:00+05:30",
+      "deadline": "2027-01-23T21:00:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
       "source_url": "https://unstop.com/hackathons/hackathons/agri-tech-hackathon-2027-24-hours-to-hack-the-harvest-k-j-somaiya-college-of-engineering-kjsce-vidyavihar-1792152",
       "title": "Agri-Tech Hackathon 2027: 24 Hours to Hack the Harvest",
       "organizer": "K. J. Somaiya College of Engineering (KJSCE), Vidyavihar",
@@ -21567,6 +21662,25 @@
       "start_date": null,
       "end_date": "2027-01-25T23:59:00+05:30",
       "deadline": "2027-01-25T23:59:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/evolvers-hyderabad-season-2-evolvers-hyderabad-1858148",
+      "title": "Evolvers Hyderabad Season 2",
+      "organizer": "Evolvers Hyderabad",
+      "mode": "Offline",
+      "venue_address": "Evolvers Hyderabad, India",
+      "city": "India",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b28a2de8bec3_organisation_image-ZpEaWVU8QR272547099t3uLQJHPYz.png",
+      "start_date": null,
+      "end_date": "2027-01-26T23:59:00+05:30",
+      "deadline": "2027-01-26T23:59:00+05:30",
       "prize_pool": "₹1,50,000",
       "tags": [
         "College Fest",
@@ -21909,6 +22023,25 @@
       "start_date": null,
       "end_date": "2027-01-31T07:49:00+05:30",
       "deadline": "2027-01-31T07:49:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/dead-noctis-ctf-koneru-lakshmaiah-education-foundation-kl-university-guntur-1866684",
+      "title": "DEAD NOCTIS CTF",
+      "organizer": "Koneru Lakshmaiah Education Foundation (K.L. University), Guntur",
+      "mode": "Offline",
+      "venue_address": "Koneru Lakshmaiah Education Foundation (K.L. University), Guntur, India",
+      "city": "India",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b28c6de6f7be_logo.jpeg",
+      "start_date": null,
+      "end_date": "2027-01-31T09:00:00+05:30",
+      "deadline": "2027-01-31T09:00:00+05:30",
       "prize_pool": "₹1,50,000",
       "tags": [
         "College Fest",
@@ -22412,6 +22545,25 @@
     },
     {
       "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/aarambh-catalyst-crew-dev-community-1877113",
+      "title": "आRAMBH",
+      "organizer": "Catalyst Crew Dev Community",
+      "mode": "Online",
+      "venue_address": "Virtual (Unstop Platform)",
+      "city": "Online",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b292358c7d6a_1000224066.jpg",
+      "start_date": null,
+      "end_date": "2027-02-07T10:00:00+05:30",
+      "deadline": "2027-02-07T10:00:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
       "source_url": "https://unstop.com/hackathons/hackathons/beachhack-season-8-christ-college-of-engineering-irinjalakuda-1759192",
       "title": "BeachHack Season 8",
       "organizer": "Christ College of Engineering, Irinjalakuda",
@@ -22830,6 +22982,25 @@
     },
     {
       "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/dotslash-100-beyond-the-binary-acm-nit-surat-1873255",
+      "title": "DotSlash 10.0 – Beyond the Binary",
+      "organizer": "ACM NIT Surat",
+      "mode": "Offline",
+      "venue_address": "ACM NIT Surat, India",
+      "city": "India",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b29129a734a2_organisation_image-QS8fZx1Udg1862173165Hf6HbX1thg.png",
+      "start_date": null,
+      "end_date": "2027-02-21T22:00:00+05:30",
+      "deadline": "2027-02-21T22:00:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
       "source_url": "https://unstop.com/hackathons/hackathons/dotslash-100-beyond-the-binary-svnit-surat-1872338",
       "title": "DotSlash 10.0 – Beyond the Binary",
       "organizer": "Sardar Vallabhbhai National Institute of Technology (SVNIT), Surat",
@@ -22878,6 +23049,25 @@
       "start_date": null,
       "end_date": "2027-02-23T20:30:00+05:30",
       "deadline": "2027-02-23T20:30:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/hackrift-hoollow-1865420",
+      "title": "HackRift",
+      "organizer": "Hoollow",
+      "mode": "Offline",
+      "venue_address": "Hoollow, India",
+      "city": "India",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b26dbe0192a5_hoollow_brand_mark_black.png",
+      "start_date": null,
+      "end_date": "2027-02-25T11:59:00+05:30",
+      "deadline": "2027-02-25T11:59:00+05:30",
       "prize_pool": "₹1,50,000",
       "tags": [
         "College Fest",
