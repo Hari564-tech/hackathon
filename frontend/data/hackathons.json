@@ -1,6 +1,6 @@
 {
-  "last_synced_at": "2026-12-22T13:14:57.522334+00:00",
-  "total_count": 1250,
+  "last_synced_at": "2026-12-22T22:39:32.761794+00:00",
+  "total_count": 1253,
   "hackathons": [
     {
       "source": "Unstop",
@@ -18916,25 +18916,6 @@
     },
     {
       "source": "Unstop",
-      "source_url": "https://unstop.com/hackathons/hackathons/yseccyber-beginner-ctf-20-challenges-one-night-yseccyber-institute-1874207",
-      "title": "YSecCyber Beginner CTF — 20 Challenges, One Night",
-      "organizer": "YSecCyber Institute",
-      "mode": "Online",
-      "venue_address": "Virtual (Unstop Platform)",
-      "city": "Online",
-      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b26491db0192_yseccyber-logo-avatar.png",
-      "start_date": null,
-      "end_date": "2026-12-25T02:00:00+05:30",
-      "deadline": "2026-12-25T02:00:00+05:30",
-      "prize_pool": "₹1,50,000",
-      "tags": [
-        "College Fest",
-        "Coding",
-        "Engineering"
-      ]
-    },
-    {
-      "source": "Unstop",
       "source_url": "https://unstop.com/hackathons/hackathons/codequest-national-tech-hackathon-2026-dotrepo-1771441",
       "title": "CodeQuest: National Tech Hackathon 2026",
       "organizer": "DotRepo",
@@ -19018,6 +18999,25 @@
       "venue_address": "MIT World Peace University, Pune, Maharashtra, India",
       "city": "India",
       "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b12bd11a4ede_logo.png",
+      "start_date": null,
+      "end_date": "2026-12-25T23:59:00+05:30",
+      "deadline": "2026-12-25T23:59:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/dataxscape-20-panimalar-engineering-college-pec-chennai-1882093",
+      "title": "DATAXSCAPE 2.0",
+      "organizer": "Panimalar Engineering College (PEC), Chennai",
+      "mode": "Offline",
+      "venue_address": "Panimalar Engineering College (PEC), Chennai, India",
+      "city": "India",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b2a833857d0c_dataxscape_2_0_logo.jpg",
       "start_date": null,
       "end_date": "2026-12-25T23:59:00+05:30",
       "deadline": "2026-12-25T23:59:00+05:30",
@@ -20037,6 +20037,25 @@
     },
     {
       "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/yseccyber-beginner-ctf-20-challenges-one-night-yseccyber-institute-1874207",
+      "title": "YSEC ARENA 2027 | International CTF | ₹1,05,000 Cash Prize Pool",
+      "organizer": "YSecCyber Institute",
+      "mode": "Online",
+      "venue_address": "Virtual (Unstop Platform)",
+      "city": "Online",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b26491db0192_yseccyber-logo-avatar.png",
+      "start_date": null,
+      "end_date": "2027-01-04T01:00:00+05:30",
+      "deadline": "2027-01-04T01:00:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
       "source_url": "https://unstop.com/hackathons/hackathons/hackthefuture-hackathon-buildx-1839918",
       "title": "HackTheFuture Hackathon",
       "organizer": "BuildX",
@@ -20142,6 +20161,25 @@
       "start_date": null,
       "end_date": "2027-01-04T23:59:00+05:30",
       "deadline": "2027-01-04T23:59:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/code-relay-alkemy-bharati-vidyapeeth-deemed-university-department-of-engineering-and-technology-navi-mumbai-1882172",
+      "title": "Code Relay",
+      "organizer": "Bharati Vidyapeeth Deemed University Department of Engineering and Technology, Navi Mumbai",
+      "mode": "Offline",
+      "venue_address": "Bharati Vidyapeeth Deemed University Department of Engineering and Technology, Navi Mumbai, India",
+      "city": "India",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b2a92833864f_whatsapp_image_2026-12-22_at_8_15_19_pm.jpeg",
+      "start_date": null,
+      "end_date": "2027-01-05T00:00:00+05:30",
+      "deadline": "2027-01-05T00:00:00+05:30",
       "prize_pool": "₹1,50,000",
       "tags": [
         "College Fest",
@@ -20465,6 +20503,25 @@
       "start_date": null,
       "end_date": "2027-01-07T10:00:42+05:30",
       "deadline": "2027-01-07T10:00:42+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/vertex-innovate-2027-jm-vertex-technologies-pvt-ltd-1882204",
+      "title": "VERTEX INNOVATE 2027",
+      "organizer": "JM VERTEX TECHNOLOGIES PVT LTD",
+      "mode": "Offline",
+      "venue_address": "JM VERTEX TECHNOLOGIES PVT LTD, India",
+      "city": "India",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b2a9e308e1df_chatgpt_image_dec_22_2026_09_28_24_pm.png",
+      "start_date": null,
+      "end_date": "2027-01-07T18:00:00+05:30",
+      "deadline": "2027-01-07T18:00:00+05:30",
       "prize_pool": "₹1,50,000",
       "tags": [
         "College Fest",
