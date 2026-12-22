@@ -1,6 +1,6 @@
 {
-  "last_synced_at": "2026-12-21T23:56:30.862784+00:00",
-  "total_count": 1242,
+  "last_synced_at": "2026-12-22T05:17:58.468430+00:00",
+  "total_count": 1243,
   "hackathons": [
     {
       "source": "Unstop",
@@ -21928,6 +21928,25 @@
       "start_date": null,
       "end_date": "2027-01-30T07:00:00+05:30",
       "deadline": "2027-01-30T07:00:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/hackcelerate-27-national-level-24-hour-innovation-hackathon-srm-university-ramapuram-chennai-1876816",
+      "title": "Hackcelerate '27 - National Level 24-Hour Innovation Hackathon",
+      "organizer": "SRM University, Ramapuram, Chennai",
+      "mode": "Offline",
+      "venue_address": "SRM University, Ramapuram, Chennai, India",
+      "city": "India",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b282affd6f40_hackcelerate_1.png",
+      "start_date": null,
+      "end_date": "2027-01-30T10:00:00+05:30",
+      "deadline": "2027-01-30T10:00:00+05:30",
       "prize_pool": "₹1,50,000",
       "tags": [
         "College Fest",
