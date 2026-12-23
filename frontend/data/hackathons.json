@@ -1,6 +1,6 @@
 {
-  "last_synced_at": "2026-12-23T04:12:58.670166+00:00",
-  "total_count": 1253,
+  "last_synced_at": "2026-12-23T12:55:31.583314+00:00",
+  "total_count": 1264,
   "hackathons": [
     {
       "source": "Unstop",
@@ -19524,6 +19524,25 @@
     },
     {
       "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/dv-python-debugging-test-abes-engineering-college-1883172",
+      "title": "DV Python Debugging Test ",
+      "organizer": "ABES Engineering College",
+      "mode": "Online",
+      "venue_address": "Virtual (Unstop Platform)",
+      "city": "Online",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b2bbbac366da_",
+      "start_date": null,
+      "end_date": "2026-12-30T09:35:00+05:30",
+      "deadline": "2026-12-30T09:35:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
       "source_url": "https://unstop.com/hackathons/hackathons/the-codesolstice-netaji-subhas-university-of-technology-nsut-delhi-1866438",
       "title": "The CodeSolstice ",
       "organizer": "Netaji Subhas University of Technology (NSUT), Delhi",
@@ -19904,6 +19923,44 @@
     },
     {
       "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/dv-python-debugging-test-unit-5-set-a-visualization-best-practices-and-case-studies-abes-engineering-college-1875904",
+      "title": "DV Python Debugging Test - Unit 5 Set A (Visualization Best Practices and Case Studies)",
+      "organizer": "ABES Engineering College",
+      "mode": "Online",
+      "venue_address": "Virtual (Unstop Platform)",
+      "city": "Online",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b2bad16e12d8_",
+      "start_date": null,
+      "end_date": "2027-01-03T00:00:00+05:30",
+      "deadline": "2027-01-03T00:00:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/dv-python-debugging-test-unit-5-set-b-visualization-best-practices-and-case-studies-abes-engineering-college-1875971",
+      "title": "DV Python Debugging Test - Unit 5 Set B (Visualization Best Practices and Case Studies)",
+      "organizer": "ABES Engineering College",
+      "mode": "Online",
+      "venue_address": "Virtual (Unstop Platform)",
+      "city": "Online",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b2bac90e1b92_",
+      "start_date": null,
+      "end_date": "2027-01-03T00:00:00+05:30",
+      "deadline": "2027-01-03T00:00:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
       "source_url": "https://unstop.com/hackathons/hackathons/pulse-quest-elan-nvision-2027-iit-hyderabad-1845929",
       "title": "Pulse Quest",
       "organizer": "Indian Institute of Technology (IIT), Hyderabad",
@@ -20025,6 +20082,44 @@
       "venue_address": "Sri Eshwar College of Engineering (SECE), India",
       "city": "India",
       "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b1963b84a78a_whatsapp_image_2026-12-07_at_12_17_15_pm.jpeg",
+      "start_date": null,
+      "end_date": "2027-01-04T00:00:00+05:30",
+      "deadline": "2027-01-04T00:00:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/dv-python-debugging-test-unit-4-set-1-interactive-visualization-abes-engineering-college-1877348",
+      "title": "DV Python Debugging Test - Unit 4 Set 1 (Interactive Visualization) ",
+      "organizer": "ABES Engineering College",
+      "mode": "Online",
+      "venue_address": "Virtual (Unstop Platform)",
+      "city": "Online",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b2bac49bc4b7_",
+      "start_date": null,
+      "end_date": "2027-01-04T00:00:00+05:30",
+      "deadline": "2027-01-04T00:00:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/dv-python-debugging-test-unit-4-set-2-interactive-visualization-abes-engineering-college-1877356",
+      "title": "DV Python Debugging Test - Unit 4 Set 2 (Interactive Visualization) ",
+      "organizer": "ABES Engineering College",
+      "mode": "Online",
+      "venue_address": "Virtual (Unstop Platform)",
+      "city": "Online",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b2babbb2be14_",
       "start_date": null,
       "end_date": "2027-01-04T00:00:00+05:30",
       "deadline": "2027-01-04T00:00:00+05:30",
@@ -21481,6 +21576,82 @@
     },
     {
       "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/alice-bob-go-lnm-institute-of-information-technology-lnmiit-jaipur-1883946",
+      "title": "Alice, Bob, Go!",
+      "organizer": "LNM Institute of Information Technology (LNMIIT), Jaipur",
+      "mode": "Offline",
+      "venue_address": "LNM Institute of Information Technology (LNMIIT), Jaipur, India",
+      "city": "India",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b2bb769532fe_unnamed.png",
+      "start_date": null,
+      "end_date": "2027-01-21T00:00:00+05:30",
+      "deadline": "2027-01-21T00:00:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/lnmhacks-90-ctf-4o-lnm-institute-of-information-technology-lnmiit-jaipur-1883952",
+      "title": "LNMHacks 9.0: CTF 4.O",
+      "organizer": "LNM Institute of Information Technology (LNMIIT), Jaipur",
+      "mode": "Online",
+      "venue_address": "Virtual (Unstop Platform)",
+      "city": "Online",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b2bb6ee09609_unnamed.png",
+      "start_date": null,
+      "end_date": "2027-01-21T00:00:00+05:30",
+      "deadline": "2027-01-21T00:00:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/coding-cascade-lnm-institute-of-information-technology-lnmiit-jaipur-1883942",
+      "title": "Coding Cascade",
+      "organizer": "LNM Institute of Information Technology (LNMIIT), Jaipur",
+      "mode": "Offline",
+      "venue_address": "LNM Institute of Information Technology (LNMIIT), Jaipur, India",
+      "city": "India",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b2bae228d6c4_unnamed.png",
+      "start_date": null,
+      "end_date": "2027-01-21T00:00:00+05:30",
+      "deadline": "2027-01-21T00:00:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/lnmhacks-90-hackathon-lnm-institute-of-information-technology-lnmiit-jaipur-1883949",
+      "title": "LNMHacks 9.0: Hackathon",
+      "organizer": "LNM Institute of Information Technology (LNMIIT), Jaipur",
+      "mode": "Offline",
+      "venue_address": "LNM Institute of Information Technology (LNMIIT), Jaipur, India",
+      "city": "India",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b2bad75344da_unnamed.png",
+      "start_date": null,
+      "end_date": "2027-01-21T00:00:00+05:30",
+      "deadline": "2027-01-21T00:00:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
       "source_url": "https://unstop.com/hackathons/hackathons/opengrid-10-hackhire-1879273",
       "title": "OpenGrid 1.0",
       "organizer": "HackHire",
@@ -21830,6 +22001,25 @@
       "venue_address": "Vasantdada Patil Pratishthan's College of Engineering and Visual Arts, Mumbai, Maharashtra, India",
       "city": "India",
       "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6ad6254d588ee_q5.png",
+      "start_date": null,
+      "end_date": "2027-01-24T23:59:00+05:30",
+      "deadline": "2027-01-24T23:59:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/dataquest-2027-iit-kharagpur-1883713",
+      "title": "DataQuest 2027",
+      "organizer": "Indian Institute of Technology (IIT), Kharagpur",
+      "mode": "Online",
+      "venue_address": "Virtual (Unstop Platform)",
+      "city": "Online",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b2b8be4e1ec3_megalith_logo.png",
       "start_date": null,
       "end_date": "2027-01-24T23:59:00+05:30",
       "deadline": "2027-01-24T23:59:00+05:30",
@@ -23125,6 +23315,25 @@
       "start_date": null,
       "end_date": "2027-02-15T20:15:00+05:30",
       "deadline": "2027-02-15T20:15:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/crp-india-ai-fest-2027-ai-hackathon-internet-and-mobile-association-of-india-1814354",
+      "title": "India AI Fest 2027 | AI Hackathon",
+      "organizer": "Internet and Mobile Association of India",
+      "mode": "Online",
+      "venue_address": "Virtual (Unstop Platform)",
+      "city": "Online",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b1a3cd1380ce_iaf-hackathon-unstop-150x150.jpg",
+      "start_date": null,
+      "end_date": "2027-02-18T23:59:00+05:30",
+      "deadline": "2027-02-18T23:59:00+05:30",
       "prize_pool": "₹1,50,000",
       "tags": [
         "College Fest",
