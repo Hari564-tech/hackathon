@@ -1,6 +1,6 @@
 {
-  "last_synced_at": "2026-12-23T12:55:31.583314+00:00",
-  "total_count": 1264,
+  "last_synced_at": "2026-12-23T22:27:35.637303+00:00",
+  "total_count": 1271,
   "hackathons": [
     {
       "source": "Unstop",
@@ -19809,6 +19809,25 @@
     },
     {
       "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/neural-vault-the-black-box-ml-challenge-neural-nexus27-neural-nexus27-the-ai-bootcamp-dy-patil-ramrao-adik-in-1880095",
+      "title": "Neural Vault: The Black-Box ML Challenge | Neural Nexus'27",
+      "organizer": "D.Y. Patil Ramrao Adik Institute of Technology (RAIT), Navi Mumbai",
+      "mode": "Offline",
+      "venue_address": "D.Y. Patil Ramrao Adik Institute of Technology (RAIT), Navi Mumbai, India",
+      "city": "India",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b2c17408b9ab_vault.png",
+      "start_date": null,
+      "end_date": "2027-01-02T00:18:00+05:30",
+      "deadline": "2027-01-02T00:18:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
       "source_url": "https://unstop.com/hackathons/hackathons/codesummit-30-national-level-coding-competition-dy-patil-ramrao-adik-institute-of-technology-rait-navi-mumbai-1844897",
       "title": "Codesummit 3.0 – National Level Coding Competition",
       "organizer": "D.Y. Patil Ramrao Adik Institute of Technology (RAIT), Navi Mumbai",
@@ -19952,6 +19971,25 @@
       "start_date": null,
       "end_date": "2027-01-03T00:00:00+05:30",
       "deadline": "2027-01-03T00:00:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/unbound-10-24-hour-hackathon-vit-bhopal-university-vit-bhopal-1882095",
+      "title": "UNBound 1.0: 24-Hour Hackathon",
+      "organizer": "VIT Bhopal University (VIT), Bhopal",
+      "mode": "Offline",
+      "venue_address": "VIT Bhopal University (VIT), Bhopal, India",
+      "city": "India",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b2a83971e0d6_unbound-mark-unstop.png",
+      "start_date": null,
+      "end_date": "2027-01-03T15:00:00+05:30",
+      "deadline": "2027-01-03T15:00:00+05:30",
       "prize_pool": "₹1,50,000",
       "tags": [
         "College Fest",
@@ -20379,6 +20417,25 @@
     },
     {
       "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/invertix27-jeppiaar-engineering-college-jec-chennai-1883068",
+      "title": "INVERTIX'27",
+      "organizer": "Jeppiaar Engineering College (JEC), Chennai",
+      "mode": "Online",
+      "venue_address": "Virtual (Unstop Platform)",
+      "city": "Online",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b2bbe719d3ff_whatsapp_image_2026-12-15_at_09_25_35.jpeg",
+      "start_date": null,
+      "end_date": "2027-01-06T00:00:00+05:30",
+      "deadline": "2027-01-06T00:00:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
       "source_url": "https://unstop.com/hackathons/hackathons/shaastra-fedex-hackathon-2027-iit-madras-1866058",
       "title": "IITM FedEx SMART Center Hackathon",
       "organizer": "Indian Institute of Technology (IIT), Madras",
@@ -20617,6 +20674,25 @@
       "start_date": null,
       "end_date": "2027-01-07T18:00:00+05:30",
       "deadline": "2027-01-07T18:00:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/uec-buildfest-hackathon-2027-uec-buildfest-ujjain-engineering-college-uec-ujjain-1857225",
+      "title": "UEC BuildFest Hackathon 2027",
+      "organizer": "Ujjain Engineering College (UEC), Ujjain",
+      "mode": "Offline",
+      "venue_address": "Ujjain Engineering College (UEC), Ujjain, India",
+      "city": "India",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b2bfccbf20a2_whatsapp_image_2026-12-23_at_22_24_21.jpeg",
+      "start_date": null,
+      "end_date": "2027-01-07T22:13:00+05:30",
+      "deadline": "2027-01-07T22:13:00+05:30",
       "prize_pool": "₹1,50,000",
       "tags": [
         "College Fest",
@@ -21582,7 +21658,7 @@
       "mode": "Offline",
       "venue_address": "LNM Institute of Information Technology (LNMIIT), Jaipur, India",
       "city": "India",
-      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b2bb769532fe_unnamed.png",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b2be5c3f3658_unnamed.png",
       "start_date": null,
       "end_date": "2027-01-21T00:00:00+05:30",
       "deadline": "2027-01-21T00:00:00+05:30",
@@ -21601,7 +21677,7 @@
       "mode": "Online",
       "venue_address": "Virtual (Unstop Platform)",
       "city": "Online",
-      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b2bb6ee09609_unnamed.png",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b2be57e3addc_unnamed.png",
       "start_date": null,
       "end_date": "2027-01-21T00:00:00+05:30",
       "deadline": "2027-01-21T00:00:00+05:30",
@@ -21620,7 +21696,7 @@
       "mode": "Offline",
       "venue_address": "LNM Institute of Information Technology (LNMIIT), Jaipur, India",
       "city": "India",
-      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b2bae228d6c4_unnamed.png",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b2be5dfbf6fd_unnamed.png",
       "start_date": null,
       "end_date": "2027-01-21T00:00:00+05:30",
       "deadline": "2027-01-21T00:00:00+05:30",
@@ -21639,7 +21715,45 @@
       "mode": "Offline",
       "venue_address": "LNM Institute of Information Technology (LNMIIT), Jaipur, India",
       "city": "India",
-      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b2bad75344da_unnamed.png",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b2be5aa5ba13_unnamed.png",
+      "start_date": null,
+      "end_date": "2027-01-21T00:00:00+05:30",
+      "deadline": "2027-01-21T00:00:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/quantai-hackathon-lnm-institute-of-information-technology-lnmiit-jaipur-1884813",
+      "title": "QuantAI Hackathon ",
+      "organizer": "LNM Institute of Information Technology (LNMIIT), Jaipur",
+      "mode": "Offline",
+      "venue_address": "LNM Institute of Information Technology (LNMIIT), Jaipur, India",
+      "city": "India",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b2be4305636c_unnamed.png",
+      "start_date": null,
+      "end_date": "2027-01-21T00:00:00+05:30",
+      "deadline": "2027-01-21T00:00:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/product-management-hackathon-lnm-institute-of-information-technology-lnmiit-jaipur-1884677",
+      "title": " Product Management Hackathon ",
+      "organizer": "LNM Institute of Information Technology (LNMIIT), Jaipur",
+      "mode": "Offline",
+      "venue_address": "LNM Institute of Information Technology (LNMIIT), Jaipur, India",
+      "city": "India",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b2be48dde7fa_unnamed.png",
       "start_date": null,
       "end_date": "2027-01-21T00:00:00+05:30",
       "deadline": "2027-01-21T00:00:00+05:30",
@@ -23315,6 +23429,25 @@
       "start_date": null,
       "end_date": "2027-02-15T20:15:00+05:30",
       "deadline": "2027-02-15T20:15:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/zeckathon-mega-hackathon-2027-win-to-get-hired-rs30-lakhs-worth-of-stipends-zetheta-algorithms-pvt-ltd-1877958",
+      "title": "ZECKATHON | Mega-Hackathon 2027 – Win to Get Hired | ₹30 Lakhs Worth of Stipends",
+      "organizer": "Zetheta Algorithms Pvt. Ltd",
+      "mode": "Online",
+      "venue_address": "Virtual (Unstop Platform)",
+      "city": "Online",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b28d70bc4036_company_logo.jpeg",
+      "start_date": null,
+      "end_date": "2027-02-17T23:59:00+05:30",
+      "deadline": "2027-02-17T23:59:00+05:30",
       "prize_pool": "₹1,50,000",
       "tags": [
         "College Fest",
