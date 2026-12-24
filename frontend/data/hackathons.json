@@ -1,6 +1,6 @@
 {
-  "last_synced_at": "2026-12-24T12:59:47.952344+00:00",
-  "total_count": 1277,
+  "last_synced_at": "2026-12-24T22:22:40.395101+00:00",
+  "total_count": 1288,
   "hackathons": [
     {
       "source": "Unstop",
@@ -20607,6 +20607,25 @@
     },
     {
       "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/chem-hack-27-hactivate-2027-rajalakshmi-engineering-college-rec-chennai-1888478",
+      "title": "CHEM-HACK ’27",
+      "organizer": "Rajalakshmi Engineering College (REC), Chennai",
+      "mode": "Offline",
+      "venue_address": "Rajalakshmi Engineering College (REC), Chennai, India",
+      "city": "India",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b2d592ecf68c_",
+      "start_date": null,
+      "end_date": "2027-01-07T00:00:00+05:30",
+      "deadline": "2027-01-07T00:00:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
       "source_url": "https://unstop.com/hackathons/hackathons/hackmor-2027-manav-rachna-university-faridabad-1851375",
       "title": "HACKMoR 2027",
       "organizer": "Manav Rachna University (MRU), Faridabad",
@@ -21006,6 +21025,44 @@
     },
     {
       "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/ctf-capture-the-flag-alkemy-bharati-vidyapeeth-deemed-university-department-of-engineering-and-technology-nav-1888814",
+      "title": "CTF – Capture The Flag",
+      "organizer": "Bharati Vidyapeeth Deemed University Department of Engineering and Technology, Navi Mumbai",
+      "mode": "Online",
+      "venue_address": "Virtual (Unstop Platform)",
+      "city": "Online",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b2d62d2463b9_whatsapp_image_2026-12-22_at_8_15_19_pm.jpeg",
+      "start_date": null,
+      "end_date": "2027-01-10T00:00:00+05:30",
+      "deadline": "2027-01-10T00:00:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/cinesynth-ai-wizarding-film-challenge-alkemy-bharati-vidyapeeth-deemed-university-department-of-engineering-a-1888850",
+      "title": "CineSynth (🎬 AI Wizarding Film Challenge)",
+      "organizer": "Bharati Vidyapeeth Deemed University Department of Engineering and Technology, Navi Mumbai",
+      "mode": "Offline",
+      "venue_address": "Bharati Vidyapeeth Deemed University Department of Engineering and Technology, Navi Mumbai, India",
+      "city": "India",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b2d679a61b33_whatsapp_image_2026-12-22_at_8_15_19_pm.jpeg",
+      "start_date": null,
+      "end_date": "2027-01-10T00:00:00+05:30",
+      "deadline": "2027-01-10T00:00:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
       "source_url": "https://unstop.com/hackathons/hackathons/innovators-hub-hackathon-2k27-code-crate-1868991",
       "title": "Innovators Hub Hackathon 2K27",
       "organizer": "Code Crate",
@@ -21335,7 +21392,7 @@
       "mode": "Online",
       "venue_address": "Virtual (Unstop Platform)",
       "city": "Online",
-      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b2d0f622a995_organisation_image-ylxOmXYUaI13666939615soE8jmlKb.png",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b2d6cc115c8d_organisation_image-ylxOmXYUaI13666939615soE8jmlKb.png",
       "start_date": null,
       "end_date": "2027-01-15T00:00:00+05:30",
       "deadline": "2027-01-15T00:00:00+05:30",
@@ -21614,6 +21671,25 @@
     },
     {
       "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/hack4insights-2026-27-24-hour-data-analytics-hackathon-itm-dataminds-club-itm-skills-university-1879955",
+      "title": "Hack4Insights 2026–27: 24-Hour Data Analytics Hackathon | ITM DataMinds Club",
+      "organizer": "ITM Skills University",
+      "mode": "Offline",
+      "venue_address": "ITM Skills University, India",
+      "city": "India",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b296bdec85d6_organisation_image-Yk8rBMNMwm255611278eO60erDrv7.png",
+      "start_date": null,
+      "end_date": "2027-01-20T00:00:00+05:30",
+      "deadline": "2027-01-20T00:00:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
       "source_url": "https://unstop.com/hackathons/hackathons/hack-2027-saveetha-university-1823379",
       "title": "Hack 2027",
       "organizer": "Saveetha University",
@@ -21624,6 +21700,25 @@
       "start_date": null,
       "end_date": "2027-01-20T00:35:29+05:30",
       "deadline": "2027-01-20T00:35:29+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/hack-a-thon-70-iim-sambalpur-1888216",
+      "title": "HACK-A-THON 7.0",
+      "organizer": "Indian Institute of Management (IIM), Sambalpur",
+      "mode": "Online",
+      "venue_address": "Virtual (Unstop Platform)",
+      "city": "Online",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b2d2e86b4ae1_iec_logo.jpeg",
+      "start_date": null,
+      "end_date": "2027-01-20T11:59:00+05:30",
+      "deadline": "2027-01-20T11:59:00+05:30",
       "prize_pool": "₹1,50,000",
       "tags": [
         "College Fest",
@@ -22374,6 +22469,25 @@
     },
     {
       "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/vibex-20-gdg-on-campus-paavai-engineering-college-paavai-engineering-college-pec-namakkal-1887398",
+      "title": "VibeX 2.0 – Vibe Coding Hackathon| Google Developers Group On Campus",
+      "organizer": "Paavai Engineering College (PEC), Namakkal",
+      "mode": "Offline",
+      "venue_address": "Paavai Engineering College (PEC), Namakkal, India",
+      "city": "India",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b2cf1b5b4631_whatsapp_image_2026-12-18_at_10_38_46_pm.jpeg",
+      "start_date": null,
+      "end_date": "2027-01-29T16:30:00+05:30",
+      "deadline": "2027-01-29T16:30:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
       "source_url": "https://unstop.com/hackathons/hackathons/tech-expo-2027-parul-university-pu-vadodara-1771511",
       "title": "Tech Expo 2027",
       "organizer": "Parul University (PU), Vadodara",
@@ -22441,6 +22555,25 @@
       "start_date": null,
       "end_date": "2027-01-30T10:00:00+05:30",
       "deadline": "2027-01-30T10:00:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/codeorcope-hackathon-justcode-1887116",
+      "title": "CodeOrCope Hackathon",
+      "organizer": "JustCode",
+      "mode": "Online",
+      "venue_address": "Virtual (Unstop Platform)",
+      "city": "Online",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b187c6d162ab_justcode_unstop_logo_724x724.png",
+      "start_date": null,
+      "end_date": "2027-01-30T10:00:05+05:30",
+      "deadline": "2027-01-30T10:00:05+05:30",
       "prize_pool": "₹1,50,000",
       "tags": [
         "College Fest",
@@ -22685,6 +22818,44 @@
       "venue_address": "Indian Institute of Technology Roorkee, India",
       "city": "India",
       "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b218aecb42be_6968db2e0f41b_iitr_new_logo_color.webp",
+      "start_date": null,
+      "end_date": "2027-01-31T13:00:00+05:30",
+      "deadline": "2027-01-31T13:00:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/0xti-20-hactivate-2027-rajalakshmi-engineering-college-rec-chennai-1888373",
+      "title": "0xTi 2.0 ",
+      "organizer": "Rajalakshmi Engineering College (REC), Chennai",
+      "mode": "Online",
+      "venue_address": "Virtual (Unstop Platform)",
+      "city": "Online",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b2d3c6602a11_0xti_mobile_banner_700_x_400_px.png",
+      "start_date": null,
+      "end_date": "2027-01-31T13:00:00+05:30",
+      "deadline": "2027-01-31T13:00:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/ti-forge-20-hactivate-2027-rajalakshmi-engineering-college-rec-chennai-1885153",
+      "title": "Ti Forge 2.0",
+      "organizer": "Rajalakshmi Engineering College (REC), Chennai",
+      "mode": "Offline",
+      "venue_address": "Rajalakshmi Engineering College (REC), Chennai, India",
+      "city": "India",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b2d2c00d3c9d_hactivate_above_earth_s_blue_horizon_1.png",
       "start_date": null,
       "end_date": "2027-01-31T13:00:00+05:30",
       "deadline": "2027-01-31T13:00:00+05:30",
@@ -23533,6 +23704,25 @@
     },
     {
       "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/bit-by-bit-enyugma-27-iiit-bhagalpur-enyugma-27-indian-institute-of-information-technology-iiit-bhagalpur-1884563",
+      "title": "Bit By Bit | Enyugma '27-IIIT Bhagalpur",
+      "organizer": "Indian Institute of Information Technology (IIIT), Bhagalpur",
+      "mode": "Offline",
+      "venue_address": "Indian Institute of Information Technology (IIIT), Bhagalpur, India",
+      "city": "India",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b2d5286d67b2_Indian_Institute_of_Information_Technology,_Bhagalpur_logo.png",
+      "start_date": null,
+      "end_date": "2027-02-19T22:00:00+05:30",
+      "deadline": "2027-02-19T22:00:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
       "source_url": "https://unstop.com/hackathons/hackathons/osint-sprint-enyugma-27-iiit-bhagalpur-enyugma-27-indian-institute-of-information-technology-iiit-bhagalpur-1874967",
       "title": "OSINT Sprint | Enyugma '27-IIIT Bhagalpur",
       "organizer": "Indian Institute of Information Technology (IIIT), Bhagalpur",
@@ -24037,6 +24227,25 @@
       "start_date": null,
       "end_date": "2027-03-05T14:00:00+05:30",
       "deadline": "2027-03-05T14:00:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/technocrats-innovation-challenge-2k27-technocrats-institute-of-technology-science-1851454",
+      "title": "Technocrats Innovation Challenge 2k27",
+      "organizer": "Technocrats Institute Of Technology & Science",
+      "mode": "Offline",
+      "venue_address": "Technocrats Institute Of Technology & Science, India",
+      "city": "India",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b2a27ba38b43_tic_logo.jpg",
+      "start_date": null,
+      "end_date": "2027-03-05T16:30:00+05:30",
+      "deadline": "2027-03-05T16:30:00+05:30",
       "prize_pool": "₹1,50,000",
       "tags": [
         "College Fest",
