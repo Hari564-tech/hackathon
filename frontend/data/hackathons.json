@@ -1,6 +1,6 @@
 {
-  "last_synced_at": "2026-12-24T04:19:42.969485+00:00",
-  "total_count": 1272,
+  "last_synced_at": "2026-12-24T12:59:47.952344+00:00",
+  "total_count": 1277,
   "hackathons": [
     {
       "source": "Unstop",
@@ -20322,25 +20322,6 @@
     },
     {
       "source": "Unstop",
-      "source_url": "https://unstop.com/hackathons/hackathons/agentic-ai-hackathon-ignisia27-mit-wpu-international-tech-fest-ignisia-international-tech-fest-mit-world-peac-1882169",
-      "title": "Agentic AI Hackathon | Ignisia27: MIT-WPU International Tech Fest",
-      "organizer": "MIT World Peace University, Pune, Maharashtra",
-      "mode": "Offline",
-      "venue_address": "MIT World Peace University, Pune, Maharashtra, India",
-      "city": "India",
-      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b2a920f765ea_ignisia_logo.png",
-      "start_date": null,
-      "end_date": "2027-01-05T00:00:00+05:30",
-      "deadline": "2027-01-05T00:00:00+05:30",
-      "prize_pool": "₹1,50,000",
-      "tags": [
-        "College Fest",
-        "Coding",
-        "Engineering"
-      ]
-    },
-    {
-      "source": "Unstop",
       "source_url": "https://unstop.com/hackathons/hackathons/ctf-capture-the-flag-iit-madras-1782683",
       "title": "CTF - Capture The Flag",
       "organizer": "Indian Institute of Technology (IIT), Madras",
@@ -20930,6 +20911,25 @@
     },
     {
       "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/crp-sozo-honda-digital-innovation-india-private-ltd-1883353",
+      "title": "SOZO ",
+      "organizer": "Honda Digital Innovation India Private Ltd",
+      "mode": "Online",
+      "venue_address": "Virtual (Unstop Platform)",
+      "city": "Online",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b2ce6c95b182_updated_competition_logo_honda_sozo.jpg",
+      "start_date": null,
+      "end_date": "2027-01-09T23:59:00+05:30",
+      "deadline": "2027-01-09T23:59:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
       "source_url": "https://unstop.com/hackathons/hackathons/innov-ai-thon-elan-nvision-2027-iit-hyderabad-1861730",
       "title": "Innov-AI-thon",
       "organizer": "Indian Institute of Technology (IIT), Hyderabad",
@@ -21317,6 +21317,25 @@
       "venue_address": "CGC University Mohali, India",
       "city": "India",
       "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b162db2eb50b_cgc_university_logo_1.png",
+      "start_date": null,
+      "end_date": "2027-01-15T00:00:00+05:30",
+      "deadline": "2027-01-15T00:00:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/blinkpals-ai-hackathon-blinkpals-1886554",
+      "title": "Blinkpals AI Hackathon",
+      "organizer": "Blinkpals",
+      "mode": "Online",
+      "venue_address": "Virtual (Unstop Platform)",
+      "city": "Online",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b2d0f622a995_organisation_image-ylxOmXYUaI13666939615soE8jmlKb.png",
       "start_date": null,
       "end_date": "2027-01-15T00:00:00+05:30",
       "deadline": "2027-01-15T00:00:00+05:30",
@@ -22156,6 +22175,25 @@
       "start_date": null,
       "end_date": "2027-01-24T23:59:00+05:30",
       "deadline": "2027-01-24T23:59:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/beyond-tomorrow-summit-chapter-2-datanovathon-1874525",
+      "title": "Beyond Tomorrow Summit Chapter 2",
+      "organizer": "DataNovathon",
+      "mode": "Online",
+      "venue_address": "Virtual (Unstop Platform)",
+      "city": "Online",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b2cab6a5786a_screenshot_2026-12-22_at_9_51_19_am.png",
+      "start_date": null,
+      "end_date": "2027-01-25T10:53:00+05:30",
+      "deadline": "2027-01-25T10:53:00+05:30",
       "prize_pool": "₹1,50,000",
       "tags": [
         "College Fest",
@@ -23704,6 +23742,25 @@
     },
     {
       "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/matrucare-ai-36-hour-national-level-online-hackathon-2027-matrucare-ai-1886805",
+      "title": "CUREX 2k27:  36-Hour National-Level Online Hackathon 2027",
+      "organizer": "MatruCare AI",
+      "mode": "Online",
+      "venue_address": "Virtual (Unstop Platform)",
+      "city": "Online",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b2d03e92da48_logo_1.png",
+      "start_date": null,
+      "end_date": "2027-02-25T00:00:00+05:30",
+      "deadline": "2027-02-25T00:00:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
       "source_url": "https://unstop.com/hackathons/hackathons/hackrift-hoollow-1865420",
       "title": "HackRift",
       "organizer": "Hoollow",
@@ -23761,6 +23818,25 @@
     },
     {
       "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/algo15-24-hour-sdg-challenge-software-edition-kpr-institute-of-engineering-and-technology-kpriet-coimbatore-1882198",
+      "title": "Algo15 – 24-Hour SDG Challenge (Software Edition)",
+      "organizer": "KPR Institute of Engineering and Technology (KPRIET), Coimbatore",
+      "mode": "Offline",
+      "venue_address": "KPR Institute of Engineering and Technology (KPRIET), Coimbatore, India",
+      "city": "India",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b2a98a1585db_apple-touch-icon.png",
+      "start_date": null,
+      "end_date": "2027-02-26T10:00:00+05:30",
+      "deadline": "2027-02-26T10:00:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
       "source_url": "https://unstop.com/hackathons/hackathons/mlcodefest-hackathon-prometeo-70-indian-institute-of-technology-iit-jodhpur-1852166",
       "title": "MLCodefest Hackathon",
       "organizer": "Indian Institute of Technology (IIT), Jodhpur",
@@ -23790,6 +23866,25 @@
       "start_date": null,
       "end_date": "2027-02-27T11:59:00+05:30",
       "deadline": "2027-02-27T11:59:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/agentic-ai-hackathon-ignisia27-mit-wpu-international-tech-fest-ignisia-international-tech-fest-mit-world-peac-1882169",
+      "title": "Agentic AI Hackathon | Ignisia '27 : MIT-WPU International Tech Fest",
+      "organizer": "MIT World Peace University, Pune, Maharashtra",
+      "mode": "Offline",
+      "venue_address": "MIT World Peace University, Pune, Maharashtra, India",
+      "city": "India",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b2cc7e3c8fcf_glossy_mint_molecular_network_logo.png",
+      "start_date": null,
+      "end_date": "2027-02-27T12:00:00+05:30",
+      "deadline": "2027-02-27T12:00:00+05:30",
       "prize_pool": "₹1,50,000",
       "tags": [
         "College Fest",
