@@ -1,6 +1,6 @@
 {
-  "last_synced_at": "2026-12-23T22:27:35.637303+00:00",
-  "total_count": 1271,
+  "last_synced_at": "2026-12-24T04:19:42.969485+00:00",
+  "total_count": 1272,
   "hackathons": [
     {
       "source": "Unstop",
@@ -20310,6 +20310,25 @@
       "venue_address": "Bharati Vidyapeeth Deemed University Department of Engineering and Technology, Navi Mumbai, India",
       "city": "India",
       "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b2a92833864f_whatsapp_image_2026-12-22_at_8_15_19_pm.jpeg",
+      "start_date": null,
+      "end_date": "2027-01-05T00:00:00+05:30",
+      "deadline": "2027-01-05T00:00:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/agentic-ai-hackathon-ignisia27-mit-wpu-international-tech-fest-ignisia-international-tech-fest-mit-world-peac-1882169",
+      "title": "Agentic AI Hackathon | Ignisia27: MIT-WPU International Tech Fest",
+      "organizer": "MIT World Peace University, Pune, Maharashtra",
+      "mode": "Offline",
+      "venue_address": "MIT World Peace University, Pune, Maharashtra, India",
+      "city": "India",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b2a920f765ea_ignisia_logo.png",
       "start_date": null,
       "end_date": "2027-01-05T00:00:00+05:30",
       "deadline": "2027-01-05T00:00:00+05:30",
