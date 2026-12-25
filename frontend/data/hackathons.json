@@ -1,6 +1,6 @@
 {
-  "last_synced_at": "2026-12-25T12:53:06.884660+00:00",
-  "total_count": 1288,
+  "last_synced_at": "2026-12-25T22:20:31.121428+00:00",
+  "total_count": 1292,
   "hackathons": [
     {
       "source": "Unstop",
@@ -19752,6 +19752,25 @@
     },
     {
       "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/wellness-vault-national-health-tech-hackathon-rs15-lakh-prize-pool-18-month-incubation-opportunity-vnit-ventu-1889657",
+      "title": "Wellness Vault – National Health-Tech Hackathon | ₹1.5 Lakh Prize Pool + 18-Month Incubation Opportunity",
+      "organizer": "VNIT Ventures Vault Foundation (V3F)",
+      "mode": "Offline",
+      "venue_address": "VNIT Ventures Vault Foundation (V3F), India",
+      "city": "India",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b2e2d920e73d_organisation_image-QLL7JyqojN1571573463NIeSNPXbjU.png",
+      "start_date": null,
+      "end_date": "2027-01-01T00:00:00+05:30",
+      "deadline": "2027-01-01T00:00:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
       "source_url": "https://unstop.com/hackathons/hackathons/inner-circle-hack-26-jaypee-institute-of-information-technology-jiit-noida-1871073",
       "title": "Inner Circle Hack '26 ",
       "organizer": "Jaypee Institute of Information Technology (JIIT), Noida",
@@ -21082,6 +21101,25 @@
     },
     {
       "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/bithunt-50-indian-institute-of-technology-iit-dharwad-1888781",
+      "title": "BitHunt 5.0",
+      "organizer": "Indian Institute of Technology (IIT), Dharwad",
+      "mode": "Online",
+      "venue_address": "Virtual (Unstop Platform)",
+      "city": "Online",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b2d60d62b152_uploadedmanual-693aef3ff336b_bithunt_logo.webp",
+      "start_date": null,
+      "end_date": "2027-01-10T07:30:00+05:30",
+      "deadline": "2027-01-10T07:30:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
       "source_url": "https://unstop.com/hackathons/hackathons/skyvex26-technocrats-institute-of-technology-1839159",
       "title": "SKYVEX'26",
       "organizer": "Technocrats Institute of Technology",
@@ -21545,6 +21583,25 @@
       "venue_address": "Indian Institute of Technology (IIT), Bhubaneswar, India",
       "city": "India",
       "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6af9f2e5503f1_iitb_bhubaneswar_logo.png",
+      "start_date": null,
+      "end_date": "2027-01-17T23:59:00+05:30",
+      "deadline": "2027-01-17T23:59:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/codestorm-x-ai-cybersecurity-open-innovation-hackathon-rankup-1889876",
+      "title": "CodeStorm X – AI Cybersecurity Open Innovation Hackathon",
+      "organizer": "RANKUP",
+      "mode": "Online",
+      "venue_address": "Virtual (Unstop Platform)",
+      "city": "Online",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b2e3d8641f23_1000595369.png",
       "start_date": null,
       "end_date": "2027-01-17T23:59:00+05:30",
       "deadline": "2027-01-17T23:59:00+05:30",
@@ -24151,6 +24208,25 @@
       "start_date": null,
       "end_date": "2027-02-28T12:00:00+05:30",
       "deadline": "2027-02-28T12:00:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/ssojet-hackathon-india-2027-build-a-b2b-saas-app-ssojet-1889873",
+      "title": "SSOJet Hackathon India 2027: Build a B2B SaaS App",
+      "organizer": "SSOJET",
+      "mode": "Online",
+      "venue_address": "Virtual (Unstop Platform)",
+      "city": "Online",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b2e3b5cb9d85_ssojet-logo-unstop.png",
+      "start_date": null,
+      "end_date": "2027-02-28T23:59:00+05:30",
+      "deadline": "2027-02-28T23:59:00+05:30",
       "prize_pool": "₹1,50,000",
       "tags": [
         "College Fest",
