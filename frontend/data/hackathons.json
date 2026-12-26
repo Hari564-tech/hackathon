@@ -1,6 +1,6 @@
 {
-  "last_synced_at": "2026-12-26T03:58:30.975029+00:00",
-  "total_count": 1292,
+  "last_synced_at": "2026-12-26T12:11:20.491353+00:00",
+  "total_count": 1294,
   "hackathons": [
     {
       "source": "Unstop",
@@ -21734,7 +21734,7 @@
       "mode": "Offline",
       "venue_address": "ITM Skills University, India",
       "city": "India",
-      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b296bdec85d6_organisation_image-Yk8rBMNMwm255611278eO60erDrv7.png",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b2f43f452069_organisation_image-Yk8rBMNMwm255611278eO60erDrv7.png",
       "start_date": null,
       "end_date": "2027-01-20T00:00:00+05:30",
       "deadline": "2027-01-20T00:00:00+05:30",
@@ -23248,6 +23248,25 @@
     },
     {
       "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/craft-n-code-gujarat-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology-iii-1889920",
+      "title": "Craft N Code Gujarat",
+      "organizer": "International Institute of Information Technology (IIIT), Bhubaneswar",
+      "mode": "Online",
+      "venue_address": "Virtual (Unstop Platform)",
+      "city": "Online",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6a7c962bc8992_20260729_010736.png",
+      "start_date": null,
+      "end_date": "2027-02-06T16:00:05+05:30",
+      "deadline": "2027-02-06T16:00:05+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
       "source_url": "https://unstop.com/hackathons/hackathons/craft-n-code-punjab-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology-iiit-1831394",
       "title": "Craft N Code (Punjab)",
       "organizer": "International Institute of Information Technology (IIIT), Bhubaneswar",
@@ -24224,6 +24243,25 @@
       "venue_address": "Virtual (Unstop Platform)",
       "city": "Online",
       "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b2e3b5cb9d85_ssojet-logo-unstop.png",
+      "start_date": null,
+      "end_date": "2027-02-28T23:59:00+05:30",
+      "deadline": "2027-02-28T23:59:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/bengaluru-hacks-2027-dotrepo-corp-1891199",
+      "title": "Bengaluru Hacks 2027",
+      "organizer": "DotRepo Corp.",
+      "mode": "Online",
+      "venue_address": "Virtual (Unstop Platform)",
+      "city": "Online",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b2ea3110d706_bengaluru_hacks_2027_bold_editorial_logo-2.png",
       "start_date": null,
       "end_date": "2027-02-28T23:59:00+05:30",
       "deadline": "2027-02-28T23:59:00+05:30",
