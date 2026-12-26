@@ -1,6 +1,6 @@
 {
-  "last_synced_at": "2026-12-26T12:11:20.491353+00:00",
-  "total_count": 1294,
+  "last_synced_at": "2026-12-26T21:15:00.839155+00:00",
+  "total_count": 1304,
   "hackathons": [
     {
       "source": "Unstop",
@@ -19163,6 +19163,25 @@
     },
     {
       "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/my-2027-make-it-happen-night-madhav-institute-of-technology-and-science-1892667",
+      "title": "My 2027: Make It Happen Night",
+      "organizer": "Madhav Institute of Technology and Science",
+      "mode": "Online",
+      "venue_address": "Virtual (Unstop Platform)",
+      "city": "Online",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b2fbb0783ffb_organisation_image-AjuPWnxkYB2146814699xLzyfDhs0g.png",
+      "start_date": null,
+      "end_date": "2026-12-27T15:07:52+05:30",
+      "deadline": "2026-12-27T15:07:52+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
       "source_url": "https://unstop.com/hackathons/hackathons/ai-agent-hackathon-2026-cosmicraft-labs-1852831",
       "title": "AI AGENT HACKATHON 2026",
       "organizer": "Cosmicraft Labs",
@@ -19762,6 +19781,25 @@
       "start_date": null,
       "end_date": "2027-01-01T00:00:00+05:30",
       "deadline": "2027-01-01T00:00:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/hack-the-new-year-2027-lgtm-1887611",
+      "title": "Hack The New Year 2027",
+      "organizer": "LGTM",
+      "mode": "Online",
+      "venue_address": "Virtual (Unstop Platform)",
+      "city": "Online",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b2cfce7f3ed6_hack_the_new_year_2027_instagram_post.png",
+      "start_date": null,
+      "end_date": "2027-01-01T13:00:00+05:30",
+      "deadline": "2027-01-01T13:00:00+05:30",
       "prize_pool": "₹1,50,000",
       "tags": [
         "College Fest",
@@ -21082,6 +21120,25 @@
     },
     {
       "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/firstcheqs-build-with-ai-challenge-entrepreneurship-cel-e-cell-iit-bombay-1892683",
+      "title": "FirstCheq's Build with AI challenge || Entrepreneurship Cel,",
+      "organizer": "E-Cell, IIT Bombay",
+      "mode": "Offline",
+      "venue_address": "E-Cell, IIT Bombay, India",
+      "city": "India",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b2f9daab0e5a_organisation_image-nIbtjq87z01670799074P392eNWTMy.png",
+      "start_date": null,
+      "end_date": "2027-01-10T00:00:00+05:30",
+      "deadline": "2027-01-10T00:00:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
       "source_url": "https://unstop.com/hackathons/hackathons/innovators-hub-hackathon-2k27-code-crate-1868991",
       "title": "Innovators Hub Hackathon 2K27",
       "organizer": "Code Crate",
@@ -21127,6 +21184,25 @@
       "venue_address": "Technocrats Institute of Technology, India",
       "city": "India",
       "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b0ef4f15c173_council.png",
+      "start_date": null,
+      "end_date": "2027-01-10T12:00:00+05:30",
+      "deadline": "2027-01-10T12:00:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/flat-hack-605-ceptra-labs-1892403",
+      "title": "Flat Hack 605",
+      "organizer": "Ceptra Labs",
+      "mode": "Offline",
+      "venue_address": "Ceptra Labs, India",
+      "city": "India",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b2f713760699_flathack-logo.png",
       "start_date": null,
       "end_date": "2027-01-10T12:00:00+05:30",
       "deadline": "2027-01-10T12:00:00+05:30",
@@ -21519,6 +21595,25 @@
     },
     {
       "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/questcon-ctf-27-owasp-student-chapter-pccoe-1879484",
+      "title": "QUESTCON CTF 27",
+      "organizer": "OWASP Student Chapter PCCoE",
+      "mode": "Offline",
+      "venue_address": "OWASP Student Chapter PCCoE, India",
+      "city": "India",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b294675d27bc_neon_cyberpunk_questcon_logo.png",
+      "start_date": null,
+      "end_date": "2027-01-16T00:00:00+05:30",
+      "deadline": "2027-01-16T00:00:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
       "source_url": "https://unstop.com/hackathons/hackathons/codebuild-20-cobuild-1772164",
       "title": "CodeBuild 2.0",
       "organizer": "Cobuild",
@@ -21548,6 +21643,25 @@
       "start_date": null,
       "end_date": "2027-01-16T19:30:00+05:30",
       "deadline": "2027-01-16T19:30:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/byteblitz-instronova-2k27-instronova-2k27-jadavpur-university-kolkata-1881640",
+      "title": "BYTEBLITZ – INSTRONOVA 2K27",
+      "organizer": "Jadavpur University (JU), Kolkata",
+      "mode": "Offline",
+      "venue_address": "Jadavpur University (JU), Kolkata, India",
+      "city": "India",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b30047eaaad9_Jadavpur_university_logo.png",
+      "start_date": null,
+      "end_date": "2027-01-16T23:59:00+05:30",
+      "deadline": "2027-01-16T23:59:00+05:30",
       "prize_pool": "₹1,50,000",
       "tags": [
         "College Fest",
@@ -22412,6 +22526,25 @@
     },
     {
       "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/capture-the-flag-spacecon-2027-netaji-subhas-university-of-technology-nsut-delhi-1892665",
+      "title": "Capture The Flag",
+      "organizer": "Netaji Subhas University of Technology (NSUT), Delhi",
+      "mode": "Offline",
+      "venue_address": "Netaji Subhas University of Technology (NSUT), Delhi, India",
+      "city": "India",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b2f949d8f427_insta.png",
+      "start_date": null,
+      "end_date": "2027-01-27T00:00:00+05:30",
+      "deadline": "2027-01-27T00:00:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
       "source_url": "https://unstop.com/hackathons/hackathons/xyron-flagfall-2027-xyronone-1881178",
       "title": "XYRON FLAGFALL 2027",
       "organizer": "Xyron.one",
@@ -22555,6 +22688,44 @@
       "start_date": null,
       "end_date": "2027-01-29T17:00:21+05:30",
       "deadline": "2027-01-29T17:00:21+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/hackwarts-the-24-hour-hackathon-inderprastha-engineering-college-ghaziabad-1882531",
+      "title": "HACKWARTS: THE 24-HOUR HACKATHON",
+      "organizer": "Inderprastha Engineering College, Ghaziabad",
+      "mode": "Offline",
+      "venue_address": "Inderprastha Engineering College, Ghaziabad, India",
+      "city": "India",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b2b6db388dee_whatsapp_image_2026-12-23_at_12_13_28_pm.jpeg",
+      "start_date": null,
+      "end_date": "2027-01-30T00:00:00+05:30",
+      "deadline": "2027-01-30T00:00:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/codequest-anil-neerukonda-institute-of-technology-and-sciences-1892385",
+      "title": "CodeQuest",
+      "organizer": "Anil Neerukonda Institute of Technology and Sciences",
+      "mode": "Online",
+      "venue_address": "Virtual (Unstop Platform)",
+      "city": "Online",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b2f72e3265b7_code_quest_logo_1025x1024.jpg",
+      "start_date": null,
+      "end_date": "2027-01-30T00:00:00+05:30",
+      "deadline": "2027-01-30T00:00:00+05:30",
       "prize_pool": "₹1,50,000",
       "tags": [
         "College Fest",
@@ -23087,6 +23258,25 @@
       "start_date": null,
       "end_date": "2027-02-05T00:00:00+05:30",
       "deadline": "2027-02-05T00:00:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/zenithon-20-zenith-of-hacks-burst-of-ideas-panimalar-engineering-college-pec-chennai-1891302",
+      "title": "Zenithon 2.0 – Zenith of Hacks Burst of Ideas",
+      "organizer": "Panimalar Engineering College (PEC), Chennai",
+      "mode": "Offline",
+      "venue_address": "Panimalar Engineering College (PEC), Chennai, India",
+      "city": "India",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b2fd823473a8_zenithon_2_0_logo_compresed.png",
+      "start_date": null,
+      "end_date": "2027-02-05T12:00:00+05:30",
+      "deadline": "2027-02-05T12:00:00+05:30",
       "prize_pool": "₹1,50,000",
       "tags": [
         "College Fest",
