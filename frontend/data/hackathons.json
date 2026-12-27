@@ -1,6 +1,6 @@
 {
-  "last_synced_at": "2026-12-27T12:25:46.430654+00:00",
-  "total_count": 1314,
+  "last_synced_at": "2026-12-27T21:44:14.909919+00:00",
+  "total_count": 1316,
   "hackathons": [
     {
       "source": "Unstop",
@@ -21937,6 +21937,25 @@
     },
     {
       "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/execute-hackathon-dtu-new-delhi-1896163",
+      "title": "Execute Hackathon",
+      "organizer": "Delhi Technological University (DTU), New Delhi",
+      "mode": "Offline",
+      "venue_address": "Delhi Technological University (DTU), New Delhi, India",
+      "city": "India",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b315158f2605_images.png",
+      "start_date": null,
+      "end_date": "2027-01-20T00:00:00+05:30",
+      "deadline": "2027-01-20T00:00:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
       "source_url": "https://unstop.com/hackathons/hackathons/hack-2027-saveetha-university-1823379",
       "title": "Hack 2027",
       "organizer": "Saveetha University",
@@ -22973,6 +22992,25 @@
       "start_date": null,
       "end_date": "2027-01-30T18:00:00+05:30",
       "deadline": "2027-01-30T18:00:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/aurora-30-parsec-70-iit-dharwad-1877963",
+      "title": "Aurora 3.0",
+      "organizer": "IIT Dharwad",
+      "mode": "Offline",
+      "venue_address": "IIT Dharwad, India",
+      "city": "India",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b28c8319bfe1_screenshot_2026-12-21_120229.png",
+      "start_date": null,
+      "end_date": "2027-01-30T22:01:00+05:30",
+      "deadline": "2027-01-30T22:01:00+05:30",
       "prize_pool": "₹1,50,000",
       "tags": [
         "College Fest",
