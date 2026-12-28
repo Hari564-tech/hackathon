@@ -1,6 +1,6 @@
 {
-  "last_synced_at": "2026-12-28T04:02:10.961366+00:00",
-  "total_count": 1316,
+  "last_synced_at": "2026-12-28T15:13:45.312838+00:00",
+  "total_count": 1328,
   "hackathons": [
     {
       "source": "Unstop",
@@ -20911,6 +20911,25 @@
     },
     {
       "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/punehacks-dr-d-y-patil-technical-campus-1897608",
+      "title": "Punehacks",
+      "organizer": "Dr D Y Patil Technical Campus",
+      "mode": "Offline",
+      "venue_address": "Dr D Y Patil Technical Campus, India",
+      "city": "India",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b3225f6cfa31_organisation_image-yhILcvuFHG870721833PDZ5JWb9A0.png",
+      "start_date": null,
+      "end_date": "2027-01-09T00:00:00+05:30",
+      "deadline": "2027-01-09T00:00:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
       "source_url": "https://unstop.com/hackathons/hackathons/codathon-1-global-coding-contest-iit-bombay-1811016",
       "title": "Codathon | #1 Global Coding Contest",
       "organizer": "Indian Institute of Technology (IIT), Bombay",
@@ -21443,6 +21462,25 @@
     },
     {
       "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/ideathon-skill-learners-1896177",
+      "title": "Ideathon",
+      "organizer": "Skill Learners",
+      "mode": "Online",
+      "venue_address": "Virtual (Unstop Platform)",
+      "city": "Online",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b324cac90fe6_organisation_image-Omw7DhnIu82877967638nfJvT4m0N.png",
+      "start_date": null,
+      "end_date": "2027-01-12T00:00:00+05:30",
+      "deadline": "2027-01-12T00:00:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
       "source_url": "https://unstop.com/hackathons/hackathons/the-forge-hoollow-1787722",
       "title": "The Forge",
       "organizer": "Hoollow",
@@ -21526,6 +21564,101 @@
       "venue_address": "National Institute of Technology (NIT), Rourkela, India",
       "city": "India",
       "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b1c08ed7df83_0f725f044d181882232a700e990ad565b6625bf0e5b7318ba42034ca7f4507a4.png",
+      "start_date": null,
+      "end_date": "2027-01-14T00:00:00+05:30",
+      "deadline": "2027-01-14T00:00:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/marketing-strategy-ideathon-2027-hackathon-by-zetheta-rs5-lakhs-worth-of-internship-stipends-zetheta-algorith-1897053",
+      "title": "Marketing Strategy IdeaThon 2027 | Hackathon by Zetheta | ₹5 Lakhs Worth of Internship Stipends",
+      "organizer": "Zetheta Algorithms Pvt. Ltd",
+      "mode": "Online",
+      "venue_address": "Virtual (Unstop Platform)",
+      "city": "Online",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b3201a75d3b9_company_logo.jpeg",
+      "start_date": null,
+      "end_date": "2027-01-14T00:00:00+05:30",
+      "deadline": "2027-01-14T00:00:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/healthtech-2027-hackathon-by-zetheta-rs5-lakhs-worth-of-internship-stipends-zetheta-algorithms-pvt-ltd-1897019",
+      "title": "HealthTech 2027 | Hackathon by Zetheta | ₹5 Lakhs Worth of Internship Stipends",
+      "organizer": "Zetheta Algorithms Pvt. Ltd",
+      "mode": "Online",
+      "venue_address": "Virtual (Unstop Platform)",
+      "city": "Online",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b31fb0f899ff_company_logo.jpeg",
+      "start_date": null,
+      "end_date": "2027-01-14T00:00:00+05:30",
+      "deadline": "2027-01-14T00:00:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/bank-a-thon-2027-hackathon-by-zetheta-rs5-lakhs-worth-of-internship-stipends-zetheta-algorithms-pvt-ltd-1897001",
+      "title": "Bank-a-Thon 2027 | Hackathon by Zetheta | ₹5 Lakhs Worth of Internship Stipends",
+      "organizer": "Zetheta Algorithms Pvt. Ltd",
+      "mode": "Online",
+      "venue_address": "Virtual (Unstop Platform)",
+      "city": "Online",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b31f92f49171_company_logo.jpeg",
+      "start_date": null,
+      "end_date": "2027-01-14T00:00:00+05:30",
+      "deadline": "2027-01-14T00:00:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/invest-thon-2027-by-zetheta-rs500000-worth-of-internship-stipends-zetheta-algorithms-pvt-ltd-1896967",
+      "title": "Invest-Thon 2027 | Hackathon by Zetheta | ₹5,00,000 Worth of Internship Stipends",
+      "organizer": "Zetheta Algorithms Pvt. Ltd",
+      "mode": "Online",
+      "venue_address": "Virtual (Unstop Platform)",
+      "city": "Online",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b31f46409418_company_logo.jpeg",
+      "start_date": null,
+      "end_date": "2027-01-14T00:00:00+05:30",
+      "deadline": "2027-01-14T00:00:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/fin-ideathon-2027-hackathon-by-zetheta-rs5-lakhs-worth-of-internship-stipends-zetheta-algorithms-pvt-ltd-1897033",
+      "title": "Fin-IdeaThon 2027 | Hackathon by Zetheta | ₹5 Lakhs Worth of Internship Stipends",
+      "organizer": "Zetheta Algorithms Pvt. Ltd",
+      "mode": "Online",
+      "venue_address": "Virtual (Unstop Platform)",
+      "city": "Online",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b31fe45034c8_company_logo.jpeg",
       "start_date": null,
       "end_date": "2027-01-14T00:00:00+05:30",
       "deadline": "2027-01-14T00:00:00+05:30",
@@ -21700,6 +21833,25 @@
       "start_date": null,
       "end_date": "2027-01-16T14:00:00+05:30",
       "deadline": "2027-01-16T14:00:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/the-flutter-protocol-hackers-cult-1883760",
+      "title": "The Flutter Protocol ",
+      "organizer": "Hackers Cult",
+      "mode": "Offline",
+      "venue_address": "Hackers Cult, India",
+      "city": "India",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b30096a025a1_untitled_design_71.png",
+      "start_date": null,
+      "end_date": "2027-01-16T19:00:00+05:30",
+      "deadline": "2027-01-16T19:00:00+05:30",
       "prize_pool": "₹1,50,000",
       "tags": [
         "College Fest",
@@ -21982,6 +22134,25 @@
       "venue_address": "Virtual (Unstop Platform)",
       "city": "Online",
       "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b2d2e86b4ae1_iec_logo.jpeg",
+      "start_date": null,
+      "end_date": "2027-01-20T11:59:00+05:30",
+      "deadline": "2027-01-20T11:59:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/synapverse-hackathon-2nd-global-ai-summit-2027-gla-university-greater-noida-uttar-pradesh-1891373",
+      "title": "Synapverse Hackathon – 2nd Global AI Summit 2027",
+      "organizer": "GLA University, Greater Noida ,Uttar Pradesh",
+      "mode": "Offline",
+      "venue_address": "GLA University, Greater Noida ,Uttar Pradesh, India",
+      "city": "India",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b30e6fb7e41e_ai_summit_logo_2_1.png",
       "start_date": null,
       "end_date": "2027-01-20T11:59:00+05:30",
       "deadline": "2027-01-20T11:59:00+05:30",
@@ -23381,6 +23552,25 @@
     },
     {
       "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/speed-demon-ii-golden-gate-grand-prix-hackathon-raptors-1842258",
+      "title": "Speed Demon II: Golden Gate Grand Prix",
+      "organizer": "Hackathon Raptors",
+      "mode": "Online",
+      "venue_address": "Virtual (Unstop Platform)",
+      "city": "Online",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b2430e08f46c_69d3b9d8142baae27c84ae68c94afc6c.png",
+      "start_date": null,
+      "end_date": "2027-02-01T20:30:00+05:30",
+      "deadline": "2027-02-01T20:30:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
       "source_url": "https://unstop.com/hackathons/hackathons/acm-codenite-2027-madhav-institute-of-technology-and-science-mits-gwalior-1859645",
       "title": "ACM CodeNite 2027",
       "organizer": "Madhav Institute of Technology and Science (MITS), Gwalior",
@@ -23920,6 +24110,25 @@
       "venue_address": "International Institute of Information Technology (IIIT), Bhubaneswar, India",
       "city": "India",
       "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6a873bb5c1cf1_20260729_010736.png",
+      "start_date": null,
+      "end_date": "2027-02-07T23:59:00+05:30",
+      "deadline": "2027-02-07T23:59:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/hackaxios-2k27-indian-institute-of-information-technology-iiit-bhopal-1898100",
+      "title": "HACKAXIOS 2K27",
+      "organizer": "Indian Institute of Information Technology (IIIT), Bhopal",
+      "mode": "Online",
+      "venue_address": "Virtual (Unstop Platform)",
+      "city": "Online",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b32308c4850f_hackaxios_2k27_share_cover_1200x630.png",
       "start_date": null,
       "end_date": "2027-02-07T23:59:00+05:30",
       "deadline": "2027-02-07T23:59:00+05:30",
@@ -24949,6 +25158,25 @@
       "start_date": null,
       "end_date": "2027-03-31T11:05:00+05:30",
       "deadline": "2027-03-31T11:05:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/espresso-100-day-dsa-challenge-vellore-institute-of-technology-chennai-campus-1897756",
+      "title": "Espresso - 100 Day DSA Challenge",
+      "organizer": "Vellore Institute of Technology, Chennai Campus",
+      "mode": "Online",
+      "venue_address": "Virtual (Unstop Platform)",
+      "city": "Online",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b321d1f11a41_espresso_logo.png",
+      "start_date": null,
+      "end_date": "2027-04-10T23:59:00+05:30",
+      "deadline": "2027-04-10T23:59:00+05:30",
       "prize_pool": "₹1,50,000",
       "tags": [
         "College Fest",
