@@ -1,6 +1,6 @@
 {
-  "last_synced_at": "2026-12-29T01:23:34.017080+00:00",
-  "total_count": 1331,
+  "last_synced_at": "2026-12-29T14:18:43.076494+00:00",
+  "total_count": 1337,
   "hackathons": [
     {
       "source": "Unstop",
@@ -19562,6 +19562,44 @@
     },
     {
       "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/code-club-online-assessment-sy-and-ty-mkssss-cummins-college-of-engineering-for-women-ccoew-pune-1901536",
+      "title": "Code Club Online Assessment (SY and TY)",
+      "organizer": "MKSSS's Cummins College of Engineering for Women (CCOEW), Pune",
+      "mode": "Online",
+      "venue_address": "Virtual (Unstop Platform)",
+      "city": "Online",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b336951626a9_unnamed.webp",
+      "start_date": null,
+      "end_date": "2026-12-30T20:00:00+05:30",
+      "deadline": "2026-12-30T20:00:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/code-club-online-assessment-fy-mkssss-cummins-college-of-engineering-for-women-ccoew-pune-1899725",
+      "title": "Code Club Online Assessment (FY)",
+      "organizer": "MKSSS's Cummins College of Engineering for Women (CCOEW), Pune",
+      "mode": "Online",
+      "venue_address": "Virtual (Unstop Platform)",
+      "city": "Online",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b32a3082d7c6_uploadedmanual-6b17e58e24b14_screenshot_2026-12-08_163939.webp",
+      "start_date": null,
+      "end_date": "2026-12-30T20:00:00+05:30",
+      "deadline": "2026-12-30T20:00:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
       "source_url": "https://unstop.com/hackathons/hackathons/the-codesolstice-netaji-subhas-university-of-technology-nsut-delhi-1866438",
       "title": "The CodeSolstice ",
       "organizer": "Netaji Subhas University of Technology (NSUT), Delhi",
@@ -20161,6 +20199,44 @@
       "start_date": null,
       "end_date": "2027-01-03T23:59:00+05:30",
       "deadline": "2027-01-03T23:59:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/build-with-ai-hackahton-product-space-1901533",
+      "title": "Build with AI Hackahton",
+      "organizer": "Product Space",
+      "mode": "Online",
+      "venue_address": "Virtual (Unstop Platform)",
+      "city": "Online",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b33679fdaf0e_build_with_ai_hackathon_1080x1080.png",
+      "start_date": null,
+      "end_date": "2027-01-03T23:59:43+05:30",
+      "deadline": "2027-01-03T23:59:43+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/prompt-to-prototype-hackathon-product-space-1901539",
+      "title": "Prompt to Prototype Hackathon",
+      "organizer": "Product Space",
+      "mode": "Online",
+      "venue_address": "Virtual (Unstop Platform)",
+      "city": "Online",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b3368c464bfa_prompt_to_prototype_hackathon_1080x1080.png",
+      "start_date": null,
+      "end_date": "2027-01-03T23:59:50+05:30",
+      "deadline": "2027-01-03T23:59:50+05:30",
       "prize_pool": "₹1,50,000",
       "tags": [
         "College Fest",
@@ -21481,6 +21557,25 @@
     },
     {
       "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/sudo-code-anil-neerukonda-institute-of-technology-and-sciences-1901019",
+      "title": "Sudo Code",
+      "organizer": "Anil Neerukonda Institute of Technology and Sciences",
+      "mode": "Online",
+      "venue_address": "Virtual (Unstop Platform)",
+      "city": "Online",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b3341f140ef1_whatsapp_image_2026-12-29_at_10_26_29_am.jpeg",
+      "start_date": null,
+      "end_date": "2027-01-12T00:00:00+05:30",
+      "deadline": "2027-01-12T00:00:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
       "source_url": "https://unstop.com/hackathons/hackathons/the-forge-hoollow-1787722",
       "title": "The Forge",
       "organizer": "Hoollow",
@@ -21793,8 +21888,8 @@
       "city": "India",
       "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b327d8f3ad9f_whatsapp_image_2026-12-28_at_8_43_46_pm.jpeg",
       "start_date": null,
-      "end_date": "2027-01-15T12:00:00+05:30",
-      "deadline": "2027-01-15T12:00:00+05:30",
+      "end_date": "2027-01-15T16:00:34+05:30",
+      "deadline": "2027-01-15T16:00:34+05:30",
       "prize_pool": "₹1,50,000",
       "tags": [
         "College Fest",
@@ -21985,6 +22080,25 @@
       "start_date": null,
       "end_date": "2027-01-17T23:59:00+05:30",
       "deadline": "2027-01-17T23:59:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/devwars-google-developer-groups-sui-1899284",
+      "title": "DEVWARS",
+      "organizer": "Google Developer Groups - SUI",
+      "mode": "Offline",
+      "venue_address": "Google Developer Groups - SUI, India",
+      "city": "India",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b32b876d5ff9_whatsapp_image_2026-12-29_at_12_32_38_am.jpeg",
+      "start_date": null,
+      "end_date": "2027-01-18T17:00:00+05:30",
+      "deadline": "2027-01-18T17:00:00+05:30",
       "prize_pool": "₹1,50,000",
       "tags": [
         "College Fest",
