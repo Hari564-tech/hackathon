@@ -1,6 +1,6 @@
 {
-  "last_synced_at": "2026-12-28T15:13:45.312838+00:00",
-  "total_count": 1328,
+  "last_synced_at": "2026-12-29T01:23:34.017080+00:00",
+  "total_count": 1331,
   "hackathons": [
     {
       "source": "Unstop",
@@ -20917,7 +20917,7 @@
       "mode": "Offline",
       "venue_address": "Dr D Y Patil Technical Campus, India",
       "city": "India",
-      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b3225f6cfa31_organisation_image-yhILcvuFHG870721833PDZ5JWb9A0.png",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b329211814fc_hackaegis_logo_4k_transparent1.png",
       "start_date": null,
       "end_date": "2027-01-09T00:00:00+05:30",
       "deadline": "2027-01-09T00:00:00+05:30",
@@ -21519,6 +21519,25 @@
     },
     {
       "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/synapseforge-2026-autonomous-ai-code-sprint-youth-in-ai-1801661",
+      "title": "SynapseForge 2026: Autonomous AI & Code Sprint",
+      "organizer": "AutoPilotMeeting.in",
+      "mode": "Online",
+      "venue_address": "Virtual (Unstop Platform)",
+      "city": "Online",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6af9717fb5109_1000027971.webp",
+      "start_date": null,
+      "end_date": "2027-01-13T16:01:06+05:30",
+      "deadline": "2027-01-13T16:01:06+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
       "source_url": "https://unstop.com/hackathons/hackathons/singularity-keshav-mahavidyalaya-kmv-university-of-delhi-du-delhi-1786997",
       "title": "Singularity",
       "organizer": "Keshav Mahavidyalaya (KMV), University of Delhi (DU), Delhi",
@@ -21757,6 +21776,25 @@
       "start_date": null,
       "end_date": "2027-01-15T09:01:00+05:30",
       "deadline": "2027-01-15T09:01:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/hack-your-path-80-hyderabad-institute-of-technology-and-management-hitm-hyderabad-1899191",
+      "title": "Hack Your Path 8.0",
+      "organizer": "Hyderabad Institute of Technology and Management (HITM), Hyderabad",
+      "mode": "Offline",
+      "venue_address": "Hyderabad Institute of Technology and Management (HITM), Hyderabad, India",
+      "city": "India",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b327d8f3ad9f_whatsapp_image_2026-12-28_at_8_43_46_pm.jpeg",
+      "start_date": null,
+      "end_date": "2027-01-15T12:00:00+05:30",
+      "deadline": "2027-01-15T12:00:00+05:30",
       "prize_pool": "₹1,50,000",
       "tags": [
         "College Fest",
@@ -22175,6 +22213,25 @@
       "start_date": null,
       "end_date": "2027-01-20T12:00:50+05:30",
       "deadline": "2027-01-20T12:00:50+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/ignition-online-project-competition-january-2027-onewho-1899726",
+      "title": "Ignition: online project competition, January 2027",
+      "organizer": "ONEWHO",
+      "mode": "Online",
+      "venue_address": "Virtual (Unstop Platform)",
+      "city": "Online",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b328ffd6db8c_organisation_image-xRDoyiw3a5105746623juWBvd3aHD.png",
+      "start_date": null,
+      "end_date": "2027-01-20T23:50:00+05:30",
+      "deadline": "2027-01-20T23:50:00+05:30",
       "prize_pool": "₹1,50,000",
       "tags": [
         "College Fest",
@@ -25170,9 +25227,9 @@
       "source_url": "https://unstop.com/hackathons/hackathons/espresso-100-day-dsa-challenge-vellore-institute-of-technology-chennai-campus-1897756",
       "title": "Espresso - 100 Day DSA Challenge",
       "organizer": "Vellore Institute of Technology, Chennai Campus",
-      "mode": "Online",
-      "venue_address": "Virtual (Unstop Platform)",
-      "city": "Online",
+      "mode": "Offline",
+      "venue_address": "Vellore Institute of Technology, Chennai Campus, India",
+      "city": "India",
       "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b321d1f11a41_espresso_logo.png",
       "start_date": null,
       "end_date": "2027-04-10T23:59:00+05:30",
