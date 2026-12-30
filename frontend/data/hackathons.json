@@ -1,6 +1,6 @@
 {
-  "last_synced_at": "2026-12-30T13:28:12.044007+00:00",
-  "total_count": 1346,
+  "last_synced_at": "2026-12-30T23:38:17.141361+00:00",
+  "total_count": 1347,
   "hackathons": [
     {
       "source": "Unstop",
@@ -21025,6 +21025,25 @@
     },
     {
       "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/androforge-27-andropedia-community-srmistrmp-1882664",
+      "title": "AndroForge '27",
+      "organizer": "Andropedia Community - SRMIST.RMP",
+      "mode": "Online",
+      "venue_address": "Virtual (Unstop Platform)",
+      "city": "Online",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b2ad55fb07f9_event_logo.jpeg",
+      "start_date": null,
+      "end_date": "2027-01-09T01:28:00+05:30",
+      "deadline": "2027-01-09T01:28:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
       "source_url": "https://unstop.com/hackathons/hackathons/codathon-1-global-coding-contest-iit-bombay-1811016",
       "title": "Codathon | #1 Global Coding Contest",
       "organizer": "Indian Institute of Technology (IIT), Bombay",
@@ -21598,9 +21617,9 @@
       "source_url": "https://unstop.com/hackathons/hackathons/grand-hackathon-technovation-2027-technovation-2027-career-point-cp-university-kota-1902873",
       "title": "Grand Hackathon – Technovation 2027",
       "organizer": "Career Point (CP) University, Kota",
-      "mode": "Offline",
-      "venue_address": "Career Point (CP) University, Kota, India",
-      "city": "India",
+      "mode": "Online",
+      "venue_address": "Virtual (Unstop Platform)",
+      "city": "Online",
       "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b33e1dabb13a_whatsapp_image_2026-12-29_at_10_00_43_pm.jpeg",
       "start_date": null,
       "end_date": "2027-01-12T00:00:00+05:30",
@@ -21887,25 +21906,6 @@
       "venue_address": "Virtual (Unstop Platform)",
       "city": "Online",
       "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b2d6cc115c8d_organisation_image-ylxOmXYUaI13666939615soE8jmlKb.png",
-      "start_date": null,
-      "end_date": "2027-01-15T00:00:00+05:30",
-      "deadline": "2027-01-15T00:00:00+05:30",
-      "prize_pool": "₹1,50,000",
-      "tags": [
-        "College Fest",
-        "Coding",
-        "Engineering"
-      ]
-    },
-    {
-      "source": "Unstop",
-      "source_url": "https://unstop.com/hackathons/hackathons/hacksync-2027-24-hour-hackathon-thadomal-sahani-engineering-college-1899209",
-      "title": "HackSync 2027 -24 hour hackathon",
-      "organizer": "Thadomal Sahani Engineering college ",
-      "mode": "Offline",
-      "venue_address": "Thadomal Sahani Engineering college , India",
-      "city": "India",
-      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b3351a647c05_hacksync_marketing_brochure.jpg",
       "start_date": null,
       "end_date": "2027-01-15T00:00:00+05:30",
       "deadline": "2027-01-15T00:00:00+05:30",
@@ -22745,6 +22745,25 @@
       "start_date": null,
       "end_date": "2027-01-23T12:02:28+05:30",
       "deadline": "2027-01-23T12:02:28+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/hacksync-2027-24-hour-hackathon-thadomal-sahani-engineering-college-1899209",
+      "title": "HackSync 2027 -24 hour hackathon",
+      "organizer": "Thadomal Sahani Engineering college ",
+      "mode": "Offline",
+      "venue_address": "Thadomal Sahani Engineering college , India",
+      "city": "India",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b3351a647c05_hacksync_marketing_brochure.jpg",
+      "start_date": null,
+      "end_date": "2027-01-23T16:00:00+05:30",
+      "deadline": "2027-01-23T16:00:00+05:30",
       "prize_pool": "₹1,50,000",
       "tags": [
         "College Fest",
