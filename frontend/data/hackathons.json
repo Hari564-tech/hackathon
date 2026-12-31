@@ -1,6 +1,6 @@
 {
-  "last_synced_at": "2026-12-31T04:32:12.169883+00:00",
-  "total_count": 1347,
+  "last_synced_at": "2026-12-31T13:43:21.006064+00:00",
+  "total_count": 1360,
   "hackathons": [
     {
       "source": "Unstop",
@@ -19904,6 +19904,25 @@
     },
     {
       "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/turbo-horizon-10-kpr-institute-of-engineering-and-technology-coimbatore-1862324",
+      "title": "Turbo Horizon 1.0",
+      "organizer": "KPR Institute of Engineering and Technology Coimbatore",
+      "mode": "Offline",
+      "venue_address": "KPR Institute of Engineering and Technology Coimbatore, India",
+      "city": "India",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b1f8984b74f1_logo_variation-updated-22.png",
+      "start_date": null,
+      "end_date": "2027-01-02T00:00:00+05:30",
+      "deadline": "2027-01-02T00:00:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
       "source_url": "https://unstop.com/hackathons/hackathons/neural-vault-the-black-box-ml-challenge-neural-nexus27-neural-nexus27-the-ai-bootcamp-dy-patil-ramrao-adik-in-1880095",
       "title": "Neural Vault: The Black-Box ML Challenge | Neural Nexus'27",
       "organizer": "D.Y. Patil Ramrao Adik Institute of Technology (RAIT), Navi Mumbai",
@@ -20436,6 +20455,25 @@
     },
     {
       "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/bharat-edge-builders-2027-iiti-drishti-cps-foundation-iit-indore-1903973",
+      "title": "Bharat Edge Builders 2027",
+      "organizer": "IITI Drishti CPS Foundation (IIT Indore)",
+      "mode": "Online",
+      "venue_address": "Virtual (Unstop Platform)",
+      "city": "Online",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b34b4e68cc66_d_logo2_copy.jpg",
+      "start_date": null,
+      "end_date": "2027-01-04T23:59:00+05:30",
+      "deadline": "2027-01-04T23:59:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
       "source_url": "https://unstop.com/hackathons/hackathons/code-relay-alkemy-bharati-vidyapeeth-deemed-university-department-of-engineering-and-technology-navi-mumbai-1882172",
       "title": "Code Relay",
       "organizer": "Bharati Vidyapeeth Deemed University Department of Engineering and Technology, Navi Mumbai",
@@ -20550,6 +20588,25 @@
     },
     {
       "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/hackathon-beyond-ai-verse-dnyanvilas-college-of-engineering-pune-1906840",
+      "title": "HACKATHON- BEYOND AI VERSE",
+      "organizer": "Dnyanvilas College of Engineering, Pune",
+      "mode": "Offline",
+      "venue_address": "Dnyanvilas College of Engineering, Pune, India",
+      "city": "India",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b35e78e9ea2a_whatsapp_image_2026-12-31_at_10_56_01_am.jpeg",
+      "start_date": null,
+      "end_date": "2027-01-05T23:59:00+05:30",
+      "deadline": "2027-01-05T23:59:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
       "source_url": "https://unstop.com/hackathons/hackathons/invertix27-jeppiaar-engineering-college-jec-chennai-1883068",
       "title": "INVERTIX'27",
       "organizer": "Jeppiaar Engineering College (JEC), Chennai",
@@ -20557,6 +20614,25 @@
       "venue_address": "Virtual (Unstop Platform)",
       "city": "Online",
       "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b2bbe719d3ff_whatsapp_image_2026-12-15_at_09_25_35.jpeg",
+      "start_date": null,
+      "end_date": "2027-01-06T00:00:00+05:30",
+      "deadline": "2027-01-06T00:00:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/incursion-of-coders-8-hour-build-hackathon-vikram-university-ujjain-1905740",
+      "title": "Incursion of Coders — 8-Hour Build Hackathon",
+      "organizer": "Vikram University, Ujjain",
+      "mode": "Offline",
+      "venue_address": "Vikram University, Ujjain, India",
+      "city": "India",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b35125c68708_watermarked_img_17575827987607561576.webp",
       "start_date": null,
       "end_date": "2027-01-06T00:00:00+05:30",
       "deadline": "2027-01-06T00:00:00+05:30",
@@ -20766,6 +20842,44 @@
       "venue_address": "Rajalakshmi Engineering College (REC), Chennai, India",
       "city": "India",
       "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b2d592ecf68c_",
+      "start_date": null,
+      "end_date": "2027-01-07T00:00:00+05:30",
+      "deadline": "2027-01-07T00:00:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/robotic-innovation-challenge-technovation-2027-career-point-cp-university-kota-1906626",
+      "title": "Robotic Innovation Challenge",
+      "organizer": "Career Point (CP) University, Kota",
+      "mode": "Offline",
+      "venue_address": "Career Point (CP) University, Kota, India",
+      "city": "India",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b35cc8977903_whatsapp_image_2026-12-29_at_10_00_44_pm.jpeg",
+      "start_date": null,
+      "end_date": "2027-01-07T00:00:00+05:30",
+      "deadline": "2027-01-07T00:00:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/project-expo-technovation-2027-career-point-cp-university-kota-1906593",
+      "title": "Project Expo",
+      "organizer": "Career Point (CP) University, Kota",
+      "mode": "Offline",
+      "venue_address": "Career Point (CP) University, Kota, India",
+      "city": "India",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b35cb31d7f8c_whatsapp_image_2026-12-29_at_10_00_41_pm.jpeg",
       "start_date": null,
       "end_date": "2027-01-07T00:00:00+05:30",
       "deadline": "2027-01-07T00:00:00+05:30",
@@ -21462,6 +21576,25 @@
     },
     {
       "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/vibe-coding-hackathon-2027-builderunionlabs-1907549",
+      "title": "Vibe Coding Hackathon 2027",
+      "organizer": "BuilderUnionLabs",
+      "mode": "Online",
+      "venue_address": "Virtual (Unstop Platform)",
+      "city": "Online",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b336f59542ea_vibe-coding-hackathon-square.png",
+      "start_date": null,
+      "end_date": "2027-01-10T23:59:00+05:30",
+      "deadline": "2027-01-10T23:59:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
       "source_url": "https://unstop.com/hackathons/hackathons/codequest-anil-neerukonda-institute-of-technology-and-sciences-1892385",
       "title": "CodeQuest",
       "organizer": "Anil Neerukonda Institute of Technology and Sciences",
@@ -21662,6 +21795,25 @@
       "start_date": null,
       "end_date": "2027-01-12T23:59:00+05:30",
       "deadline": "2027-01-12T23:59:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/zenith-army-institute-of-technology-ait-pune-1905076",
+      "title": "Zenith",
+      "organizer": "Army Institute of Technology (AIT), Pune",
+      "mode": "Offline",
+      "venue_address": "Army Institute of Technology (AIT), Pune, India",
+      "city": "India",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b35dca308b61_",
+      "start_date": null,
+      "end_date": "2027-01-13T00:00:00+05:30",
+      "deadline": "2027-01-13T00:00:00+05:30",
       "prize_pool": "₹1,50,000",
       "tags": [
         "College Fest",
@@ -22343,6 +22495,44 @@
       "venue_address": "Delhi Technological University (DTU), New Delhi, India",
       "city": "India",
       "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b315158f2605_images.png",
+      "start_date": null,
+      "end_date": "2027-01-20T00:00:00+05:30",
+      "deadline": "2027-01-20T00:00:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/hackathon-ai-for-business-reinvention-yukti-27-thiagarajar-school-of-management-tsm-tamil-nadu-1888883",
+      "title": "Hackathon-AI for Business Reinvention",
+      "organizer": "Thiagarajar School of Management (TSM), Tamil Nadu",
+      "mode": "Offline",
+      "venue_address": "Thiagarajar School of Management (TSM), Tamil Nadu, India",
+      "city": "India",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b363a89a901d_TSM-Logo__1_.png",
+      "start_date": null,
+      "end_date": "2027-01-20T00:00:00+05:30",
+      "deadline": "2027-01-20T00:00:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/anvay-ignite-the-impossible-pimpri-chinchwad-college-of-engineering-research-pccoe-r-pimpri-chinchwad-pune-1892393",
+      "title": "ANVAY : IGNITE THE IMPOSSIBLE",
+      "organizer": "Pimpri Chinchwad College Of Engineering & Research (PCCOE &R), Pimpri-Chinchwad, Pune",
+      "mode": "Offline",
+      "venue_address": "Pimpri Chinchwad College Of Engineering & Research (PCCOE &R), Pimpri-Chinchwad, Pune, India",
+      "city": "India",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b2fd8ce8d478_anvay_logo.jpeg",
       "start_date": null,
       "end_date": "2027-01-20T00:00:00+05:30",
       "deadline": "2027-01-20T00:00:00+05:30",
@@ -23077,6 +23267,25 @@
     },
     {
       "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/obscura-27-the-astro-club-1894840",
+      "title": "OBSCURA_27",
+      "organizer": "The Astro Club",
+      "mode": "Offline",
+      "venue_address": "The Astro Club, India",
+      "city": "India",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b35f5cec6271_organisation_image-GFxaQUpIvb709656850X7tchgwf7S.png",
+      "start_date": null,
+      "end_date": "2027-01-26T00:00:00+05:30",
+      "deadline": "2027-01-26T00:00:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
       "source_url": "https://unstop.com/hackathons/hackathons/evolvers-hyderabad-season-2-evolvers-hyderabad-1858148",
       "title": "Evolvers Hyderabad Season 2",
       "organizer": "Evolvers Hyderabad",
@@ -23761,6 +23970,25 @@
     },
     {
       "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/parallax-quantitative-trading-challenge-netaji-subhas-university-of-technology-nsut-delhi-1906319",
+      "title": "Parallax - Quantitative Trading Challenge",
+      "organizer": "Netaji Subhas University of Technology (NSUT), Delhi",
+      "mode": "Offline",
+      "venue_address": "Netaji Subhas University of Technology (NSUT), Delhi, India",
+      "city": "India",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b35631df2034_main_logo.png",
+      "start_date": null,
+      "end_date": "2027-01-31T16:00:00+05:30",
+      "deadline": "2027-01-31T16:00:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
       "source_url": "https://unstop.com/hackathons/hackathons/interloop-ai-hackathon-interloop-consulting-1842005",
       "title": "Interloop AI Hackathon ",
       "organizer": "Interloop Consulting",
@@ -23904,6 +24132,25 @@
       "start_date": null,
       "end_date": "2027-02-03T00:00:00+05:30",
       "deadline": "2027-02-03T00:00:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/hackxelerate-27-national-level-24-hour-hackathon-kpr-institution-of-engineering-and-technology-1905339",
+      "title": "HackXelerate ’27 – National Level 24-Hour Hackathon",
+      "organizer": "KPR Institution of Engineering and Technology",
+      "mode": "Offline",
+      "venue_address": "KPR Institution of Engineering and Technology, India",
+      "city": "India",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b3604126c439_whatsapp_image_2026-12-31_at_12_57_30_pm.jpeg",
+      "start_date": null,
+      "end_date": "2027-02-03T16:00:00+05:30",
+      "deadline": "2027-02-03T16:00:00+05:30",
       "prize_pool": "₹1,50,000",
       "tags": [
         "College Fest",
