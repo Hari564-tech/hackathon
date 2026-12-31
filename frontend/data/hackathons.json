@@ -1,6 +1,6 @@
 {
-  "last_synced_at": "2026-12-31T13:43:21.006064+00:00",
-  "total_count": 1360,
+  "last_synced_at": "2026-12-31T22:59:32.724704+00:00",
+  "total_count": 1362,
   "hackathons": [
     {
       "source": "Unstop",
@@ -21006,6 +21006,25 @@
     },
     {
       "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/grand-hackathon-technovation-2027-technovation-2027-career-point-cp-university-kota-1902873",
+      "title": "Grand Hackathon – Technovation 2027",
+      "organizer": "Career Point (CP) University, Kota",
+      "mode": "Online",
+      "venue_address": "Virtual (Unstop Platform)",
+      "city": "Online",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b33e1dabb13a_whatsapp_image_2026-12-29_at_10_00_43_pm.jpeg",
+      "start_date": null,
+      "end_date": "2027-01-08T00:00:00+05:30",
+      "deadline": "2027-01-08T00:00:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
       "source_url": "https://unstop.com/hackathons/hackathons/game-jam-elan-nvision-2027-iit-hyderabad-1845918",
       "title": "Game Jam",
       "organizer": "Indian Institute of Technology (IIT), Hyderabad",
@@ -21735,25 +21754,6 @@
       "venue_address": "Virtual (Unstop Platform)",
       "city": "Online",
       "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b3341f140ef1_whatsapp_image_2026-12-29_at_10_26_29_am.jpeg",
-      "start_date": null,
-      "end_date": "2027-01-12T00:00:00+05:30",
-      "deadline": "2027-01-12T00:00:00+05:30",
-      "prize_pool": "₹1,50,000",
-      "tags": [
-        "College Fest",
-        "Coding",
-        "Engineering"
-      ]
-    },
-    {
-      "source": "Unstop",
-      "source_url": "https://unstop.com/hackathons/hackathons/grand-hackathon-technovation-2027-technovation-2027-career-point-cp-university-kota-1902873",
-      "title": "Grand Hackathon – Technovation 2027",
-      "organizer": "Career Point (CP) University, Kota",
-      "mode": "Online",
-      "venue_address": "Virtual (Unstop Platform)",
-      "city": "Online",
-      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b33e1dabb13a_whatsapp_image_2026-12-29_at_10_00_43_pm.jpeg",
       "start_date": null,
       "end_date": "2027-01-12T00:00:00+05:30",
       "deadline": "2027-01-12T00:00:00+05:30",
@@ -24787,6 +24787,25 @@
     },
     {
       "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/adaptbuildx-campus-code-1905771",
+      "title": "AdaptBuildX",
+      "organizer": "Campus Code",
+      "mode": "Online",
+      "venue_address": "Virtual (Unstop Platform)",
+      "city": "Online",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b352334c7659_campuscode-logo-canonical.png",
+      "start_date": null,
+      "end_date": "2027-02-12T23:59:00+05:30",
+      "deadline": "2027-02-12T23:59:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
       "source_url": "https://unstop.com/hackathons/hackathons/bitathon-2027-goa-institute-of-management-gim-goa-1842626",
       "title": "Bitathon 2027",
       "organizer": "Goa Institute of Management (GIM), Goa",
@@ -25728,6 +25747,25 @@
       "start_date": null,
       "end_date": "2027-03-16T00:00:00+05:30",
       "deadline": "2027-03-16T00:00:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/astrava-v2-dr-ambedkar-institute-of-technology-dr-ait-bangalore-1880576",
+      "title": "ASTRAVA v2",
+      "organizer": "Dr. Ambedkar Institute of Technology (Dr. AIT), Bangalore",
+      "mode": "Offline",
+      "venue_address": "Dr. Ambedkar Institute of Technology (Dr. AIT), Bangalore, India",
+      "city": "India",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b2aa5063aa41_v2_astrava_logo.jpg",
+      "start_date": null,
+      "end_date": "2027-03-25T12:00:00+05:30",
+      "deadline": "2027-03-25T12:00:00+05:30",
       "prize_pool": "₹1,50,000",
       "tags": [
         "College Fest",
