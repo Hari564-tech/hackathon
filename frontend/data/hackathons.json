@@ -1,6 +1,6 @@
 {
-  "last_synced_at": "2026-12-31T22:59:32.724704+00:00",
-  "total_count": 1362,
+  "last_synced_at": "2027-01-01T04:48:32.860894+00:00",
+  "total_count": 1364,
   "hackathons": [
     {
       "source": "Unstop",
@@ -23286,6 +23286,25 @@
     },
     {
       "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/build-for-viksit-bharat-knownshare-1899652",
+      "title": "Build for Viksit Bharat",
+      "organizer": "Knownshare",
+      "mode": "Online",
+      "venue_address": "Virtual (Unstop Platform)",
+      "city": "Online",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b35183f44eee_screenshot_2026-12-30_at_8_09_05_pm.png",
+      "start_date": null,
+      "end_date": "2027-01-26T21:59:00+05:30",
+      "deadline": "2027-01-26T21:59:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
       "source_url": "https://unstop.com/hackathons/hackathons/evolvers-hyderabad-season-2-evolvers-hyderabad-1858148",
       "title": "Evolvers Hyderabad Season 2",
       "organizer": "Evolvers Hyderabad",
@@ -25310,6 +25329,25 @@
       "start_date": null,
       "end_date": "2027-02-26T13:00:00+05:30",
       "deadline": "2027-02-26T13:00:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/navonmesh-27-mes-institute-of-management-career-courses-imcc-pune-1906321",
+      "title": "Navonmesh 27",
+      "organizer": "MES Institute of Management & Career Courses (IMCC), Pune",
+      "mode": "Online",
+      "venue_address": "Virtual (Unstop Platform)",
+      "city": "Online",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b355de95d6ca_mesc.png",
+      "start_date": null,
+      "end_date": "2027-02-27T00:00:00+05:30",
+      "deadline": "2027-02-27T00:00:00+05:30",
       "prize_pool": "₹1,50,000",
       "tags": [
         "College Fest",
