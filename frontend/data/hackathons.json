@@ -1,6 +1,6 @@
 {
-  "last_synced_at": "2027-01-01T23:03:14.339591+00:00",
-  "total_count": 1375,
+  "last_synced_at": "2027-01-02T04:15:57.152135+00:00",
+  "total_count": 1376,
   "hackathons": [
     {
       "source": "Unstop",
@@ -19904,25 +19904,6 @@
     },
     {
       "source": "Unstop",
-      "source_url": "https://unstop.com/hackathons/hackathons/turbo-horizon-10-kpr-institute-of-engineering-and-technology-coimbatore-1862324",
-      "title": "Turbo Horizon 1.0",
-      "organizer": "KPR Institute of Engineering and Technology Coimbatore",
-      "mode": "Offline",
-      "venue_address": "KPR Institute of Engineering and Technology Coimbatore, India",
-      "city": "India",
-      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b1f8984b74f1_logo_variation-updated-22.png",
-      "start_date": null,
-      "end_date": "2027-01-02T00:00:00+05:30",
-      "deadline": "2027-01-02T00:00:00+05:30",
-      "prize_pool": "₹1,50,000",
-      "tags": [
-        "College Fest",
-        "Coding",
-        "Engineering"
-      ]
-    },
-    {
-      "source": "Unstop",
       "source_url": "https://unstop.com/hackathons/hackathons/neural-vault-the-black-box-ml-challenge-neural-nexus27-neural-nexus27-the-ai-bootcamp-dy-patil-ramrao-adik-in-1880095",
       "title": "Neural Vault: The Black-Box ML Challenge | Neural Nexus'27",
       "organizer": "D.Y. Patil Ramrao Adik Institute of Technology (RAIT), Navi Mumbai",
@@ -22555,6 +22536,25 @@
       "start_date": null,
       "end_date": "2027-01-19T17:28:00+05:30",
       "deadline": "2027-01-19T17:28:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/turbo-horizon-10-kpr-institute-of-engineering-and-technology-coimbatore-1862324",
+      "title": "Turbo Horizon 1.0",
+      "organizer": "KPR Institute of Engineering and Technology Coimbatore",
+      "mode": "Offline",
+      "venue_address": "KPR Institute of Engineering and Technology Coimbatore, India",
+      "city": "India",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b1f8984b74f1_logo_variation-updated-22.png",
+      "start_date": null,
+      "end_date": "2027-01-20T00:00:00+05:30",
+      "deadline": "2027-01-20T00:00:00+05:30",
       "prize_pool": "₹1,50,000",
       "tags": [
         "College Fest",
@@ -25880,6 +25880,25 @@
       "start_date": null,
       "end_date": "2027-03-06T15:00:00+05:30",
       "deadline": "2027-03-06T15:00:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/neurathon-2027-national-institute-of-technology-nit-silchar-1878995",
+      "title": "Neurathon 2027",
+      "organizer": "National Institute of Technology (NIT), Silchar",
+      "mode": "Offline",
+      "venue_address": "National Institute of Technology (NIT), Silchar, India",
+      "city": "India",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b291d13918ea_whatsapp_image_2026-12-20_at_19_32_02.jpeg",
+      "start_date": null,
+      "end_date": "2027-03-07T22:00:00+05:30",
+      "deadline": "2027-03-07T22:00:00+05:30",
       "prize_pool": "₹1,50,000",
       "tags": [
         "College Fest",
