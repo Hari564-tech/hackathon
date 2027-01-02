@@ -1,6 +1,6 @@
 {
-  "last_synced_at": "2027-01-02T04:15:57.152135+00:00",
-  "total_count": 1376,
+  "last_synced_at": "2027-01-02T12:50:55.606797+00:00",
+  "total_count": 1383,
   "hackathons": [
     {
       "source": "Unstop",
@@ -21405,6 +21405,25 @@
     },
     {
       "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/prompt-to-product-2k27-ai-assisted-software-development-challenge-jadavpur-university-kolkata-1910706",
+      "title": "PROMPT TO PRODUCT 2K27 – AI-Assisted Software Development Challenge",
+      "organizer": "Jadavpur University (JU), Kolkata",
+      "mode": "Online",
+      "venue_address": "Virtual (Unstop Platform)",
+      "city": "Online",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b38b958ab28a_Jadavpur_university_logo.png",
+      "start_date": null,
+      "end_date": "2027-01-10T00:00:00+05:30",
+      "deadline": "2027-01-10T00:00:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
       "source_url": "https://unstop.com/hackathons/hackathons/innovators-hub-hackathon-2k27-code-crate-1868991",
       "title": "Innovators Hub Hackathon 2K27",
       "organizer": "Code Crate",
@@ -22735,6 +22754,25 @@
     },
     {
       "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/birts-innovate-2027-bansal-institute-of-research-technology-science-1911304",
+      "title": "BIRTS INNOVATE 2027",
+      "organizer": "Bansal Institute of Research, Technology & Science",
+      "mode": "Online",
+      "venue_address": "Virtual (Unstop Platform)",
+      "city": "Online",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b3889d575395_screenshot_2027-01-02_105227_png.jpg",
+      "start_date": null,
+      "end_date": "2027-01-20T15:18:00+05:30",
+      "deadline": "2027-01-20T15:18:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
       "source_url": "https://unstop.com/hackathons/hackathons/ignition-online-project-competition-january-2027-onewho-1899726",
       "title": "Ignition: online project competition, January 2027",
       "organizer": "ONEWHO",
@@ -23552,6 +23590,25 @@
     },
     {
       "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/hackxetra-techxetra-2027-x-tezpur-university-tezpur-university-1911309",
+      "title": "HackXetra | TechXetra 2027 x Tezpur University",
+      "organizer": "Tezpur University",
+      "mode": "Offline",
+      "venue_address": "Tezpur University, India",
+      "city": "India",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b387cf2cacc5_logo_color.png",
+      "start_date": null,
+      "end_date": "2027-01-28T00:00:00+05:30",
+      "deadline": "2027-01-28T00:00:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
       "source_url": "https://unstop.com/hackathons/hackathons/wce-hackathon-2027-walchand-college-of-engineering-1844833",
       "title": "WCE Hackathon 2027",
       "organizer": "Walchand College of Engineering",
@@ -24141,13 +24198,32 @@
     },
     {
       "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/hack-heist-30-meerut-institute-of-engineering-technology-miet-in-meerut-uttar-pradesh-1903749",
+      "title": "HACK HEIST 3.0",
+      "organizer": "Meerut Institute of Engineering & Technology (MIET) in Meerut, Uttar Pradesh",
+      "mode": "Offline",
+      "venue_address": "Meerut Institute of Engineering & Technology (MIET) in Meerut, Uttar Pradesh, India",
+      "city": "India",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b37cc0f2af61_hh_logo.jpeg",
+      "start_date": null,
+      "end_date": "2027-01-31T14:00:00+05:30",
+      "deadline": "2027-01-31T14:00:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
       "source_url": "https://unstop.com/hackathons/hackathons/national-space-hackathon-2027-tryst-iit-delhi-1909340",
       "title": "National Space Hackathon 2027",
       "organizer": "Indian Institute of Technology (IIT), Delhi",
       "mode": "Online",
       "venue_address": "Virtual (Unstop Platform)",
       "city": "Online",
-      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b37ac3bead7e_IIT_Delhi.jpg",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b38c0aae1f08_IIT_Delhi.jpg",
       "start_date": null,
       "end_date": "2027-01-31T14:54:00+05:30",
       "deadline": "2027-01-31T14:54:00+05:30",
@@ -25091,6 +25167,25 @@
     },
     {
       "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/hack-with-mumbai-40-bharati-vidyapeeth-deemed-university-department-of-engineering-and-technology-navi-mumbai-1889868",
+      "title": "Hack With Mumbai 4.0",
+      "organizer": "Bharati Vidyapeeth Deemed University Department of Engineering and Technology, Navi Mumbai",
+      "mode": "Offline",
+      "venue_address": "Bharati Vidyapeeth Deemed University Department of Engineering and Technology, Navi Mumbai, India",
+      "city": "India",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b2eb5efd488c_hwm_logo.png",
+      "start_date": null,
+      "end_date": "2027-02-15T00:00:00+05:30",
+      "deadline": "2027-02-15T00:00:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
       "source_url": "https://unstop.com/hackathons/hackathons/india-got-spot-10-swastik-community-1771992",
       "title": "INDIA GOT SPOT 1.0",
       "organizer": "Swastik Community",
@@ -25490,6 +25585,25 @@
     },
     {
       "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/pu-code-hackathon-40-rs3-lakh-prize-pool-parul-university-1906958",
+      "title": "PU Code Hackathon 4.0 | ₹3 Lakh Prize Pool",
+      "organizer": "Parul University",
+      "mode": "Offline",
+      "venue_address": "Parul University, India",
+      "city": "India",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b35f1a5e3117_whatsapp_image_2026-12-31_at_11_34_43_am.jpeg",
+      "start_date": null,
+      "end_date": "2027-02-26T00:01:00+05:30",
+      "deadline": "2027-02-26T00:01:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
       "source_url": "https://unstop.com/hackathons/hackathons/algo15-24-hour-sdg-challenge-software-edition-kpr-institute-of-engineering-and-technology-kpriet-coimbatore-1882198",
       "title": "Algo15 – 24-Hour SDG Challenge (Software Edition)",
       "organizer": "KPR Institute of Engineering and Technology (KPRIET), Coimbatore",
@@ -25586,7 +25700,7 @@
     {
       "source": "Unstop",
       "source_url": "https://unstop.com/hackathons/hackathons/navonmesh-27-mes-institute-of-management-career-courses-imcc-pune-1906321",
-      "title": "Navonmesh 2027",
+      "title": "Navonmesh 2027 National Level 24 Hours Hackathon",
       "organizer": "MES Institute of Management & Career Courses (IMCC), Pune",
       "mode": "Offline",
       "venue_address": "MES Institute of Management & Career Courses (IMCC), Pune, India",
@@ -25671,6 +25785,25 @@
       "start_date": null,
       "end_date": "2027-02-28T12:00:00+05:30",
       "deadline": "2027-02-28T12:00:00+05:30",
+      "prize_pool": "₹1,50,000",
+      "tags": [
+        "College Fest",
+        "Coding",
+        "Engineering"
+      ]
+    },
+    {
+      "source": "Unstop",
+      "source_url": "https://unstop.com/hackathons/hackathons/build-with-adaption-national-institute-of-technology-nit-delhi-1911508",
+      "title": "BUILD WITH ADAPTION",
+      "organizer": "National Institute of Technology (NIT), Delhi",
+      "mode": "Offline",
+      "venue_address": "National Institute of Technology (NIT), Delhi, India",
+      "city": "India",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b38bfaf1d096_",
+      "start_date": null,
+      "end_date": "2027-02-28T17:00:00+05:30",
+      "deadline": "2027-02-28T17:00:00+05:30",
       "prize_pool": "₹1,50,000",
       "tags": [
         "College Fest",
@@ -26009,7 +26142,7 @@
       "mode": "Offline",
       "venue_address": "ACM NIT Surat, India",
       "city": "India",
-      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b37ad5349db3_organisation_image-QS8fZx1Udg1862173165Hf6HbX1thg.png",
+      "banner_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b3896732136c_organisation_image-QS8fZx1Udg1862173165Hf6HbX1thg.png",
       "start_date": null,
       "end_date": "2027-03-21T23:59:00+05:30",
       "deadline": "2027-03-21T23:59:00+05:30",
